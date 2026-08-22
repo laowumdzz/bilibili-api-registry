@@ -4,7 +4,7 @@
   "source": [
     "docs/garb/lottery.md"
   ],
-  "generated_at": "2026-08-22T14:03:10+08:00",
+  "generated_at": "2026-08-22T14:11:42+08:00",
   "endpoints": [
     {
       "name": "装扮/收藏集搜索API",
@@ -191,7 +191,7 @@
         },
         {
           "name": "site",
-          "type": "unknown",
+          "type": "num",
           "required": false,
           "description": "位置",
           "note": "不填为20，但建议填上，会影响到后面的json数据"

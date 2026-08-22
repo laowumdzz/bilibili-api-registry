@@ -4,7 +4,7 @@
   "source": [
     "docs/danmaku/config.md"
   ],
-  "generated_at": "2026-08-22T14:03:08+08:00",
+  "generated_at": "2026-08-22T14:08:15+08:00",
   "endpoints": [
     {
       "name": "修改弹幕个人配置（web端）",
@@ -156,7 +156,7 @@
         },
         {
           "name": "drawType",
-          "type": "unknown",
+          "type": "str",
           "required": false,
           "description": "渲染类型",
           "note": "未启用"

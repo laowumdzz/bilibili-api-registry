@@ -4,7 +4,7 @@
   "source": [
     "docs/live/recommend.md"
   ],
-  "generated_at": "2026-08-22T14:03:12+08:00",
+  "generated_at": "2026-08-22T14:10:00+08:00",
   "endpoints": [
     {
       "name": "主页获取直播推荐",
@@ -16,14 +16,14 @@
       "params": [
         {
           "name": "platform",
-          "type": "unknown",
+          "type": "str",
           "required": true,
           "description": "平台类型",
           "note": "默认为 `web`, 实测可为任意非空串"
         },
         {
           "name": "web_location",
-          "type": "unknown",
+          "type": "str",
           "required": false,
           "description": "`333.1007`"
         }

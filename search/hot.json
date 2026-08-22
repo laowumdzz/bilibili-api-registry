@@ -4,7 +4,7 @@
   "source": [
     "docs/search/hot.md"
   ],
-  "generated_at": "2026-08-22T14:03:14+08:00",
+  "generated_at": "2026-08-22T14:08:21+08:00",
   "endpoints": [
     {
       "name": "获取默认搜索内容（web端）",

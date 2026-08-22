@@ -4,7 +4,7 @@
   "source": [
     "docs/danmaku/danmaku_view_proto.md"
   ],
-  "generated_at": "2026-08-22T14:03:08+08:00",
+  "generated_at": "2026-08-22T14:08:15+08:00",
   "endpoints": [
     {
       "name": "获取弹幕个人配置与互动弹幕及BAS（代码）弹幕专包（web端）",

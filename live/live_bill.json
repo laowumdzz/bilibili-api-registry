@@ -4,7 +4,7 @@
   "source": [
     "docs/live/live_bill.md"
   ],
-  "generated_at": "2026-08-22T14:03:11+08:00",
+  "generated_at": "2026-08-22T14:10:00+08:00",
   "endpoints": [
     {
       "name": "获取所有礼物列表",
@@ -40,14 +40,14 @@
         },
         {
           "name": "begin_time",
-          "type": "unknown",
+          "type": "str",
           "required": true,
           "description": "流水的日期",
           "note": "格式为 yyyy-MM-dd"
         },
         {
           "name": "uname",
-          "type": "unknown",
+          "type": "str",
           "required": false,
           "description": "筛选的用户名"
         },

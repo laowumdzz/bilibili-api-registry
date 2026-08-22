@@ -4,7 +4,7 @@
   "source": [
     "docs/blackroom/jury_judgement_info.md"
   ],
-  "generated_at": "2026-08-22T14:03:19+08:00",
+  "generated_at": "2026-08-22T14:08:26+08:00",
   "endpoints": [
     {
       "name": "获取单个案件信息",

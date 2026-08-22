@@ -4,7 +4,7 @@
   "source": [
     "docs/dynamic/action.md"
   ],
-  "generated_at": "2026-08-22T14:03:08+08:00",
+  "generated_at": "2026-08-22T14:11:40+08:00",
   "endpoints": [
     {
       "name": "点赞动态",
@@ -17,32 +17,32 @@
       "params": [
         {
           "name": "csrf",
-          "type": "unknown",
+          "type": "str",
           "required": true,
           "description": "CSRF Token (即 Cookie 中 bili_jct)"
         },
         {
           "name": "dyn_id_str",
-          "type": "unknown",
+          "type": "str",
           "required": true,
           "description": "动态 id"
         },
         {
           "name": "up",
-          "type": "unknown",
+          "type": "num",
           "required": true,
           "description": "点赞状态",
           "note": "0: 切换<br />1: 点赞<br />2: 取消点赞"
         },
         {
           "name": "spmid",
-          "type": "unknown",
+          "type": "str",
           "required": false,
           "description": "`333.1369.0.0`"
         },
         {
           "name": "from_spmid",
-          "type": "unknown",
+          "type": "str",
           "required": false,
           "description": "`333.999.0.0`"
         }
@@ -59,20 +59,20 @@
       "params": [
         {
           "name": "dynamic_id",
-          "type": "unknown",
+          "type": "str",
           "required": true,
           "description": "动态 id"
         },
         {
           "name": "up",
-          "type": "unknown",
+          "type": "num",
           "required": true,
           "description": "点赞状态",
           "note": "0: 切换<br />1: 点赞<br />2: 取消点赞"
         },
         {
           "name": "csrf",
-          "type": "unknown",
+          "type": "str",
           "required": true,
           "description": "CSRF Token (即 Cookie 中 bili_jct)"
         }
@@ -141,13 +141,13 @@
       "params": [
         {
           "name": "csrf",
-          "type": "unknown",
+          "type": "str",
           "required": true,
           "description": "CSRF Token (即 Cookie 中 bili_jct)"
         },
         {
           "name": "dyn_str",
-          "type": "unknown",
+          "type": "str",
           "required": true,
           "description": "动态 id"
         }
@@ -164,13 +164,13 @@
       "params": [
         {
           "name": "csrf",
-          "type": "unknown",
+          "type": "str",
           "required": true,
           "description": "CSRF Token (即 Cookie 中 bili_jct)"
         },
         {
           "name": "dyn_str",
-          "type": "unknown",
+          "type": "str",
           "required": true,
           "description": "动态 id"
         }

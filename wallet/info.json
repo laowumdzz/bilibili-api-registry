@@ -4,7 +4,7 @@
   "source": [
     "docs/wallet/info.md"
   ],
-  "generated_at": "2026-08-22T14:03:16+08:00",
+  "generated_at": "2026-08-22T14:08:23+08:00",
   "endpoints": [
     {
       "name": "获取用户钱包",

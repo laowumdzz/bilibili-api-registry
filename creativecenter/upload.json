@@ -4,7 +4,7 @@
   "source": [
     "docs/creativecenter/upload.md"
   ],
-  "generated_at": "2026-08-22T14:03:07+08:00",
+  "generated_at": "2026-08-22T14:11:42+08:00",
   "endpoints": [
     {
       "name": "上传封面",
@@ -30,7 +30,7 @@
         },
         {
           "name": "cover",
-          "type": "unknown",
+          "type": "str",
           "required": true,
           "description": "视频封面",
           "note": "经过 base64 编码的图片数据"
@@ -552,19 +552,19 @@
         },
         {
           "name": "is_only_self",
-          "type": "unknown",
+          "type": "num",
           "required": false,
           "description": "非必要"
         },
         {
           "name": "topic_id",
-          "type": "unknown",
+          "type": "num",
           "required": false,
           "description": "非必要"
         },
         {
           "name": "mission_id",
-          "type": "unknown",
+          "type": "num",
           "required": false,
           "description": "非必要"
         },
@@ -802,7 +802,7 @@
         },
         {
           "name": "is_only_self",
-          "type": "unknown",
+          "type": "num",
           "required": false,
           "description": "非必要"
         }

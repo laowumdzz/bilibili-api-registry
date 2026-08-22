@@ -4,7 +4,7 @@
   "source": [
     "docs/dynamic/detail.md"
   ],
-  "generated_at": "2026-08-22T14:03:09+08:00",
+  "generated_at": "2026-08-22T14:11:41+08:00",
   "endpoints": [
     {
       "name": "动态详情",
@@ -462,13 +462,13 @@
       "params": [
         {
           "name": "id",
-          "type": "unknown",
+          "type": "num",
           "required": true,
           "description": "动态 id"
         },
         {
           "name": "offset",
-          "type": "unknown",
+          "type": "str",
           "required": false,
           "description": "偏移",
           "note": "来自上一次请求的 `data.offset`"

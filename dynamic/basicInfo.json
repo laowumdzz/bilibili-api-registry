@@ -4,7 +4,7 @@
   "source": [
     "docs/dynamic/basicInfo.md"
   ],
-  "generated_at": "2026-08-22T14:03:08+08:00",
+  "generated_at": "2026-08-22T14:11:41+08:00",
   "endpoints": [
     {
       "name": "动态转发列表",
@@ -16,13 +16,13 @@
       "params": [
         {
           "name": "dynamic_id",
-          "type": "unknown",
+          "type": "str",
           "required": true,
           "description": "动态id"
         },
         {
           "name": "offset",
-          "type": "unknown",
+          "type": "num",
           "required": false,
           "description": "-"
         }
@@ -38,19 +38,19 @@
       "params": [
         {
           "name": "dynamic_id",
-          "type": "unknown",
+          "type": "str",
           "required": false,
           "description": "动态id"
         },
         {
           "name": "pn",
-          "type": "unknown",
+          "type": "num",
           "required": false,
           "description": "页码"
         },
         {
           "name": "ps",
-          "type": "unknown",
+          "type": "num",
           "required": false,
           "description": "每页数量",
           "note": "该值不得大于20"

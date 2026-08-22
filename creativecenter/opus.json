@@ -4,7 +4,7 @@
   "source": [
     "docs/creativecenter/opus.md"
   ],
-  "generated_at": "2026-08-22T14:03:07+08:00",
+  "generated_at": "2026-08-22T14:11:42+08:00",
   "endpoints": [
     {
       "name": "删除动态",
@@ -17,32 +17,32 @@
       "params": [
         {
           "name": "csrf",
-          "type": "unknown",
+          "type": "str",
           "required": true,
           "description": "CSRF Token (即 Cookie 中 bili_jct)"
         },
         {
           "name": "platform",
-          "type": "unknown",
+          "type": "str",
           "required": false,
           "description": "平台标识",
           "note": "如 `web`"
         },
         {
           "name": "dyn_id_str",
-          "type": "unknown",
+          "type": "str",
           "required": true,
           "description": "动态的 opus id"
         },
         {
           "name": "dyn_type",
-          "type": "unknown",
+          "type": "num",
           "required": false,
           "description": "动态类型?"
         },
         {
           "name": "rid_str",
-          "type": "unknown",
+          "type": "str",
           "required": false,
           "description": ""
         }

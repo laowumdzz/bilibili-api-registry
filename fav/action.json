@@ -4,7 +4,7 @@
   "source": [
     "docs/fav/action.md"
   ],
-  "generated_at": "2026-08-22T14:03:10+08:00",
+  "generated_at": "2026-08-22T14:11:42+08:00",
   "endpoints": [
     {
       "name": "新建收藏夹",
@@ -232,7 +232,7 @@
       "params": [
         {
           "name": "resources",
-          "type": "unknown",
+          "type": "array",
           "required": false,
           "description": "必要"
         },

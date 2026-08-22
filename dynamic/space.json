@@ -4,7 +4,7 @@
   "source": [
     "docs/dynamic/space.md"
   ],
-  "generated_at": "2026-08-22T14:03:09+08:00",
+  "generated_at": "2026-08-22T14:11:41+08:00",
   "endpoints": [
     {
       "name": "获取用户空间动态",
@@ -26,67 +26,67 @@
       "params": [
         {
           "name": "offset",
-          "type": "unknown",
+          "type": "str",
           "required": false,
           "description": "分页偏移量"
         },
         {
           "name": "host_mid",
-          "type": "unknown",
+          "type": "str",
           "required": true,
           "description": "被查询用户 UID (mid)"
         },
         {
           "name": "timezone_offset",
-          "type": "unknown",
+          "type": "num",
           "required": false,
           "description": "时区偏移",
           "note": "默认 `-480`"
         },
         {
           "name": "platform",
-          "type": "unknown",
+          "type": "str",
           "required": false,
           "description": "平台",
           "note": "如 `web`"
         },
         {
           "name": "features",
-          "type": "unknown",
+          "type": "str",
           "required": false,
           "description": "功能",
           "note": "留空为空, 默认为 `itemOpusStyle,listOnlyfans,opusBigCover,onlyfansVote,forwardListHidden,decorationCard,commentsNewVersion,onlyfansAssetsV2,ugcDelete,onlyfansQaCard`, 参见 [功能模块](../opus/features.md#features)"
         },
         {
           "name": "web_location",
-          "type": "unknown",
+          "type": "str",
           "required": false,
           "description": "`333.1387`"
         },
         {
           "name": "dm_img_switch",
-          "type": "unknown",
+          "type": "num",
           "required": false,
           "description": "`0`",
           "note": "仅登录时存在"
         },
         {
           "name": "dm_img_list",
-          "type": "unknown",
+          "type": "array",
           "required": false,
           "description": "`dm_img` 系列风控",
           "note": "仅未登录时存在"
         },
         {
           "name": "dm_img_str",
-          "type": "unknown",
+          "type": "str",
           "required": false,
           "description": "`dm_img` 系列风控",
           "note": "仅未登录时存在"
         },
         {
           "name": "dm_cover_img_str",
-          "type": "unknown",
+          "type": "str",
           "required": false,
           "description": "`dm_img` 系列风控",
           "note": "仅未登录时存在"
@@ -112,14 +112,14 @@
         },
         {
           "name": "w_rid",
-          "type": "unknown",
+          "type": "str",
           "required": false,
           "description": "WBI 签名",
           "note": "参见 [WBI 签名](../misc/sign/wbi.md)"
         },
         {
           "name": "wts",
-          "type": "unknown",
+          "type": "num",
           "required": false,
           "description": "UNIX 秒级时间戳",
           "note": "参见 [WBI 签名](../misc/sign/wbi.md)"

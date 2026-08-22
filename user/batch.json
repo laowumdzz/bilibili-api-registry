@@ -4,7 +4,7 @@
   "source": [
     "docs/user/batch.md"
   ],
-  "generated_at": "2026-08-22T14:03:14+08:00",
+  "generated_at": "2026-08-22T14:08:22+08:00",
   "endpoints": [
     {
       "name": "动态",
@@ -17,7 +17,7 @@
       "params": [
         {
           "name": "names",
-          "type": "unknown",
+          "type": "str",
           "required": true,
           "description": "用户名",
           "note": "多个用户名以 `,` 分隔"

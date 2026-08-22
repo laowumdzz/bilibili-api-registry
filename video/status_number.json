@@ -4,7 +4,7 @@
   "source": [
     "docs/video/status_number.md"
   ],
-  "generated_at": "2026-08-22T14:03:17+08:00",
+  "generated_at": "2026-08-22T14:08:24+08:00",
   "endpoints": [
     {
       "name": "视频状态数（仅avid）",

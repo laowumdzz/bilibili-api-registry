@@ -4,7 +4,7 @@
   "source": [
     "docs/dynamic/all.md"
   ],
-  "generated_at": "2026-08-22T14:03:08+08:00",
+  "generated_at": "2026-08-22T14:11:41+08:00",
   "endpoints": [
     {
       "name": "获取全部动态列表",
@@ -98,7 +98,7 @@
         },
         {
           "name": "update_baseline",
-          "type": "unknown",
+          "type": "str",
           "required": true,
           "description": "更新基线",
           "note": "用于检测是否有新动态, 默认为上次请求 [获取全部动态列表](#获取全部动态列表) 返回的 `update_baseline`, 实测填 `0` 也可正常获取"

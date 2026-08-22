@@ -4,7 +4,7 @@
   "source": [
     "docs/dynamic/nav.md"
   ],
-  "generated_at": "2026-08-22T14:03:09+08:00",
+  "generated_at": "2026-08-22T14:11:41+08:00",
   "endpoints": [
     {
       "name": "获取导航栏动态列表",

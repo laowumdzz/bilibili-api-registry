@@ -4,7 +4,7 @@
   "source": [
     "docs/manga/User.md"
   ],
-  "generated_at": "2026-08-22T14:03:12+08:00",
+  "generated_at": "2026-08-22T14:08:20+08:00",
   "endpoints": [
     {
       "name": "获取拥有的漫读券列表",

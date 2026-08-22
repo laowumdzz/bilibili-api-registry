@@ -11,7 +11,8 @@ TYPE_MAP = {'字符串': 'str', '数字': 'num', '数字型': 'num', '布尔': '
             'int': 'num', 'float': 'num', 'str': 'str', 'num': 'num',
             'bool': 'bool', 'array': 'array', 'object': 'object',
             'list': 'array', 'dict': 'object',
-            'boll': 'bool', 'bol': 'bool', 'boolean': 'bool', 'nums': 'array', 'strs': 'array', 'obj': 'object'}
+            'boll': 'bool', 'bol': 'bool', 'boolean': 'bool', 'nums': 'array', 'strs': 'array', 'obj': 'object', 'string': 'str', 'strings': 'str', 'number': 'num',
+            'strin': 'str', 'json': 'object', 'date / string': 'str', 'date': 'str', 'file': 'str'}
 
 
 def parse_params(table_lines):
@@ -47,7 +48,19 @@ def parse_params(table_lines):
         raw_type = cells[idx['type']] if idx['type'] is not None else ''
         if '或' in raw_type or '/' in raw_type:
             raw_type = raw_type.split('或')[0].split('/')[0].strip()
-        ptype = TYPE_MAP.get(raw_type.lower(), TYPE_MAP.get(raw_type, 'unknown'))
+        raw_l = raw_type.lower()
+        if raw_l.endswith('[]') or raw_l.startswith('array'):
+            ptype = 'array'
+        elif raw_l in ('file', 'base64'):
+            ptype = 'str'
+        else:
+            ptype = TYPE_MAP.get(raw_l, 'unknown')
+        # 参数级覆写: 文档类型列残缺但语义明确
+        OVERRIDE = {'update_baseline': 'str', 'dynamic_id': 'str', 'offset': 'num',
+                    'pn': 'num', 'ps': 'num', 'is_only_self': 'num', 'topic_id': 'num',
+                    'mission_id': 'num', 'site': 'num', 'resources': 'array'}
+        if ptype == 'unknown' and name in OVERRIDE:
+            ptype = OVERRIDE[name]
         if ptype == 'unknown':
             ptype = 'unknown' if raw_type else 'str'
         req_raw = cells[idx['required']] if idx['required'] is not None else ''

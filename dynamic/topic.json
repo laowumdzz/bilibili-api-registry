@@ -4,7 +4,7 @@
   "source": [
     "docs/dynamic/topic.md"
   ],
-  "generated_at": "2026-08-22T14:03:09+08:00",
+  "generated_at": "2026-08-22T14:11:41+08:00",
   "endpoints": [
     {
       "name": "获取话题下动态列表",
@@ -25,48 +25,48 @@
       "params": [
         {
           "name": "topic_id",
-          "type": "unknown",
+          "type": "num",
           "required": true,
           "description": "话题 ID"
         },
         {
           "name": "sort_by",
-          "type": "unknown",
+          "type": "num",
           "required": false,
           "description": "排序方式",
           "note": "见回复 `data.topic_card_list.topic_sort_by_conf` 对象"
         },
         {
           "name": "offset",
-          "type": "unknown",
+          "type": "str",
           "required": false,
           "description": "偏移量",
           "note": "上一次请求回复的 `data.topic_card_list.offset`"
         },
         {
           "name": "page_size",
-          "type": "unknown",
+          "type": "num",
           "required": false,
           "description": "每页数量",
           "note": "默认为 `20`"
         },
         {
           "name": "source",
-          "type": "unknown",
+          "type": "str",
           "required": false,
           "description": "来源",
           "note": "如 `Web` (接口 1) `H5` (接口 2)"
         },
         {
           "name": "features",
-          "type": "unknown",
+          "type": "str",
           "required": false,
           "description": "功能模块",
           "note": "仅接口 1, 如 `itemOpusStyle,listOnlyfans,opusBigCover,onlyfansVote,decorationCard`, 参见 [功能模块](../opus/features.md)"
         },
         {
           "name": "web_location",
-          "type": "unknown",
+          "type": "str",
           "required": false,
           "description": "`333.1036`",
           "note": "仅接口 2"
@@ -187,21 +187,21 @@
       "params": [
         {
           "name": "source",
-          "type": "unknown",
+          "type": "str",
           "required": false,
           "description": "来源",
           "note": "如 `Web`"
         },
         {
           "name": "page_size",
-          "type": "unknown",
+          "type": "num",
           "required": false,
           "description": "获取数量",
           "note": "默认为 `9`, 留空为 `6`, 最大为 `26`, 最小为 `1`"
         },
         {
           "name": "web_location",
-          "type": "unknown",
+          "type": "str",
           "required": false,
           "description": "`333.1365`"
         }
@@ -218,7 +218,7 @@
       "params": [
         {
           "name": "topic",
-          "type": "unknown",
+          "type": "str",
           "required": true,
           "description": "话题名",
           "note": "大小写敏感"
@@ -235,20 +235,20 @@
       "params": [
         {
           "name": "topic_id",
-          "type": "unknown",
+          "type": "num",
           "required": true,
           "description": "话题 id"
         },
         {
           "name": "source",
-          "type": "unknown",
+          "type": "str",
           "required": false,
           "description": "来源",
           "note": "如 `Web` `H5`"
         },
         {
           "name": "web_location",
-          "type": "unknown",
+          "type": "str",
           "required": false,
           "description": "`333.1036`",
           "note": "当 `source` 为 `H5` 时"

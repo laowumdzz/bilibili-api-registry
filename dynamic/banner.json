@@ -4,7 +4,7 @@
   "source": [
     "docs/dynamic/banner.md"
   ],
-  "generated_at": "2026-08-22T14:03:08+08:00",
+  "generated_at": "2026-08-22T14:11:41+08:00",
   "endpoints": [
     {
       "name": "动态首页公告栏 (新版)",
@@ -16,21 +16,21 @@
       "params": [
         {
           "name": "platform",
-          "type": "unknown",
+          "type": "num",
           "required": false,
           "description": "平台?",
           "note": "默认为 `1`, 留空无"
         },
         {
           "name": "position",
-          "type": "unknown",
+          "type": "str",
           "required": false,
           "description": "位置?",
           "note": "默认为 `web动态`, 留空无"
         },
         {
           "name": "web_location",
-          "type": "unknown",
+          "type": "str",
           "required": false,
           "description": "`333.1365`"
         }
@@ -46,14 +46,14 @@
       "params": [
         {
           "name": "platform",
-          "type": "unknown",
+          "type": "num",
           "required": false,
           "description": "平台?",
           "note": "默认为 `1`"
         },
         {
           "name": "position",
-          "type": "unknown",
+          "type": "str",
           "required": false,
           "description": "位置?",
           "note": "默认为 `web动态`"
