@@ -1,0 +1,33 @@
+{
+  "category": "vip",
+  "subtopic": "clockin",
+  "source": [
+    "docs/vip/clockin.md"
+  ],
+  "generated_at": "2026-08-22T14:03:16+08:00",
+  "endpoints": [
+    {
+      "name": "大积分签到",
+      "method": "POST",
+      "url": "https://api.bilibili.com/pgc/activity/score/task/sign",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/vip/clockin.md#大积分签到",
+      "notes": "认证方式：Cookie (SESSDATA) / access_key; Cookie 鉴权方式下需要满足以下条件：",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP登录Token"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": false,
+          "description": "CSRF Token (位于cookie)"
+        }
+      ]
+    }
+  ]
+}

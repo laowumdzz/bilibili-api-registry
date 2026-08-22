@@ -1,0 +1,87 @@
+{
+  "category": "message",
+  "subtopic": "msg",
+  "source": [
+    "docs/message/msg.md"
+  ],
+  "generated_at": "2026-08-22T14:03:12+08:00",
+  "endpoints": [
+    {
+      "name": "获取未读消息数",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/msgfeed/unread",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/message/msg.md#获取未读消息数",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "build",
+          "type": "num",
+          "required": false,
+          "description": "客户端内部版本号",
+          "note": "默认为 `0`"
+        },
+        {
+          "name": "mobi_app",
+          "type": "str",
+          "required": false,
+          "description": "平台标识",
+          "note": "可为 `web` 等"
+        }
+      ]
+    },
+    {
+      "name": "获取\"回复我的\"信息",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/msgfeed/reply",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/message/msg.md#获取\"回复我的\"信息",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "build",
+          "type": "num",
+          "required": false,
+          "description": "客户端内部版本号",
+          "note": "默认为 `0`"
+        },
+        {
+          "name": "mobi_app",
+          "type": "str",
+          "required": false,
+          "description": "平台标识",
+          "note": "可为 `web` 等"
+        },
+        {
+          "name": "id",
+          "type": "num",
+          "required": false,
+          "description": "起始 id",
+          "note": "详情见返回"
+        },
+        {
+          "name": "reply_time",
+          "type": "num",
+          "required": false,
+          "description": "起始时间",
+          "note": "详情见返回"
+        },
+        {
+          "name": "platform",
+          "type": "str",
+          "required": false,
+          "description": "平台标识",
+          "note": "可为 `web` 等"
+        },
+        {
+          "name": "web_location",
+          "type": "str",
+          "required": false,
+          "description": "暂时不知道是啥"
+        }
+      ]
+    }
+  ]
+}

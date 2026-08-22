@@ -1,0 +1,27 @@
+{
+  "category": "article",
+  "subtopic": "info",
+  "source": [
+    "docs/article/info.md"
+  ],
+  "generated_at": "2026-08-22T14:03:05+08:00",
+  "endpoints": [
+    {
+      "name": "获取专栏文章基本信息",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/article/viewinfo",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/article/info.md#获取专栏文章基本信息",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "id",
+          "type": "num",
+          "required": true,
+          "description": "专栏cvid"
+        }
+      ]
+    }
+  ]
+}

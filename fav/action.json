@@ -1,0 +1,284 @@
+{
+  "category": "fav",
+  "subtopic": "action",
+  "source": [
+    "docs/fav/action.md"
+  ],
+  "generated_at": "2026-08-22T14:03:10+08:00",
+  "endpoints": [
+    {
+      "name": "新建收藏夹",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/v3/fav/folder/add",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/fav/action.md#新建收藏夹",
+      "notes": "认证方式：APP或Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "title",
+          "type": "str",
+          "required": true,
+          "description": "收藏夹标题"
+        },
+        {
+          "name": "intro",
+          "type": "str",
+          "required": false,
+          "description": "收藏夹简介",
+          "note": "默认为空"
+        },
+        {
+          "name": "privacy",
+          "type": "num",
+          "required": false,
+          "description": "是否公开",
+          "note": "默认为公开<br />0：公开<br />1：私密"
+        },
+        {
+          "name": "cover",
+          "type": "str",
+          "required": false,
+          "description": "封面图url",
+          "note": "封面会被审核"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    },
+    {
+      "name": "修改收藏夹",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/v3/fav/folder/edit",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/fav/action.md#修改收藏夹",
+      "notes": "认证方式：APP或Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "media_id",
+          "type": "num",
+          "required": true,
+          "description": "目标收藏夹mdid"
+        },
+        {
+          "name": "title",
+          "type": "str",
+          "required": true,
+          "description": "修改收藏夹标题"
+        },
+        {
+          "name": "intro",
+          "type": "str",
+          "required": false,
+          "description": "修改收藏夹简介"
+        },
+        {
+          "name": "privacy",
+          "type": "num",
+          "required": false,
+          "description": "是否公开",
+          "note": "默认为公开<br /><br />0：公开<br />1：私密"
+        },
+        {
+          "name": "cover",
+          "type": "str",
+          "required": false,
+          "description": "封面图url",
+          "note": "封面会被审核"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    },
+    {
+      "name": "删除收藏夹",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/v3/fav/folder/del",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/fav/action.md#删除收藏夹",
+      "notes": "认证方式：APP或Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "media_ids",
+          "type": "array",
+          "required": true,
+          "description": "目标收藏夹mdid列表",
+          "note": "每个成员间用`,`分隔"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    },
+    {
+      "name": "批量复制内容",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/v3/fav/resource/copy",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/fav/action.md#批量复制内容",
+      "notes": "认证方式：APP或Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "src_media_id",
+          "type": "num",
+          "required": true,
+          "description": "源收藏夹id"
+        },
+        {
+          "name": "tar_media_id",
+          "type": "num",
+          "required": true,
+          "description": "目标收藏夹id"
+        },
+        {
+          "name": "mid",
+          "type": "num",
+          "required": true,
+          "description": "当前用户mid"
+        },
+        {
+          "name": "resources",
+          "type": "array",
+          "required": true,
+          "description": "目标内容id列表",
+          "note": "格式：{内容id}:{内容类型}<br />每个成员间用`,`分隔<br />类型：<br />2：视频稿件<br />12：音频<br />21：视频合集<br />内容id：<br />视频稿件：视频稿件avid<br />音频：音频auid<br />视频合集：视频合集id"
+        },
+        {
+          "name": "platform",
+          "type": "str",
+          "required": false,
+          "description": "平台标识",
+          "note": "可为web"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    },
+    {
+      "name": "批量移动内容",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/v3/fav/resource/move",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/fav/action.md#批量移动内容",
+      "notes": "认证方式：APP或Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "src_media_id",
+          "type": "num",
+          "required": true,
+          "description": "源收藏夹id"
+        },
+        {
+          "name": "tar_media_id",
+          "type": "num",
+          "required": true,
+          "description": "目标收藏夹id"
+        },
+        {
+          "name": "mid",
+          "type": "num",
+          "required": true,
+          "description": "当前用户mid"
+        },
+        {
+          "name": "resources",
+          "type": "array",
+          "required": true,
+          "description": "目标内容id列表",
+          "note": "格式：{内容id}:{内容类型}<br />每个成员间用`,`分隔<br />类型：<br />2：视频稿件<br />12：音频<br />21：视频合集<br />内容id：<br />视频稿件：视频稿件avid<br />音频：音频auid<br />视频合集：视频合集id"
+        },
+        {
+          "name": "platform",
+          "type": "str",
+          "required": false,
+          "description": "平台标识",
+          "note": "可为web"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    },
+    {
+      "name": "批量删除内容",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/v3/fav/resource/batch-del",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/fav/action.md#批量删除内容",
+      "notes": "认证方式：APP或Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "resources",
+          "type": "unknown",
+          "required": false,
+          "description": "必要"
+        },
+        {
+          "name": "media_id",
+          "type": "num",
+          "required": true,
+          "description": "目标收藏夹id"
+        },
+        {
+          "name": "platform",
+          "type": "str",
+          "required": false,
+          "description": "平台标识",
+          "note": "可为web"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    },
+    {
+      "name": "清空所有失效内容",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/v3/fav/resource/clean",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/fav/action.md#清空所有失效内容",
+      "notes": "认证方式：APP或Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "media_id",
+          "type": "num",
+          "required": true,
+          "description": "目标收藏夹id"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    }
+  ]
+}

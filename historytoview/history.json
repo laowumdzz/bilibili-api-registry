@@ -1,0 +1,155 @@
+{
+  "category": "historytoview",
+  "subtopic": "history",
+  "source": [
+    "docs/historytoview/history.md"
+  ],
+  "generated_at": "2026-08-22T14:03:10+08:00",
+  "endpoints": [
+    {
+      "name": "获取历史记录列表_web端",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/web-interface/history/cursor",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/historytoview/history.md#获取历史记录列表_web端",
+      "notes": "认证方式：Cookie (SESSDATA)",
+      "params": [
+        {
+          "name": "max",
+          "type": "num",
+          "required": false,
+          "description": "历史记录截止目标 id",
+          "note": "默认为 0<br />稿件：稿件 avid<br />剧集（番剧 / 影视）：剧集 ssid<br />直播：直播间 id<br />文集：文集 rlid<br />文章：文章 cvid"
+        },
+        {
+          "name": "business",
+          "type": "str",
+          "required": false,
+          "description": "历史记录截止目标业务类型",
+          "note": "默认为空<br />archive：稿件<br />pgc：剧集（番剧 / 影视）<br />live：直播<br />article-list：文集<br />article：文章"
+        },
+        {
+          "name": "view_at",
+          "type": "num",
+          "required": false,
+          "description": "历史记录截止时间",
+          "note": "时间戳<br />默认为 0<br />0 为当前时间"
+        },
+        {
+          "name": "type",
+          "type": "str",
+          "required": false,
+          "description": "历史记录分类筛选",
+          "note": "all：全部类型（默认）<br />archive：稿件<br />live：直播<br />article：文章"
+        },
+        {
+          "name": "ps",
+          "type": "num",
+          "required": false,
+          "description": "每页项数",
+          "note": "默认为 20，最大 30"
+        }
+      ]
+    },
+    {
+      "name": "获取视频观看历史记录_web端旧版",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/v2/history",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/historytoview/history.md#获取视频观看历史记录_web端旧版",
+      "notes": "认证方式：Cookie (SESSDATA)",
+      "params": [
+        {
+          "name": "pn",
+          "type": "num",
+          "required": false,
+          "description": "页码",
+          "note": "默认为1"
+        },
+        {
+          "name": "ps",
+          "type": "num",
+          "required": false,
+          "description": "每页项数"
+        }
+      ]
+    },
+    {
+      "name": "删除历史记录",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/v2/history/delete",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/historytoview/history.md#删除历史记录",
+      "notes": "认证方式：Cookie (SESSDATA)",
+      "params": [
+        {
+          "name": "kid",
+          "type": "str",
+          "required": true,
+          "description": "删除的目标记录，格式为`{业务类型}_{目标id}`详见备注",
+          "note": "视频：archive\\_{稿件avid}<br />直播：live_{直播间id}<br />专栏：article\\_{专栏cvid}<br />剧集：pgc\\_{剧集ssid}<br />文集：article-list\\_{文集rlid}"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    },
+    {
+      "name": "清空历史记录",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/v2/history/clear",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/historytoview/history.md#清空历史记录",
+      "notes": "认证方式：Cookie (SESSDATA)",
+      "params": [
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    },
+    {
+      "name": "停用历史记录",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/v2/history/shadow/set",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/historytoview/history.md#停用历史记录",
+      "notes": "认证方式：Cookie (SESSDATA)",
+      "params": [
+        {
+          "name": "switch",
+          "type": "bool",
+          "required": false,
+          "description": "停用开关",
+          "note": "true：停用<br />false：正常<br />默认为false"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    },
+    {
+      "name": "查询历史记录停用状态",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/v2/history/shadow",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/historytoview/history.md#查询历史记录停用状态",
+      "notes": "认证方式：Cookie (SESSDATA)",
+      "params": []
+    }
+  ]
+}

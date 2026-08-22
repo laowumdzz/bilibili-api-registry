@@ -1,0 +1,587 @@
+{
+  "category": "danmaku",
+  "subtopic": "action",
+  "source": [
+    "docs/danmaku/action.md"
+  ],
+  "generated_at": "2026-08-22T14:03:07+08:00",
+  "endpoints": [
+    {
+      "name": "发送视频弹幕",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/v2/dm/post",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/danmaku/action.md#发送视频弹幕",
+      "notes": "认证方式：Cookie（SESSDATA）或APP",
+      "params": [
+        {
+          "name": "web_location",
+          "type": "str",
+          "required": false,
+          "description": "普通视频: 1315873"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token (即 Cookie 中 bili_jct)"
+        },
+        {
+          "name": "w_rid",
+          "type": "str",
+          "required": true,
+          "description": "Wbi 签名",
+          "note": "参见 [Wbi 签名](../misc/sign/wbi.md)"
+        },
+        {
+          "name": "wts",
+          "type": "str",
+          "required": true,
+          "description": "UNIX 秒级时间戳",
+          "note": "参见 [Wbi 签名](../misc/sign/wbi.md)"
+        },
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP 登录 Token"
+        },
+        {
+          "name": "type",
+          "type": "num",
+          "required": true,
+          "description": "弹幕类选择",
+          "note": "1：视频弹幕<br />2：漫画弹幕"
+        },
+        {
+          "name": "oid",
+          "type": "num",
+          "required": true,
+          "description": "视频 cid"
+        },
+        {
+          "name": "msg",
+          "type": "str",
+          "required": true,
+          "description": "弹幕内容",
+          "note": "长度小于 100 字符"
+        },
+        {
+          "name": "bvid",
+          "type": "str",
+          "required": true,
+          "description": "稿件 bvid",
+          "note": "avid 与 bvid 任选一个"
+        },
+        {
+          "name": "aid",
+          "type": "num",
+          "required": true,
+          "description": "稿件 avid",
+          "note": "avid 与 bvid 任选一个"
+        },
+        {
+          "name": "progress",
+          "type": "num",
+          "required": false,
+          "description": "弹幕出现在视频内的时间",
+          "note": "单位为毫秒<br />默认为0"
+        },
+        {
+          "name": "color",
+          "type": "num",
+          "required": false,
+          "description": "弹幕颜色设置",
+          "note": "十进制 RGB888 值<br />如`16777215`为 #FFFFFF 即白色"
+        },
+        {
+          "name": "fontsize",
+          "type": "num",
+          "required": false,
+          "description": "弹幕字号设置",
+          "note": "默认为 25<br />极小：12<br />超小：16<br />小：18<br />标准：25<br />大：36<br />超大：45<br />极大：64"
+        },
+        {
+          "name": "pool",
+          "type": "num",
+          "required": false,
+          "description": "弹幕池选择",
+          "note": "0：普通池<br />1：字幕池<br />2：特殊池（代码/BAS弹幕）<br />默认为0"
+        },
+        {
+          "name": "mode",
+          "type": "num",
+          "required": true,
+          "description": "弹幕类型选择",
+          "note": "1：普通弹幕<br />4：底部弹幕<br />5：顶部弹幕<br />7：高级弹幕<br />9：BAS弹幕（`pool`必须为2）"
+        },
+        {
+          "name": "rnd",
+          "type": "num",
+          "required": false,
+          "description": "当前时间戳*1000000",
+          "note": "**若无此项，则发送弹幕冷却时间限制为90s**<br />若有此项，则发送弹幕冷却时间限制为5s"
+        },
+        {
+          "name": "colorful",
+          "type": "num",
+          "required": false,
+          "description": "彩色弹幕",
+          "note": "60001：专属渐变彩色（需要会员）"
+        },
+        {
+          "name": "checkbox_type",
+          "type": "num",
+          "required": false,
+          "description": "是否带 UP 身份标识",
+          "note": "0：普通<br />4：带有标识"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于 Cookie）"
+        }
+      ]
+    },
+    {
+      "name": "发送互动弹幕",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/v2/dm/command/post",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/danmaku/action.md#发送互动弹幕",
+      "notes": "认证方式：Cookie（SESSDATA）或APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP登录Token"
+        },
+        {
+          "name": "type",
+          "type": "num",
+          "required": true,
+          "description": "互动弹幕类型",
+          "note": "1：UP主头像弹幕<br />2：关联视频弹幕<br />5：视频内嵌引导关注按钮"
+        },
+        {
+          "name": "aid",
+          "type": "num",
+          "required": true,
+          "description": "稿件avid"
+        },
+        {
+          "name": "cid",
+          "type": "num",
+          "required": true,
+          "description": "视频cid"
+        },
+        {
+          "name": "progress",
+          "type": "num",
+          "required": false,
+          "description": "弹幕出现在视频内的时间",
+          "note": "单位为毫秒<br />默认为0"
+        },
+        {
+          "name": "plat",
+          "type": "num",
+          "required": true,
+          "description": "平台标识",
+          "note": "1：web端<br />2：安卓端<br />8：视频管理页面"
+        },
+        {
+          "name": "data",
+          "type": "str",
+          "required": true,
+          "description": "json序列"
+        },
+        {
+          "name": "dmid",
+          "type": "num",
+          "required": false,
+          "description": "修改互动弹幕的弹幕id",
+          "note": "注：修改弹幕`plat`必须为8"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    },
+    {
+      "name": "发送打分弹幕",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/v2/dm/command/grade/post",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/danmaku/action.md#发送打分弹幕",
+      "notes": "认证方式: Cookie (SESSDATA)",
+      "params": [
+        {
+          "name": "aid",
+          "type": "num",
+          "required": true,
+          "description": "稿件 aid"
+        },
+        {
+          "name": "cid",
+          "type": "num",
+          "required": true,
+          "description": "分 P cid"
+        },
+        {
+          "name": "progress",
+          "type": "num",
+          "required": true,
+          "description": "播放进度",
+          "note": "单位为毫秒"
+        },
+        {
+          "name": "grade_id",
+          "type": "num",
+          "required": true,
+          "description": "打分 id"
+        },
+        {
+          "name": "grade_score",
+          "type": "num",
+          "required": false,
+          "description": "分数"
+        },
+        {
+          "name": "polaris_app_id",
+          "type": "num",
+          "required": false,
+          "description": "100"
+        },
+        {
+          "name": "polaris_platfrom",
+          "type": "num",
+          "required": false,
+          "description": "5"
+        },
+        {
+          "name": "spmid",
+          "type": "str",
+          "required": false,
+          "description": "333.788.0.0"
+        },
+        {
+          "name": "from_spmid",
+          "type": "str",
+          "required": false,
+          "description": "来源 spmid"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token (即 Cookie 中的 bili_jct)"
+        }
+      ]
+    },
+    {
+      "name": "撤回弹幕",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/dm/recall",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/danmaku/action.md#撤回弹幕",
+      "notes": "认证方式：Cookie（SESSDATA）或APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP登录Token"
+        },
+        {
+          "name": "dmid",
+          "type": "num",
+          "required": true,
+          "description": "弹幕dmid"
+        },
+        {
+          "name": "cid",
+          "type": "num",
+          "required": true,
+          "description": "视频cid"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    },
+    {
+      "name": "购买高级弹幕发送权限",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/dm/adv/buy",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/danmaku/action.md#购买高级弹幕发送权限",
+      "notes": "认证方式：Cookie（SESSDATA）或APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP登录Token"
+        },
+        {
+          "name": "mode",
+          "type": "str",
+          "required": true,
+          "description": "sp"
+        },
+        {
+          "name": "cid",
+          "type": "num",
+          "required": true,
+          "description": "视频cid"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    },
+    {
+      "name": "检测高级弹幕发送权限",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/dm/adv/state",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/danmaku/action.md#检测高级弹幕发送权限",
+      "notes": "认证方式：Cookie（SESSDATA）或APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP登录Token"
+        },
+        {
+          "name": "mode",
+          "type": "str",
+          "required": true,
+          "description": "sp"
+        },
+        {
+          "name": "cid",
+          "type": "num",
+          "required": true,
+          "description": "视频cid"
+        }
+      ]
+    },
+    {
+      "name": "点赞弹幕",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/v2/dm/thumbup/add",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/danmaku/action.md#点赞弹幕",
+      "notes": "认证方式：Cookie（SESSDATA）或APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP 登录 Token"
+        },
+        {
+          "name": "dmid",
+          "type": "num",
+          "required": true,
+          "description": "目标弹幕 dmid"
+        },
+        {
+          "name": "oid",
+          "type": "num",
+          "required": true,
+          "description": "目标弹幕所在视频 cid"
+        },
+        {
+          "name": "op",
+          "type": "num",
+          "required": true,
+          "description": "操作",
+          "note": "1：点赞<br />2：取消点赞"
+        },
+        {
+          "name": "platform",
+          "type": "str",
+          "required": false,
+          "description": "平台标识",
+          "note": "web_player：web 播放器<br />android：安卓端"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于 Cookie）"
+        }
+      ]
+    },
+    {
+      "name": "举报弹幕",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/dm/report/add",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/danmaku/action.md#举报弹幕",
+      "notes": "认证方式：Cookie（SESSDATA）或APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP登录Token"
+        },
+        {
+          "name": "cid",
+          "type": "num",
+          "required": true,
+          "description": "视频cid"
+        },
+        {
+          "name": "dmid",
+          "type": "num",
+          "required": true,
+          "description": "弹幕dmid"
+        },
+        {
+          "name": "reason",
+          "type": "num",
+          "required": true,
+          "description": "举报类型",
+          "note": "**类型代码见下表**"
+        },
+        {
+          "name": "content",
+          "type": "str",
+          "required": false,
+          "description": "其他举报备注",
+          "note": "`reason=11`时有效"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    },
+    {
+      "name": "保护&删除弹幕",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/v2/dm/edit/state",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/danmaku/action.md#保护&删除弹幕",
+      "notes": "认证方式：Cookie（SESSDATA） 或APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP登录Token"
+        },
+        {
+          "name": "type",
+          "type": "num",
+          "required": true,
+          "description": "弹幕类选择",
+          "note": "1：视频弹幕"
+        },
+        {
+          "name": "oid",
+          "type": "num",
+          "required": true,
+          "description": "视频cid"
+        },
+        {
+          "name": "dmids",
+          "type": "array",
+          "required": true,
+          "description": "弹幕dmid",
+          "note": "多个id之间用`,`分隔"
+        },
+        {
+          "name": "state",
+          "type": "num",
+          "required": true,
+          "description": "操作代码",
+          "note": "1：删除弹幕<br />2：弹幕保护<br />3：取消保护"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    },
+    {
+      "name": "修改字幕池",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/v2/dm/edit/pool",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/danmaku/action.md#修改字幕池",
+      "notes": "认证方式：Cookie（SESSDATA） 或APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP登录Token"
+        },
+        {
+          "name": "type",
+          "type": "num",
+          "required": true,
+          "description": "弹幕类选择",
+          "note": "1：视频弹幕"
+        },
+        {
+          "name": "oid",
+          "type": "num",
+          "required": true,
+          "description": "视频cid"
+        },
+        {
+          "name": "dmids",
+          "type": "array",
+          "required": true,
+          "description": "弹幕dmid",
+          "note": "多个id之间用`,`分隔"
+        },
+        {
+          "name": "pool",
+          "type": "num",
+          "required": true,
+          "description": "操作代码",
+          "note": "0：移出字幕池<br />1：移入字幕池"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "category": "live",
+  "subtopic": "live_vote",
+  "source": [
+    "docs/live/live_vote.md"
+  ],
+  "generated_at": "2026-08-22T14:03:11+08:00",
+  "endpoints": [
+    {
+      "name": "查询投票信息",
+      "method": "GET",
+      "url": "https://api.live.bilibili.com/xlive/app-room/v1/dm/interaction/votePanel",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/live_vote.md#查询投票信息",
+      "notes": "认证方式: Cookie (SESSDATA)",
+      "params": [
+        {
+          "name": "room_id",
+          "type": "num",
+          "required": true,
+          "description": "直播间id",
+          "note": "必须为登录信息对应的直播间"
+        }
+      ]
+    },
+    {
+      "name": "查询投票历史",
+      "method": "GET",
+      "url": "https://api.live.bilibili.com/xlive/app-room/v1/dm/interaction/voteHistory",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/live_vote.md#查询投票历史",
+      "notes": "认证方式: Cookie (SESSDATA)",
+      "params": [
+        {
+          "name": "room_id",
+          "type": "num",
+          "required": true,
+          "description": "直播间id",
+          "note": "必须为登录信息对应的直播间"
+        }
+      ]
+    },
+    {
+      "name": "创建直播投票",
+      "method": "POST",
+      "url": "https://api.live.bilibili.com/xlive/app-room/v1/dm/interaction/createVote",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/live_vote.md#创建直播投票",
+      "notes": "认证方式: Cookie (SESSDATA); 鉴权方式: Cookie中`bili_jct`的值正确并与`csrf`相同",
+      "params": [
+        {
+          "name": "room_id",
+          "type": "num",
+          "required": true,
+          "description": "直播间id",
+          "note": "必须为登录信息对应的直播间"
+        },
+        {
+          "name": "duration",
+          "type": "num",
+          "required": true,
+          "description": "持续时间",
+          "note": "必须为整数，目前范围`0<d<10`"
+        },
+        {
+          "name": "question",
+          "type": "str",
+          "required": true,
+          "description": "投票问题"
+        },
+        {
+          "name": "option_a",
+          "type": "str",
+          "required": true,
+          "description": "选项A"
+        },
+        {
+          "name": "option_b",
+          "type": "str",
+          "required": true,
+          "description": "选项B"
+        },
+        {
+          "name": "template_id",
+          "type": "num",
+          "required": false,
+          "description": "投票模板id"
+        },
+        {
+          "name": "live_key",
+          "type": "str",
+          "required": false,
+          "description": "直播场次key",
+          "note": "需要更多信息"
+        },
+        {
+          "name": "sub_session_key",
+          "type": "str",
+          "required": false,
+          "description": "(?)",
+          "note": "需要更多信息"
+        },
+        {
+          "name": "csrf_token",
+          "type": "str",
+          "required": false,
+          "description": "CSRF Token（位于cookie）"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        },
+        {
+          "name": "visit_id",
+          "type": "str",
+          "required": false,
+          "description": "(?)",
+          "note": "作用尚不明确"
+        }
+      ]
+    },
+    {
+      "name": "中断直播投票",
+      "method": "POST",
+      "url": "https://api.live.bilibili.com/xlive/app-room/v1/dm/interaction/terminateVote",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/live_vote.md#中断直播投票",
+      "notes": "认证方式: Cookie (SESSDATA); 鉴权方式: Cookie中`bili_jct`的值正确并与`csrf`相同",
+      "params": [
+        {
+          "name": "interaction_id",
+          "type": "num",
+          "required": true,
+          "description": "投票互动id",
+          "note": "必须为该登录信息创建的投票"
+        },
+        {
+          "name": "room_id",
+          "type": "num",
+          "required": true,
+          "description": "直播间id",
+          "note": "必须为登录信息对应的直播间"
+        },
+        {
+          "name": "csrf_token",
+          "type": "str",
+          "required": false,
+          "description": "CSRF Token（位于cookie）"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        },
+        {
+          "name": "visit_id",
+          "type": "str",
+          "required": false,
+          "description": "(?)",
+          "note": "作用尚不明确"
+        }
+      ]
+    },
+    {
+      "name": "弹幕投票主播侧界面",
+      "method": "OTHER",
+      "url": "https://live.bilibili.com/p/html/live-app-guessing-game/anchor_vote.html",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/live_vote.md#弹幕投票主播侧界面",
+      "params": [
+        {
+          "name": "room_id",
+          "type": "num",
+          "required": true,
+          "description": "直播间id",
+          "note": "必须为自己的直播间"
+        }
+      ]
+    }
+  ]
+}

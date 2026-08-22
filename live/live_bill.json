@@ -1,0 +1,70 @@
+{
+  "category": "live",
+  "subtopic": "live_bill",
+  "source": [
+    "docs/live/live_bill.md"
+  ],
+  "generated_at": "2026-08-22T14:03:11+08:00",
+  "endpoints": [
+    {
+      "name": "获取所有礼物列表",
+      "method": "GET",
+      "url": "https://api.live.bilibili.com/gift/v1/master/getGiftTypes",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/live_bill.md#获取所有礼物列表",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": []
+    },
+    {
+      "name": "获取流水",
+      "method": "GET",
+      "url": "https://api.live.bilibili.com/xlive/revenue/v1/giftStream/getReceivedGiftStreamNextList",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/live_bill.md#获取流水",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "limit",
+          "type": "num",
+          "required": true,
+          "description": "一页有多少条目"
+        },
+        {
+          "name": "coin_type",
+          "type": "num",
+          "required": true,
+          "description": "礼物类型",
+          "note": "0 为所有，1 为电池礼物，2 为银瓜子礼物"
+        },
+        {
+          "name": "begin_time",
+          "type": "unknown",
+          "required": true,
+          "description": "流水的日期",
+          "note": "格式为 yyyy-MM-dd"
+        },
+        {
+          "name": "uname",
+          "type": "unknown",
+          "required": false,
+          "description": "筛选的用户名"
+        },
+        {
+          "name": "last_id",
+          "type": "num",
+          "required": true,
+          "description": "上一页页末的礼物列表 id",
+          "note": "见下方 `list` 数组说明"
+        },
+        {
+          "name": "gift_id",
+          "type": "num",
+          "required": false,
+          "description": "筛选的礼物 id"
+        }
+      ]
+    }
+  ]
+}

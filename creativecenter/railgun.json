@@ -1,0 +1,61 @@
+{
+  "category": "creativecenter",
+  "subtopic": "railgun",
+  "source": [
+    "docs/creativecenter/railgun.md"
+  ],
+  "generated_at": "2026-08-22T14:03:07+08:00",
+  "endpoints": [
+    {
+      "name": "获取电磁力等级（web端）",
+      "method": "GET",
+      "url": "https://api.bilibili.com/studio/up-rating/v3/rating/info",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/creativecenter/railgun.md#获取电磁力等级（web端）",
+      "notes": "认证方式：仅可Cookie（SESSDATA）",
+      "params": []
+    },
+    {
+      "name": "（失效）获取电磁力详细数值（双端）",
+      "method": "GET",
+      "url": "https://api.bilibili.com/studio/up-rating/rating/summary",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/creativecenter/railgun.md#（失效）获取电磁力详细数值（双端）",
+      "notes": "认证方式：Cookie（SESSDATA）或APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP登录Token"
+        }
+      ]
+    },
+    {
+      "name": "获取电磁力数值历史变化（双端）",
+      "method": "GET",
+      "url": "https://api.bilibili.com/studio/up-rating/rating/history",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/creativecenter/railgun.md#获取电磁力数值历史变化（双端）",
+      "notes": "认证方式：Cookie（SESSDATA）或APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP登录Token"
+        },
+        {
+          "name": "type",
+          "type": "num",
+          "required": true,
+          "description": "目标数据类型",
+          "note": "类型代码见下表"
+        }
+      ]
+    }
+  ]
+}

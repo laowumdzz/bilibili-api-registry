@@ -1,0 +1,214 @@
+{
+  "category": "live",
+  "subtopic": "info",
+  "source": [
+    "docs/live/info.md"
+  ],
+  "generated_at": "2026-08-22T14:03:11+08:00",
+  "endpoints": [
+    {
+      "name": "获取直播间信息",
+      "method": "GET",
+      "url": "https://api.live.bilibili.com/room/v1/Room/get_info",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/info.md#获取直播间信息",
+      "params": [
+        {
+          "name": "room_id",
+          "type": "num",
+          "required": true,
+          "description": "直播间号",
+          "note": "可以为短号"
+        }
+      ]
+    },
+    {
+      "name": "获取用户对应的直播间状态",
+      "method": "GET",
+      "url": "https://api.live.bilibili.com/room/v1/Room/getRoomInfoOld",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/info.md#获取用户对应的直播间状态",
+      "params": [
+        {
+          "name": "mid",
+          "type": "num",
+          "required": true,
+          "description": "目标用户mid"
+        }
+      ]
+    },
+    {
+      "name": "获取房间页初始化信息",
+      "method": "GET",
+      "url": "https://api.live.bilibili.com/room/v1/Room/room_init",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/info.md#获取房间页初始化信息",
+      "params": [
+        {
+          "name": "id",
+          "type": "num",
+          "required": true,
+          "description": "目标直播间号（短号）"
+        }
+      ]
+    },
+    {
+      "name": "获取主播信息",
+      "method": "GET",
+      "url": "https://api.live.bilibili.com/live_user/v1/Master/info",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/info.md#获取主播信息",
+      "params": [
+        {
+          "name": "uid",
+          "type": "num",
+          "required": true,
+          "description": "目标用户mid"
+        }
+      ]
+    },
+    {
+      "name": "获取直播间基本信息",
+      "method": "GET",
+      "url": "https://api.live.bilibili.com/xlive/web-room/v1/index/getRoomBaseInfo",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/info.md#获取直播间基本信息",
+      "params": [
+        {
+          "name": "req_biz",
+          "type": "str",
+          "required": true,
+          "description": "`web_room_componet`"
+        },
+        {
+          "name": "room_ids",
+          "type": "num",
+          "required": false,
+          "description": "直播间短ID",
+          "note": "多个重复该参数即可"
+        }
+      ]
+    },
+    {
+      "name": "批量查询直播间状态",
+      "method": "GET",
+      "url": "https://api.live.bilibili.com/room/v1/Room/get_status_info_by_uids",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/info.md#批量查询直播间状态",
+      "notes": "认证方式：无 (无需添加Cookie)",
+      "params": [
+        {
+          "name": "uids[]",
+          "type": "array",
+          "required": true,
+          "description": "要查询的主播 mid"
+        },
+        {
+          "name": "uids",
+          "type": "array",
+          "required": true,
+          "description": "要查询的主播 mid"
+        }
+      ]
+    },
+    {
+      "name": "获取直播间信息",
+      "method": "GET",
+      "url": "https://api.live.bilibili.com/xlive/web-room/v2/index/getRoomPlayInfo",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/info.md#获取直播间信息",
+      "notes": "认证方式：无 (无需添加Cookie)",
+      "params": [
+        {
+          "name": "room_id",
+          "type": "num",
+          "required": false,
+          "description": "直播间id"
+        },
+        {
+          "name": "protocol",
+          "type": "str",
+          "required": false,
+          "description": "直播协议",
+          "note": "0：http_stream<br/>1：http_hls<br/>可多选, 使用英文逗号分隔"
+        },
+        {
+          "name": "format",
+          "type": "str",
+          "required": false,
+          "description": "格式",
+          "note": "0：flv<br/>1：ts<br/>2：fmp4<br/>可多选, 使用英文逗号分隔"
+        },
+        {
+          "name": "codec",
+          "type": "str",
+          "required": false,
+          "description": "编码格式",
+          "note": "0：AVC<br/>1：HEVC<br/>可多选, 使用英文逗号分隔"
+        },
+        {
+          "name": "qn",
+          "type": "num",
+          "required": false,
+          "description": "清晰度编码",
+          "note": "默认`150`<br/>[清晰度代码](#清晰度代码)"
+        },
+        {
+          "name": "platform",
+          "type": "str",
+          "required": false,
+          "description": "`web`"
+        },
+        {
+          "name": "ptype",
+          "type": "num",
+          "required": false,
+          "description": "`8`"
+        },
+        {
+          "name": "dolby",
+          "type": "num",
+          "required": false,
+          "description": "`5`"
+        },
+        {
+          "name": "panorama",
+          "type": "num",
+          "required": false,
+          "description": "`1`"
+        },
+        {
+          "name": "only_audio",
+          "type": "num",
+          "required": false,
+          "description": "是否为音频流",
+          "note": "默认为视频流，`1` 为音频流"
+        }
+      ]
+    },
+    {
+      "name": "获取直播间主播信息",
+      "method": "GET",
+      "url": "https://api.live.bilibili.com/live_user/v1/UserInfo/get_anchor_in_room",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/info.md#获取直播间主播信息",
+      "params": [
+        {
+          "name": "roomid",
+          "type": "num",
+          "required": true,
+          "description": "直播间号",
+          "note": "可以为短号"
+        }
+      ]
+    }
+  ]
+}

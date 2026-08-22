@@ -1,0 +1,67 @@
+{
+  "category": "live",
+  "subtopic": "follow_up_live",
+  "source": [
+    "docs/live/follow_up_live.md"
+  ],
+  "generated_at": "2026-08-22T14:03:11+08:00",
+  "endpoints": [
+    {
+      "name": "用户关注的所有UP的直播情况",
+      "method": "GET",
+      "url": "https://api.live.bilibili.com/xlive/web-ucenter/user/following",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/follow_up_live.md#用户关注的所有UP的直播情况",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "page",
+          "type": "num",
+          "required": false,
+          "description": "页码",
+          "note": "默认为`1`"
+        },
+        {
+          "name": "page_size",
+          "type": "num",
+          "required": false,
+          "description": "每页的数据数量",
+          "note": "有效值`1`-`10`, 默认为`10`"
+        },
+        {
+          "name": "ignoreRecord",
+          "type": "num",
+          "required": false,
+          "description": "",
+          "note": "**尚不明确**<br />一般为`1`"
+        },
+        {
+          "name": "hit_ab",
+          "type": "bool",
+          "required": false,
+          "description": "",
+          "note": "**尚不明确**<br />建议用`true`, 不填为`false`"
+        }
+      ]
+    },
+    {
+      "name": "用户关注的所有UP且正在直播的列表（PC端）",
+      "method": "GET",
+      "url": "https://api.live.bilibili.com/xlive/web-ucenter/v1/xfetter/GetWebList",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/follow_up_live.md#用户关注的所有UP且正在直播的列表（PC端）",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "hit_ab",
+          "type": "bool",
+          "required": false,
+          "description": "会影响到json回复中部分字段的值，具体的影响效果会在下表列出。",
+          "note": "默认为true，不填为false"
+        }
+      ]
+    }
+  ]
+}

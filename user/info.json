@@ -1,0 +1,128 @@
+{
+  "category": "user",
+  "subtopic": "info",
+  "source": [
+    "docs/user/info.md"
+  ],
+  "generated_at": "2026-08-22T14:03:15+08:00",
+  "endpoints": [
+    {
+      "name": "用户空间详细信息",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/space/wbi/acc/info",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/info.md#用户空间详细信息",
+      "notes": "认证方式：Cookie（SESSDATA）; 鉴权方式：[Wbi 签名](../misc/sign/wbi.md), Cookie (包含 SESSDATA 与空值的总项数大于等于 3)",
+      "params": [
+        {
+          "name": "mid",
+          "type": "num",
+          "required": true,
+          "description": "目标用户mid"
+        },
+        {
+          "name": "w_rid",
+          "type": "str",
+          "required": true,
+          "description": "Wbi 签名",
+          "note": "详见 [Wbi 签名](../misc/sign/wbi.md)"
+        },
+        {
+          "name": "wts",
+          "type": "num",
+          "required": true,
+          "description": "当前时间戳",
+          "note": "详见 [Wbi 签名](../misc/sign/wbi.md)"
+        }
+      ]
+    },
+    {
+      "name": "用户名片信息",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/web-interface/card",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/info.md#用户名片信息",
+      "params": [
+        {
+          "name": "mid",
+          "type": "num",
+          "required": true,
+          "description": "目标用户mid"
+        },
+        {
+          "name": "photo",
+          "type": "bool",
+          "required": false,
+          "description": "是否请求用户主页头图",
+          "note": "true：是<br />false：否"
+        }
+      ]
+    },
+    {
+      "name": "登录用户空间详细信息",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/space/myinfo",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/info.md#登录用户空间详细信息",
+      "notes": "认证方式：Cookie(SESSDATA)",
+      "params": []
+    },
+    {
+      "name": "多用户详细信息",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/polymer/pc-electron/v1/user/cards",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/info.md#多用户详细信息",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "uids",
+          "type": "array",
+          "required": true,
+          "description": "目标用户的mid列表",
+          "note": "每个成员间用`,`分隔，最多50个成员"
+        }
+      ]
+    },
+    {
+      "name": "多用户详细信息2",
+      "method": "GET",
+      "url": "https://api.vc.bilibili.com/account/v1/user/cards",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/info.md#多用户详细信息2",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "uids",
+          "type": "array",
+          "required": true,
+          "description": "目标用户的mid列表",
+          "note": "每个成员间用`,`分隔，最多50个成员，若超过此限制则返回的`data`数组为空"
+        }
+      ]
+    },
+    {
+      "name": "多用户详细信息3",
+      "method": "GET",
+      "url": "https://api.vc.bilibili.com/x/im/user_infos",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/info.md#多用户详细信息3",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "uids",
+          "type": "array",
+          "required": true,
+          "description": "目标用户的mid列表",
+          "note": "每个成员间用`,`分隔"
+        }
+      ]
+    }
+  ]
+}

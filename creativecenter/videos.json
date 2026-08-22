@@ -1,0 +1,52 @@
+{
+  "category": "creativecenter",
+  "subtopic": "videos",
+  "source": [
+    "docs/creativecenter/videos.md"
+  ],
+  "generated_at": "2026-08-22T14:03:07+08:00",
+  "endpoints": [
+    {
+      "name": "获取稿件列表",
+      "method": "GET",
+      "url": "https://member.bilibili.com/x2/creative/web/archives/sp",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/creativecenter/videos.md#获取稿件列表",
+      "notes": "认证方式: Cookie (SESSDATA)",
+      "params": [
+        {
+          "name": "pn",
+          "type": "num",
+          "required": true,
+          "description": "页码",
+          "note": "默认为 1"
+        },
+        {
+          "name": "ps",
+          "type": "num",
+          "required": true,
+          "description": "每页数量",
+          "note": "默认为 10, 留空为 100"
+        }
+      ]
+    },
+    {
+      "name": "视频基础信息",
+      "method": "GET",
+      "url": "https://member.bilibili.com/x/web/archive/videos",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/creativecenter/videos.md#视频基础信息",
+      "notes": "认证方式: Cookie (SESSDATA)",
+      "params": [
+        {
+          "name": "aid",
+          "type": "num",
+          "required": true,
+          "description": "av 号"
+        }
+      ]
+    }
+  ]
+}

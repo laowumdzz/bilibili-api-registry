@@ -1,0 +1,73 @@
+{
+  "category": "note",
+  "subtopic": "info",
+  "source": [
+    "docs/note/info.md"
+  ],
+  "generated_at": "2026-08-22T14:03:14+08:00",
+  "endpoints": [
+    {
+      "name": "查询该稿件是否禁止笔记",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/note/is_forbid",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/note/info.md#查询该稿件是否禁止笔记",
+      "params": [
+        {
+          "name": "aid",
+          "type": "num",
+          "required": true,
+          "description": "稿件avid"
+        }
+      ]
+    },
+    {
+      "name": "查询私有笔记内容",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/note/info",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/note/info.md#查询私有笔记内容",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "oid",
+          "type": "num",
+          "required": true,
+          "description": "目标id"
+        },
+        {
+          "name": "oid_type",
+          "type": "num",
+          "required": true,
+          "description": "目标id类型",
+          "note": "`0`视频(oid=avid)"
+        },
+        {
+          "name": "note_id",
+          "type": "num",
+          "required": true,
+          "description": "笔记id"
+        }
+      ]
+    },
+    {
+      "name": "查询公开笔记内容",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/note/publish/info",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/note/info.md#查询公开笔记内容",
+      "params": [
+        {
+          "name": "cvid",
+          "type": "num",
+          "required": true,
+          "description": "笔记对应的专栏cvid",
+          "note": "非笔记id"
+        }
+      ]
+    }
+  ]
+}

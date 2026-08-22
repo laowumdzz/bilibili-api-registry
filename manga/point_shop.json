@@ -1,0 +1,85 @@
+{
+  "category": "manga",
+  "subtopic": "point_shop",
+  "source": [
+    "docs/manga/point_shop.md"
+  ],
+  "generated_at": "2026-08-22T14:03:12+08:00",
+  "endpoints": [
+    {
+      "name": "获取当前持有点数",
+      "method": "POST",
+      "url": "https://manga.bilibili.com/twirp/pointshop.v1.Pointshop/GetUserPoint",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/manga/point_shop.md#获取当前持有点数",
+      "notes": "认证方式：Cookie（SESSDATA）/ APP",
+      "params": []
+    },
+    {
+      "name": "获取兑换奖品列表",
+      "method": "POST",
+      "url": "https://manga.bilibili.com/twirp/pointshop.v1.Pointshop/ListProduct",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/manga/point_shop.md#获取兑换奖品列表",
+      "params": []
+    },
+    {
+      "name": "兑换物品",
+      "method": "POST",
+      "url": "https://manga.bilibili.com/twirp/pointshop.v1.Pointshop/Exchange",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/manga/point_shop.md#兑换物品",
+      "notes": "认证方式：Cookie（SESSDATA）/ APP",
+      "params": [
+        {
+          "name": "product_id",
+          "type": "str",
+          "required": true,
+          "description": "物品id"
+        },
+        {
+          "name": "product_num",
+          "type": "num",
+          "required": true,
+          "description": "兑换个数"
+        },
+        {
+          "name": "point",
+          "type": "num",
+          "required": true,
+          "description": "物品所需点数",
+          "note": "现价（real_cost）"
+        }
+      ]
+    },
+    {
+      "name": "获取兑换历史记录",
+      "method": "POST",
+      "url": "https://manga.bilibili.com/twirp/activity.v1.Activity/GetPrizeList",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/manga/point_shop.md#获取兑换历史记录",
+      "notes": "认证方式：Cookie（SESSDATA）/ APP",
+      "params": [
+        {
+          "name": "act_id",
+          "type": "num",
+          "required": true,
+          "description": "固定值：90018"
+        }
+      ]
+    },
+    {
+      "name": "获取玩法说明",
+      "method": "POST",
+      "url": "https://manga.bilibili.com/twirp/pointshop.v1.Pointshop/GetExchangeRule",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/manga/point_shop.md#获取玩法说明",
+      "params": []
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "category": "creativecenter",
+  "subtopic": "statistics&data",
+  "source": [
+    "docs/creativecenter/statistics&data.md"
+  ],
+  "generated_at": "2026-08-22T14:03:07+08:00",
+  "endpoints": [
+    {
+      "name": "UP主视频状态数据",
+      "method": "GET",
+      "url": "https://member.bilibili.com/x/web/index/stat",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/creativecenter/statistics&data.md#UP主视频状态数据",
+      "notes": "认证方式：仅可Cookie（SESSDATA）",
+      "params": []
+    },
+    {
+      "name": "新版UP主视频数据比较",
+      "method": "GET",
+      "url": "https://member.bilibili.com/x/web/data/archive_diagnose/compare",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/creativecenter/statistics&data.md#新版UP主视频数据比较",
+      "notes": "认证方式：仅可Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "t",
+          "type": "num",
+          "required": false,
+          "description": "时间戳"
+        },
+        {
+          "name": "size",
+          "type": "num",
+          "required": false,
+          "description": "比较最近的N条视频",
+          "note": "似乎没有最大值，或者最大值很大"
+        }
+      ]
+    },
+    {
+      "name": "UP主专栏状态数据",
+      "method": "GET",
+      "url": "https://member.bilibili.com/x/web/data/article",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/creativecenter/statistics&data.md#UP主专栏状态数据",
+      "notes": "认证方式：仅可Cookie（SESSDATA）",
+      "params": []
+    },
+    {
+      "name": "视频数据增量趋势",
+      "method": "GET",
+      "url": "https://member.bilibili.com/x/web/data/pandect",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/creativecenter/statistics&data.md#视频数据增量趋势",
+      "notes": "认证方式：仅可Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "type",
+          "type": "num",
+          "required": true,
+          "description": "目标数据类型",
+          "note": "类型代码见下表"
+        }
+      ]
+    },
+    {
+      "name": "专栏数据增量趋势",
+      "method": "GET",
+      "url": "https://member.bilibili.com/x/web/data/article/thirty",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/creativecenter/statistics&data.md#专栏数据增量趋势",
+      "notes": "认证方式：仅可Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "type",
+          "type": "num",
+          "required": true,
+          "description": "目标数据类型",
+          "note": "类型代码见下表"
+        }
+      ]
+    },
+    {
+      "name": "稿件操作来源占比情况",
+      "method": "GET",
+      "url": "https://member.bilibili.com/x/web/data/survey",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/creativecenter/statistics&data.md#稿件操作来源占比情况",
+      "notes": "认证方式：仅可Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "type",
+          "type": "num",
+          "required": true,
+          "description": "目标数据类型",
+          "note": "类型代码见下表"
+        }
+      ]
+    },
+    {
+      "name": "播放来源占比情况（平台及方式）",
+      "method": "GET",
+      "url": "https://member.bilibili.com/x/web/data/playsource",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/creativecenter/statistics&data.md#播放来源占比情况（平台及方式）",
+      "notes": "认证方式：仅可Cookie（SESSDATA）",
+      "params": []
+    },
+    {
+      "name": "播放分布情况（粉丝与路人）",
+      "method": "GET",
+      "url": "https://member.bilibili.com/x/web/data/base",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/creativecenter/statistics&data.md#播放分布情况（粉丝与路人）",
+      "notes": "认证方式：仅可Cookie（SESSDATA）",
+      "params": []
+    }
+  ]
+}

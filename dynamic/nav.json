@@ -1,0 +1,35 @@
+{
+  "category": "dynamic",
+  "subtopic": "nav",
+  "source": [
+    "docs/dynamic/nav.md"
+  ],
+  "generated_at": "2026-08-22T14:03:09+08:00",
+  "endpoints": [
+    {
+      "name": "获取导航栏动态列表",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/feed/nav",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/dynamic/nav.md#获取导航栏动态列表",
+      "notes": "认证方式：Cookie(SESSDATA)",
+      "params": [
+        {
+          "name": "update_baseline",
+          "type": "num",
+          "required": false,
+          "description": "更新基线",
+          "note": "获取新动态时使用"
+        },
+        {
+          "name": "offset",
+          "type": "num",
+          "required": false,
+          "description": "分页偏移量",
+          "note": "翻页时使用"
+        }
+      ]
+    }
+  ]
+}

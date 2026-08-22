@@ -1,0 +1,34 @@
+{
+  "category": "login",
+  "subtopic": "exit",
+  "source": [
+    "docs/login/exit.md"
+  ],
+  "generated_at": "2026-08-22T14:03:18+08:00",
+  "endpoints": [
+    {
+      "name": "退出登录(web端)",
+      "method": "POST",
+      "url": "https://passport.bilibili.com/login/exit/v2",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/login/exit.md#退出登录(web端)",
+      "notes": "认证方式：Cookie",
+      "params": [
+        {
+          "name": "biliCSRF",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token (位于 cookie 中的 `bili_jct`)"
+        },
+        {
+          "name": "gourl",
+          "type": "str",
+          "required": false,
+          "description": "成功后跳转到的页面",
+          "note": "默认为`javascript:history.go(-1)`"
+        }
+      ]
+    }
+  ]
+}

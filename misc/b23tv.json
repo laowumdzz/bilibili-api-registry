@@ -1,0 +1,175 @@
+{
+  "category": "misc",
+  "subtopic": "b23tv",
+  "source": [
+    "docs/misc/b23tv.md"
+  ],
+  "generated_at": "2026-08-22T14:03:13+08:00",
+  "endpoints": [
+    {
+      "name": "任意短链",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/share/click",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/misc/b23tv.md#任意短链",
+      "params": []
+    },
+    {
+      "name": "任意短链",
+      "method": "POST",
+      "url": "https://api.biliapi.net/x/share/click",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/misc/b23tv.md#任意短链",
+      "notes": "认证方式: 仅APP, 但实际上形同虚设",
+      "params": [
+        {
+          "name": "buvid",
+          "type": "str",
+          "required": true,
+          "description": "设备 BUVID",
+          "note": "实际任意非空字符串即可"
+        },
+        {
+          "name": "build",
+          "type": "num",
+          "required": true,
+          "description": "客户端版本号",
+          "note": "大于 `5520400` 的任意有效整数, 如 `7710300`"
+        },
+        {
+          "name": "platform",
+          "type": "str",
+          "required": true,
+          "description": "客户端平台",
+          "note": "实际任意非空字符串即可"
+        },
+        {
+          "name": "share_channel",
+          "type": "str",
+          "required": true,
+          "description": "分享方式?",
+          "note": "COPY"
+        },
+        {
+          "name": "share_mode",
+          "type": "num",
+          "required": true,
+          "description": "分享模式?",
+          "note": "任意有效正整数, 常见 `1`, `3`, `4`"
+        },
+        {
+          "name": "share_id",
+          "type": "str",
+          "required": true,
+          "description": "分享 ID",
+          "note": "见下方对照表"
+        },
+        {
+          "name": "share_origin",
+          "type": "str",
+          "required": true,
+          "description": "分享来源?",
+          "note": "见下方对照表"
+        },
+        {
+          "name": "oid",
+          "type": "num",
+          "required": true,
+          "description": "对象 ID",
+          "note": "见下方对照表"
+        },
+        {
+          "name": "object_extra_fields",
+          "type": "object",
+          "required": false,
+          "description": "额外字段?",
+          "note": "如 `{\"jumpfrom_id\":30104}` `{\"epid\":\"409808\",\"cid\":\"1398781253\"}` `{\"season_type\":\"1\",\"season_id\":\"39481\",\"epid\":\"425006\",\"dubbing_support\":false,\"background_audio\":false,\"role_audio_list\":false}`"
+        },
+        {
+          "name": "panel_type",
+          "type": "num",
+          "required": false,
+          "description": "面板类型?",
+          "note": "1"
+        },
+        {
+          "name": "share_title",
+          "type": "str",
+          "required": false,
+          "description": "分享标题?",
+          "note": "分享标题"
+        },
+        {
+          "name": "share_content",
+          "type": "str",
+          "required": false,
+          "description": "分享内容?",
+          "note": "分享内容, 当 oid 存在时无意义<s>(可是 oid 不可能不存在啊)</s>"
+        },
+        {
+          "name": "share_pattern",
+          "type": "num",
+          "required": false,
+          "description": "分享模式?",
+          "note": "0"
+        },
+        {
+          "name": "share_session_id",
+          "type": "str",
+          "required": false,
+          "description": "分享会话 ID?",
+          "note": "各部分用 `-` 分隔的小写的一串 UUID"
+        },
+        {
+          "name": "ts",
+          "type": "num",
+          "required": false,
+          "description": "UNIX 秒级时间戳"
+        },
+        {
+          "name": "code",
+          "type": "num",
+          "required": false,
+          "description": "0",
+          "note": "恒为 0"
+        },
+        {
+          "name": "message",
+          "type": "str",
+          "required": false,
+          "description": "0",
+          "note": "恒为 0"
+        },
+        {
+          "name": "ttl",
+          "type": "num",
+          "required": false,
+          "description": "1",
+          "note": "恒为 1"
+        },
+        {
+          "name": "data",
+          "type": "object",
+          "required": false,
+          "description": "信息本体"
+        },
+        {
+          "name": "content",
+          "type": "str",
+          "required": false,
+          "description": "短链内容",
+          "note": "若失败则不存在"
+        },
+        {
+          "name": "count",
+          "type": "num",
+          "required": false,
+          "description": "0",
+          "note": "恒为 0"
+        }
+      ]
+    }
+  ]
+}

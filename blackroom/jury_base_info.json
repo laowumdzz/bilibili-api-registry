@@ -1,0 +1,88 @@
+{
+  "category": "blackroom",
+  "subtopic": "jury_base_info",
+  "source": [
+    "docs/blackroom/jury_base_info.md"
+  ],
+  "generated_at": "2026-08-22T14:03:19+08:00",
+  "endpoints": [
+    {
+      "name": "基本数据",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/credit/v2/jury/jury",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/blackroom/jury_base_info.md#基本数据",
+      "notes": "认证方式：Cookie（SESSDATA）或 APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP 登录 Token"
+        }
+      ]
+    },
+    {
+      "name": "基本数据(旧API)",
+      "method": "OTHER",
+      "url": "https://api.bilibili.com/x/credit/jury/jury",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/blackroom/jury_base_info.md#基本数据(旧API)",
+      "params": []
+    },
+    {
+      "name": "统计信息",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/credit/v2/jury/kpi",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/blackroom/jury_base_info.md#统计信息",
+      "notes": "认证方式：Cookie",
+      "params": [
+        {
+          "name": "term_id",
+          "type": "num",
+          "required": false,
+          "description": "任期 id",
+          "note": "未传参或留空时，**只**返回最近一次已结束的任期的数据"
+        }
+      ]
+    },
+    {
+      "name": "统计信息(旧API)",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/credit/jury/kpi",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/blackroom/jury_base_info.md#统计信息(旧API)",
+      "notes": "认证方式：Cookie（SESSDATA）或APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP登录Token"
+        }
+      ]
+    },
+    {
+      "name": "检查申请风纪委员会资格",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/credit/v2/jury/requirement",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/blackroom/jury_base_info.md#检查申请风纪委员会资格",
+      "notes": "新版; 认证方式：Cookie（SESSDATA）或APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP登录Token"
+        }
+      ]
+    }
+  ]
+}

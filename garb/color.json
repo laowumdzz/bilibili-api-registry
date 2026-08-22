@@ -1,0 +1,71 @@
+{
+  "category": "garb",
+  "subtopic": "color",
+  "source": [
+    "docs/garb/color.md"
+  ],
+  "generated_at": "2026-08-22T14:03:10+08:00",
+  "endpoints": [
+    {
+      "name": "获取主题色基本信息1",
+      "method": "GET",
+      "url": "https://club.bilibili.com/api/query.skin.list.do",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/garb/color.md#获取主题色基本信息1",
+      "notes": "鉴权方式：appkey; 认证方式：仅可APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP登录Token"
+        },
+        {
+          "name": "appkey",
+          "type": "str",
+          "required": true,
+          "description": "APP密钥"
+        },
+        {
+          "name": "build",
+          "type": "num",
+          "required": true,
+          "description": "版本",
+          "note": "可为`6082000`"
+        },
+        {
+          "name": "sign",
+          "type": "str",
+          "required": true,
+          "description": "APP签名"
+        }
+      ]
+    },
+    {
+      "name": "获取主题色基本信息2",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/garb/skin/color/list",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/garb/color.md#获取主题色基本信息2",
+      "notes": "认证方式：仅可Cookie",
+      "params": [
+        {
+          "name": "mobi_app",
+          "type": "str",
+          "required": false,
+          "description": "平台标识",
+          "note": "可为`android`"
+        },
+        {
+          "name": "build",
+          "type": "num",
+          "required": false,
+          "description": "版本",
+          "note": "可为`6082000`"
+        }
+      ]
+    }
+  ]
+}

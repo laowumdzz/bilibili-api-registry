@@ -1,0 +1,35 @@
+{
+  "category": "live",
+  "subtopic": "emoticons",
+  "source": [
+    "docs/live/emoticons.md"
+  ],
+  "generated_at": "2026-08-22T14:03:10+08:00",
+  "endpoints": [
+    {
+      "name": "获取直播间的表情包",
+      "method": "GET",
+      "url": "https://api.live.bilibili.com/xlive/web-ucenter/v2/emoticon/GetEmoticons",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/emoticons.md#获取直播间的表情包",
+      "notes": "认证方式: Cookie (SESSDATA)",
+      "params": [
+        {
+          "name": "platform",
+          "type": "unknown",
+          "required": true,
+          "description": "平台",
+          "note": "已知: `pc``android` `ios`"
+        },
+        {
+          "name": "room_id",
+          "type": "unknown",
+          "required": true,
+          "description": "直播间长号",
+          "note": "只支持 `room_id` 不支持 `short_id`"
+        }
+      ]
+    }
+  ]
+}

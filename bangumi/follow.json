@@ -1,0 +1,56 @@
+{
+  "category": "bangumi",
+  "subtopic": "follow",
+  "source": [
+    "docs/bangumi/follow.md"
+  ],
+  "generated_at": "2026-08-22T14:03:06+08:00",
+  "endpoints": [
+    {
+      "name": "追番",
+      "method": "POST",
+      "url": "https://api.bilibili.com/pgc/web/follow/add",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/bangumi/follow.md#追番",
+      "notes": "鉴权方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "season_id",
+          "type": "str",
+          "required": true,
+          "description": "剧集ssid"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "csrf token(位于cookies中的bili_jct)"
+        }
+      ]
+    },
+    {
+      "name": "取消追番",
+      "method": "POST",
+      "url": "https://api.bilibili.com/pgc/web/follow/del",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/bangumi/follow.md#取消追番",
+      "notes": "鉴权方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "season_id",
+          "type": "str",
+          "required": true,
+          "description": "剧集ssid"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "csrf token(位于cookies中的bili_jct)"
+        }
+      ]
+    }
+  ]
+}

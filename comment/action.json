@@ -1,0 +1,319 @@
+{
+  "category": "comment",
+  "subtopic": "action",
+  "source": [
+    "docs/comment/action.md"
+  ],
+  "generated_at": "2026-08-22T14:03:07+08:00",
+  "endpoints": [
+    {
+      "name": "发表评论",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/v2/reply/add",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/comment/action.md#发表评论",
+      "notes": "认证方式：Cookie（SESSDATA）或APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP登录Token"
+        },
+        {
+          "name": "type",
+          "type": "num",
+          "required": true,
+          "description": "评论区类型代码",
+          "note": "**[类型代码见表](readme.md#评论区类型代码)**"
+        },
+        {
+          "name": "oid",
+          "type": "num",
+          "required": true,
+          "description": "目标评论区id"
+        },
+        {
+          "name": "root",
+          "type": "num",
+          "required": false,
+          "description": "根评论rpid",
+          "note": "二级评论以上使用"
+        },
+        {
+          "name": "parent",
+          "type": "num",
+          "required": false,
+          "description": "父评论rpid",
+          "note": "二级评论同根评论id<br />大于二级评论为要回复的评论id"
+        },
+        {
+          "name": "message",
+          "type": "str",
+          "required": true,
+          "description": "发送评论内容",
+          "note": "最大1000字符<br />表情使用表情转义符"
+        },
+        {
+          "name": "plat",
+          "type": "num",
+          "required": false,
+          "description": "发送平台标识",
+          "note": "1：web端<br />2：安卓客户端<br />3：ios客户端<br />4：wp客户端<br />默认为1"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    },
+    {
+      "name": "点赞评论",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/v2/reply/action",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/comment/action.md#点赞评论",
+      "notes": "认证方式：Cookie（SESSDATA）或APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP登录Token"
+        },
+        {
+          "name": "type",
+          "type": "num",
+          "required": true,
+          "description": "评论区类型代码",
+          "note": "**[类型代码见表](readme.md#评论区类型代码)**"
+        },
+        {
+          "name": "oid",
+          "type": "num",
+          "required": true,
+          "description": "目标评论区id"
+        },
+        {
+          "name": "rpid",
+          "type": "num",
+          "required": true,
+          "description": "目标评论rpid"
+        },
+        {
+          "name": "action",
+          "type": "num",
+          "required": false,
+          "description": "操作代码",
+          "note": "默认为0<br />0：取消赞<br />1：点赞"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    },
+    {
+      "name": "点踩评论",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/v2/reply/hate",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/comment/action.md#点踩评论",
+      "notes": "认证方式：Cookie（SESSDATA）或APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP登录Token"
+        },
+        {
+          "name": "type",
+          "type": "num",
+          "required": true,
+          "description": "评论区类型代码",
+          "note": "**[类型代码见表](readme.md#评论区类型代码)**"
+        },
+        {
+          "name": "oid",
+          "type": "num",
+          "required": true,
+          "description": "目标评论区id"
+        },
+        {
+          "name": "rpid",
+          "type": "num",
+          "required": true,
+          "description": "目标评论rpid"
+        },
+        {
+          "name": "action",
+          "type": "num",
+          "required": false,
+          "description": "操作代码",
+          "note": "默认为0<br />0：取消踩<br />1：点踩"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    },
+    {
+      "name": "删除评论",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/v2/reply/del",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/comment/action.md#删除评论",
+      "notes": "认证方式：Cookie（SESSDATA）或APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP登录Token"
+        },
+        {
+          "name": "type",
+          "type": "num",
+          "required": true,
+          "description": "评论区类型代码",
+          "note": "**[类型代码见表](readme.md#评论区类型代码)**"
+        },
+        {
+          "name": "oid",
+          "type": "num",
+          "required": true,
+          "description": "目标评论区id"
+        },
+        {
+          "name": "rpid",
+          "type": "num",
+          "required": true,
+          "description": "目标评论rpid"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    },
+    {
+      "name": "置顶评论",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/v2/reply/top",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/comment/action.md#置顶评论",
+      "notes": "认证方式：Cookie（SESSDATA）或APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP登录Token"
+        },
+        {
+          "name": "type",
+          "type": "num",
+          "required": true,
+          "description": "评论区类型代码",
+          "note": "**[类型代码见表](readme.md#评论区类型代码)**"
+        },
+        {
+          "name": "oid",
+          "type": "num",
+          "required": true,
+          "description": "目标评论区id"
+        },
+        {
+          "name": "rpid",
+          "type": "num",
+          "required": true,
+          "description": "目标评论rpid"
+        },
+        {
+          "name": "action",
+          "type": "num",
+          "required": false,
+          "description": "操作代码",
+          "note": "默认为0<br />0：取消置顶<br />1：设为置顶"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    },
+    {
+      "name": "举报评论",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/v2/reply/report",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/comment/action.md#举报评论",
+      "notes": "认证方式：Cookie（SESSDATA）或APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP登录Token"
+        },
+        {
+          "name": "type",
+          "type": "num",
+          "required": true,
+          "description": "评论区类型代码",
+          "note": "**[类型代码见表](readme.md#评论区类型代码)**"
+        },
+        {
+          "name": "oid",
+          "type": "num",
+          "required": true,
+          "description": "目标评论区id"
+        },
+        {
+          "name": "rpid",
+          "type": "num",
+          "required": true,
+          "description": "目标评论rpid"
+        },
+        {
+          "name": "reason",
+          "type": "num",
+          "required": true,
+          "description": "举报类型",
+          "note": "**类型代码见下表**"
+        },
+        {
+          "name": "content",
+          "type": "str",
+          "required": false,
+          "description": "其他举报备注",
+          "note": "`reason=0`时有效"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    }
+  ]
+}

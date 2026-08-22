@@ -1,0 +1,368 @@
+{
+  "category": "creativecenter",
+  "subtopic": "season",
+  "source": [
+    "docs/creativecenter/season.md"
+  ],
+  "generated_at": "2026-08-22T14:03:07+08:00",
+  "endpoints": [
+    {
+      "name": "获取合集列表",
+      "method": "GET",
+      "url": "https://member.bilibili.com/x2/creative/web/seasons",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/creativecenter/season.md#获取合集列表",
+      "notes": "认证方式: Cookie (SESSDATA)",
+      "params": [
+        {
+          "name": "pn",
+          "type": "num",
+          "required": true,
+          "description": "页码",
+          "note": "默认为 1"
+        },
+        {
+          "name": "ps",
+          "type": "num",
+          "required": true,
+          "description": "每页数量",
+          "note": "默认为 30"
+        },
+        {
+          "name": "order",
+          "type": "str",
+          "required": false,
+          "description": "排序方式",
+          "note": "创建时间: ctime<br />修改时间: mtime"
+        },
+        {
+          "name": "sort",
+          "type": "str",
+          "required": false,
+          "description": "排序方式",
+          "note": "创建时间: asc<br />修改时间: desc"
+        },
+        {
+          "name": "draft",
+          "type": "num",
+          "required": false,
+          "description": "1",
+          "note": "作用尚不明确"
+        }
+      ]
+    },
+    {
+      "name": "添加视频到合集",
+      "method": "POST",
+      "url": "https://member.bilibili.com/x2/creative/web/season/section/episodes/add",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/creativecenter/season.md#添加视频到合集",
+      "notes": "认证方式: Cookie (SESSDATA)",
+      "params": [
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token (即 Cookies 中 bili_jct )"
+        },
+        {
+          "name": "episode",
+          "type": "array",
+          "required": true,
+          "description": "视频列表"
+        },
+        {
+          "name": "section_id",
+          "type": "num",
+          "required": true,
+          "description": "合集小节 ID"
+        },
+        {
+          "name": "aid",
+          "type": "num",
+          "required": true,
+          "description": "视频 aid"
+        },
+        {
+          "name": "cid",
+          "type": "num",
+          "required": true,
+          "description": "稿件 cid"
+        },
+        {
+          "name": "title",
+          "type": "str",
+          "required": true,
+          "description": "合集内单集标题"
+        },
+        {
+          "name": "charging_pay",
+          "type": "num",
+          "required": false,
+          "description": "0",
+          "note": "作用尚不明确"
+        }
+      ]
+    },
+    {
+      "name": "编辑合集小节",
+      "method": "POST",
+      "url": "https://member.bilibili.com/x2/creative/web/season/section/edit",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/creativecenter/season.md#编辑合集小节",
+      "notes": "认证方式: Cookie (SESSDATA)",
+      "params": [
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token (即 Cookies 中 bili_jct)"
+        },
+        {
+          "name": "section",
+          "type": "object",
+          "required": true,
+          "description": "小节信息"
+        },
+        {
+          "name": "sorts",
+          "type": "array",
+          "required": true,
+          "description": "排序列表"
+        },
+        {
+          "name": "id",
+          "type": "num",
+          "required": true,
+          "description": "小节 ID"
+        },
+        {
+          "name": "seasonId",
+          "type": "num",
+          "required": true,
+          "description": "合集 ID"
+        },
+        {
+          "name": "title",
+          "type": "str",
+          "required": true,
+          "description": "小节标题"
+        },
+        {
+          "name": "type",
+          "type": "num",
+          "required": true,
+          "description": "1"
+        },
+        {
+          "name": "id",
+          "type": "num",
+          "required": true,
+          "description": "合集内视频 ID"
+        },
+        {
+          "name": "order",
+          "type": "num",
+          "required": true,
+          "description": "排序位置"
+        }
+      ]
+    },
+    {
+      "name": "编辑合集信息",
+      "method": "POST",
+      "url": "https://member.bilibili.com/x2/creative/web/season/edit",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/creativecenter/season.md#编辑合集信息",
+      "notes": "认证方式: Cookie (SESSDATA)",
+      "params": [
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token (即 Cookies 中 bili_jct)"
+        },
+        {
+          "name": "season",
+          "type": "object",
+          "required": true,
+          "description": "合集信息"
+        },
+        {
+          "name": "sorts",
+          "type": "array",
+          "required": true,
+          "description": "排序列表"
+        },
+        {
+          "name": "id",
+          "type": "num",
+          "required": true,
+          "description": "合集 ID"
+        },
+        {
+          "name": "title",
+          "type": "str",
+          "required": true,
+          "description": "合集标题"
+        },
+        {
+          "name": "cover",
+          "type": "str",
+          "required": true,
+          "description": "封面图",
+          "note": "从 [上传封面](upload.md#上传封面) 处获取"
+        },
+        {
+          "name": "desc",
+          "type": "str",
+          "required": false,
+          "description": "合集简介"
+        },
+        {
+          "name": "season_price",
+          "type": "num",
+          "required": false,
+          "description": "0",
+          "note": "作用尚不明确"
+        },
+        {
+          "name": "isEnd",
+          "type": "num",
+          "required": false,
+          "description": "是否完结",
+          "note": "0：未完结<br />1：完结"
+        },
+        {
+          "name": "id",
+          "type": "num",
+          "required": true,
+          "description": "小节 ID"
+        },
+        {
+          "name": "sort",
+          "type": "num",
+          "required": true,
+          "description": "排序位置"
+        }
+      ]
+    },
+    {
+      "name": "删除合集",
+      "method": "POST",
+      "url": "https://member.bilibili.com/x2/creative/web/season/del",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/creativecenter/season.md#删除合集",
+      "notes": "认证方式: Cookie (SESSDATA)",
+      "params": [
+        {
+          "name": "id",
+          "type": "num",
+          "required": true,
+          "description": "合集 ID"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token (即 Cookie 中 bili_jct)"
+        }
+      ]
+    },
+    {
+      "name": "获取合集小节中的视频",
+      "method": "GET",
+      "url": "https://member.bilibili.com/x2/creative/web/season/section",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/creativecenter/season.md#获取合集小节中的视频",
+      "notes": "认证方式: Cookie (SESSDATA)",
+      "params": [
+        {
+          "name": "id",
+          "type": "num",
+          "required": true,
+          "description": "合集 ID"
+        }
+      ]
+    },
+    {
+      "name": "编辑投稿视频合集",
+      "method": "POST",
+      "url": "https://member.bilibili.com/x2/creative/web/season/switch",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/creativecenter/season.md#编辑投稿视频合集",
+      "notes": "认证方式：Cookie(SESSDATA)",
+      "params": [
+        {
+          "name": "t",
+          "type": "num",
+          "required": false,
+          "description": "当前时间",
+          "note": "UNIX 毫秒时间戳"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token (位于 Cookie 中 bili_jct)"
+        },
+        {
+          "name": "aid",
+          "type": "num",
+          "required": true,
+          "description": "视频 ID"
+        },
+        {
+          "name": "season_id",
+          "type": "num",
+          "required": false,
+          "description": "null",
+          "note": "必要"
+        },
+        {
+          "name": "section_id",
+          "type": "num",
+          "required": false,
+          "description": "null",
+          "note": "必要"
+        },
+        {
+          "name": "title",
+          "type": "str",
+          "required": true,
+          "description": "视频标题"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": false,
+          "description": "CSRF Token (位于 Cookie 中 bili_jct)"
+        }
+      ]
+    },
+    {
+      "name": "aid反查合集id",
+      "method": "GET",
+      "url": "https://member.bilibili.com/x2/creative/web/season/aid",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/creativecenter/season.md#aid反查合集id",
+      "notes": "认证方式：Cookie(SESSDATA)",
+      "params": [
+        {
+          "name": "id",
+          "type": "num",
+          "required": true,
+          "description": "视频 aid"
+        }
+      ]
+    }
+  ]
+}

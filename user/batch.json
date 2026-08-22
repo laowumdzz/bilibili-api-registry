@@ -1,0 +1,28 @@
+{
+  "category": "user",
+  "subtopic": "batch",
+  "source": [
+    "docs/user/batch.md"
+  ],
+  "generated_at": "2026-08-22T14:03:14+08:00",
+  "endpoints": [
+    {
+      "name": "动态",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/name-to-uid",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/batch.md#动态",
+      "notes": "认证方式: Cookie (SESSDATA)",
+      "params": [
+        {
+          "name": "names",
+          "type": "unknown",
+          "required": true,
+          "description": "用户名",
+          "note": "多个用户名以 `,` 分隔"
+        }
+      ]
+    }
+  ]
+}

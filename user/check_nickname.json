@@ -1,0 +1,27 @@
+{
+  "category": "user",
+  "subtopic": "check_nickname",
+  "source": [
+    "docs/user/check_nickname.md"
+  ],
+  "generated_at": "2026-08-22T14:03:15+08:00",
+  "endpoints": [
+    {
+      "name": "~~检查昵称（已失效）~~",
+      "method": "GET",
+      "url": "https://passport.bilibili.com/web/generic/check/nickname",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/check_nickname.md#~~检查昵称（已失效）~~",
+      "params": [
+        {
+          "name": "nickName",
+          "type": "str",
+          "required": true,
+          "description": "目标昵称",
+          "note": "最长为16字符"
+        }
+      ]
+    }
+  ]
+}

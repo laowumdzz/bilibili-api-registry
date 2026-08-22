@@ -1,0 +1,350 @@
+{
+  "category": "bangumi",
+  "subtopic": "info",
+  "source": [
+    "docs/bangumi/info.md"
+  ],
+  "generated_at": "2026-08-22T14:03:06+08:00",
+  "endpoints": [
+    {
+      "name": "剧集基本信息（mdid方式）",
+      "method": "GET",
+      "url": "https://api.bilibili.com/pgc/review/user",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/bangumi/info.md#剧集基本信息（mdid方式）",
+      "notes": "鉴权方式：Cookie（SESSDATA）或APP",
+      "params": [
+        {
+          "name": "media_id",
+          "type": "str",
+          "required": true,
+          "description": "剧集mdid"
+        }
+      ]
+    },
+    {
+      "name": "获取剧集明细（web端）（ssid/epid方式）",
+      "method": "GET",
+      "url": "https://api.bilibili.com/pgc/view/web/season",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/bangumi/info.md#获取剧集明细（web端）（ssid/epid方式）",
+      "params": [
+        {
+          "name": "season_id",
+          "type": "num",
+          "required": true,
+          "description": "番剧ssid",
+          "note": "season_id与ep_id任选其一"
+        },
+        {
+          "name": "ep_id",
+          "type": "num",
+          "required": true,
+          "description": "剧集epid",
+          "note": "season_id与ep_id任选其一"
+        }
+      ]
+    },
+    {
+      "name": "根对象 -> `result`对象 -> `section`数组中的对象 -> `episodes`数组中的对象 -> `stat_for_unity`对象",
+      "method": "GET",
+      "url": "https://api.bilibili.com/pgc/web/season/section",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/bangumi/info.md#根对象 -> `result`对象 -> `section`数组中的对象 -> `episodes`数组中的对象 -> `stat_for_unity`对象",
+      "notes": "鉴权方式：Cookie（SESSDATA）或APP",
+      "params": [
+        {
+          "name": "coin",
+          "type": "num",
+          "required": false,
+          "description": ""
+        },
+        {
+          "name": "danmaku",
+          "type": "object",
+          "required": false,
+          "description": ""
+        },
+        {
+          "name": "likes",
+          "type": "num",
+          "required": false,
+          "description": ""
+        },
+        {
+          "name": "reply",
+          "type": "num",
+          "required": false,
+          "description": ""
+        },
+        {
+          "name": "vt",
+          "type": "object",
+          "required": false,
+          "description": ""
+        },
+        {
+          "name": "icon",
+          "type": "str",
+          "required": false,
+          "description": ""
+        },
+        {
+          "name": "pure_text",
+          "type": "str",
+          "required": false,
+          "description": ""
+        },
+        {
+          "name": "text",
+          "type": "str",
+          "required": false,
+          "description": ""
+        },
+        {
+          "name": "value",
+          "type": "num",
+          "required": false,
+          "description": ""
+        },
+        {
+          "name": "icon",
+          "type": "str",
+          "required": false,
+          "description": ""
+        },
+        {
+          "name": "pure_text",
+          "type": "str",
+          "required": false,
+          "description": ""
+        },
+        {
+          "name": "text",
+          "type": "str",
+          "required": false,
+          "description": ""
+        },
+        {
+          "name": "value",
+          "type": "num",
+          "required": false,
+          "description": ""
+        },
+        {
+          "name": "coin",
+          "type": "num",
+          "required": false,
+          "description": ""
+        },
+        {
+          "name": "danmakus",
+          "type": "num",
+          "required": false,
+          "description": ""
+        },
+        {
+          "name": "likes",
+          "type": "num",
+          "required": false,
+          "description": ""
+        },
+        {
+          "name": "play",
+          "type": "num",
+          "required": false,
+          "description": ""
+        },
+        {
+          "name": "reply",
+          "type": "num",
+          "required": false,
+          "description": ""
+        },
+        {
+          "name": "vt",
+          "type": "num",
+          "required": false,
+          "description": ""
+        },
+        {
+          "name": "avatar",
+          "type": "str",
+          "required": false,
+          "description": ""
+        },
+        {
+          "name": "follower",
+          "type": "num",
+          "required": false,
+          "description": ""
+        },
+        {
+          "name": "is_follow",
+          "type": "num",
+          "required": false,
+          "description": ""
+        },
+        {
+          "name": "mid",
+          "type": "num",
+          "required": false,
+          "description": ""
+        },
+        {
+          "name": "uname",
+          "type": "str",
+          "required": false,
+          "description": ""
+        },
+        {
+          "name": "verify_type",
+          "type": "num",
+          "required": false,
+          "description": ""
+        },
+        {
+          "name": "verify_type2",
+          "type": "num",
+          "required": false,
+          "description": ""
+        },
+        {
+          "name": "season_id",
+          "type": "str",
+          "required": false,
+          "description": ""
+        },
+        {
+          "name": "season_type",
+          "type": "str",
+          "required": false,
+          "description": ""
+        },
+        {
+          "name": "sec_title",
+          "type": "str",
+          "required": false,
+          "description": ""
+        },
+        {
+          "name": "section_id",
+          "type": "str",
+          "required": false,
+          "description": ""
+        },
+        {
+          "name": "section_type",
+          "type": "str",
+          "required": false,
+          "description": ""
+        },
+        {
+          "name": "image",
+          "type": "str",
+          "required": false,
+          "description": ""
+        },
+        {
+          "name": "name",
+          "type": "str",
+          "required": false,
+          "description": ""
+        },
+        {
+          "name": "pid",
+          "type": "num",
+          "required": false,
+          "description": ""
+        },
+        {
+          "name": "bg_color",
+          "type": "str",
+          "required": false,
+          "description": ""
+        },
+        {
+          "name": "bg_style",
+          "type": "num",
+          "required": false,
+          "description": ""
+        },
+        {
+          "name": "border_color",
+          "type": "str",
+          "required": false,
+          "description": ""
+        },
+        {
+          "name": "text",
+          "type": "str",
+          "required": false,
+          "description": ""
+        },
+        {
+          "name": "text_color",
+          "type": "str",
+          "required": false,
+          "description": ""
+        },
+        {
+          "name": "area_limit",
+          "type": "num",
+          "required": false,
+          "description": ""
+        },
+        {
+          "name": "ban_area_show",
+          "type": "num",
+          "required": false,
+          "description": ""
+        },
+        {
+          "name": "follow",
+          "type": "num",
+          "required": false,
+          "description": ""
+        },
+        {
+          "name": "follow_status",
+          "type": "num",
+          "required": false,
+          "description": ""
+        },
+        {
+          "name": "login",
+          "type": "num",
+          "required": false,
+          "description": ""
+        },
+        {
+          "name": "pay",
+          "type": "num",
+          "required": false,
+          "description": ""
+        },
+        {
+          "name": "pay_pack_paid",
+          "type": "num",
+          "required": false,
+          "description": ""
+        },
+        {
+          "name": "sponsor",
+          "type": "num",
+          "required": false,
+          "description": ""
+        },
+        {
+          "name": "season_id",
+          "type": "str",
+          "required": true,
+          "description": "剧集ssid"
+        }
+      ]
+    }
+  ]
+}

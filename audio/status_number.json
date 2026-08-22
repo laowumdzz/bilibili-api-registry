@@ -1,0 +1,26 @@
+{
+  "category": "audio",
+  "subtopic": "status_number",
+  "source": [
+    "docs/audio/status_number.md"
+  ],
+  "generated_at": "2026-08-22T14:03:06+08:00",
+  "endpoints": [
+    {
+      "name": "歌曲状态数",
+      "method": "GET",
+      "url": "https://www.bilibili.com/audio/music-service-c/web/stat/song",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/audio/status_number.md#歌曲状态数",
+      "params": [
+        {
+          "name": "sid",
+          "type": "num",
+          "required": true,
+          "description": "音频auid"
+        }
+      ]
+    }
+  ]
+}

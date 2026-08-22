@@ -1,0 +1,202 @@
+{
+  "category": "video_ranking",
+  "subtopic": "dynamic",
+  "source": [
+    "docs/video_ranking/dynamic.md"
+  ],
+  "generated_at": "2026-08-22T14:03:15+08:00",
+  "endpoints": [
+    {
+      "name": "获取分区最新视频列表",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/web-interface/dynamic/region",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video_ranking/dynamic.md#获取分区最新视频列表",
+      "params": [
+        {
+          "name": "pn",
+          "type": "num",
+          "required": false,
+          "description": "页码",
+          "note": "默认为1"
+        },
+        {
+          "name": "ps",
+          "type": "num",
+          "required": false,
+          "description": "每页项数",
+          "note": "默认为14, 留空为5"
+        },
+        {
+          "name": "rid",
+          "type": "num",
+          "required": true,
+          "description": "目标分区tid"
+        }
+      ]
+    },
+    {
+      "name": "获取分区标签近期互动列表",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/web-interface/dynamic/tag",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video_ranking/dynamic.md#获取分区标签近期互动列表",
+      "params": [
+        {
+          "name": "ps",
+          "type": "num",
+          "required": false,
+          "description": "视频数",
+          "note": "默认为14, 留空为5"
+        },
+        {
+          "name": "pn",
+          "type": "num",
+          "required": false,
+          "description": "列数",
+          "note": "留空为1"
+        },
+        {
+          "name": "rid",
+          "type": "num",
+          "required": true,
+          "description": "目标分区id",
+          "note": "参见[视频分区一览](../video/video_zone.md)"
+        },
+        {
+          "name": "tag_id",
+          "type": "num",
+          "required": true,
+          "description": "目标标签id"
+        }
+      ]
+    },
+    {
+      "name": "获取分区近期投稿列表",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/web-interface/newlist",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video_ranking/dynamic.md#获取分区近期投稿列表",
+      "params": [
+        {
+          "name": "ps",
+          "type": "num",
+          "required": false,
+          "description": "视频数",
+          "note": "默认为14, 留空为5"
+        },
+        {
+          "name": "pn",
+          "type": "num",
+          "required": false,
+          "description": "页码",
+          "note": "默认为1"
+        },
+        {
+          "name": "rid",
+          "type": "num",
+          "required": false,
+          "description": "目标分区id",
+          "note": "参见[视频分区一览](../video/video_zone.md)"
+        },
+        {
+          "name": "type",
+          "type": "num",
+          "required": false,
+          "description": "类型?",
+          "note": "默认为0"
+        }
+      ]
+    },
+    {
+      "name": "获取分区近期投稿列表 (带排序)",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/web-interface/newlist_rank",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video_ranking/dynamic.md#获取分区近期投稿列表 (带排序)",
+      "params": [
+        {
+          "name": "main_ver",
+          "type": "str",
+          "required": false,
+          "description": "主页版本",
+          "note": "默认为 `v3`"
+        },
+        {
+          "name": "search_type",
+          "type": "str",
+          "required": true,
+          "description": "搜索类型",
+          "note": "默认为 `video`"
+        },
+        {
+          "name": "view_type",
+          "type": "str",
+          "required": true,
+          "description": "查看类型?",
+          "note": "默认为 `hot_rank`"
+        },
+        {
+          "name": "copy_right",
+          "type": "num",
+          "required": false,
+          "description": "版权?",
+          "note": "默认为 `-1`"
+        },
+        {
+          "name": "new_web_tag",
+          "type": "num",
+          "required": false,
+          "description": "标签?",
+          "note": "默认为 `1`"
+        },
+        {
+          "name": "order",
+          "type": "str",
+          "required": false,
+          "description": "排序方式",
+          "note": "click: 按播放排序(默认)<br />scores: 按评论数排序<br />stow: 按收藏排序<br />coin: 按硬币数排序<br />dm: 按弹幕数排序"
+        },
+        {
+          "name": "cate_id",
+          "type": "num",
+          "required": true,
+          "description": "分区id",
+          "note": "留空会导致响应中`data`中`result`为`null`, 参见[视频分区一览](../video/video_zone.md)"
+        },
+        {
+          "name": "page",
+          "type": "num",
+          "required": false,
+          "description": "页码",
+          "note": "默认以 `1` 开始"
+        },
+        {
+          "name": "pagesize",
+          "type": "num",
+          "required": true,
+          "description": "视频数",
+          "note": "默认为 `30`, 留空会导致 -500"
+        },
+        {
+          "name": "time_from",
+          "type": "num",
+          "required": true,
+          "description": "起始时间",
+          "note": "yyyyMMdd, 默认为 `time_to` - 7"
+        },
+        {
+          "name": "time_to",
+          "type": "num",
+          "required": true,
+          "description": "结束时间",
+          "note": "yyyyMMdd, 默认为当前时间(大于起始时间)"
+        }
+      ]
+    }
+  ]
+}

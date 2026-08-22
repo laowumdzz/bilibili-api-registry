@@ -1,0 +1,104 @@
+{
+  "category": "electric",
+  "subtopic": "monthly",
+  "source": [
+    "docs/electric/monthly.md"
+  ],
+  "generated_at": "2026-08-22T14:03:09+08:00",
+  "endpoints": [
+    {
+      "name": "获取包月充电列表",
+      "method": "GET",
+      "url": "https://api.live.bilibili.com/xlive/revenue/v1/guard/getChargeRecord",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/electric/monthly.md#获取包月充电列表",
+      "notes": "认证方式：Cookie(SESSDATA)或APP",
+      "params": [
+        {
+          "name": "page",
+          "type": "num",
+          "required": true,
+          "description": "页码"
+        },
+        {
+          "name": "type",
+          "type": "num",
+          "required": true,
+          "description": "充电状态",
+          "note": "1：使用中<br />2：已过期"
+        }
+      ]
+    },
+    {
+      "name": "UP主包月充电详情",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/upower/item/detail",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/electric/monthly.md#UP主包月充电详情",
+      "params": [
+        {
+          "name": "up_mid",
+          "type": "num",
+          "required": true,
+          "description": "目标用户mid"
+        }
+      ]
+    },
+    {
+      "name": "与UP主的包月充电关系",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/upower/charge/follow/info",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/electric/monthly.md#与UP主的包月充电关系",
+      "notes": "认证方式：Cookie(SESSDATA)或APP",
+      "params": [
+        {
+          "name": "up_mid",
+          "type": "num",
+          "required": true,
+          "description": "目标用户mid"
+        }
+      ]
+    },
+    {
+      "name": "包月充电用户排名",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/upower/up/member/rank/v2",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/electric/monthly.md#包月充电用户排名",
+      "notes": "认证方式：Cookie(SESSDATA)或APP",
+      "params": [
+        {
+          "name": "up_mid",
+          "type": "num",
+          "required": true,
+          "description": "目标用户mid"
+        },
+        {
+          "name": "ps",
+          "type": "num",
+          "required": true,
+          "description": "每页项数",
+          "note": "最大为101"
+        },
+        {
+          "name": "pn",
+          "type": "num",
+          "required": true,
+          "description": "页码"
+        },
+        {
+          "name": "privilege_type",
+          "type": "num",
+          "required": false,
+          "description": "充电档位代码",
+          "note": "见[充电档位代码与定价](#充电档位代码privilege_type与定价)，默认为可以显示排名的档位中**最高定价**的档位"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "category": "broadcast",
+  "subtopic": "readme",
+  "source": [
+    "docs/broadcast/readme.md"
+  ],
+  "generated_at": "2026-08-22T14:03:06+08:00",
+  "endpoints": [
+    {
+      "name": "获取广播服务器地址",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/web-interface/broadcast/servers",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/broadcast/readme.md#获取广播服务器地址",
+      "params": [
+        {
+          "name": "platform",
+          "type": "str",
+          "required": true,
+          "description": "平台选择",
+          "note": "为web时输出域名<br />其他时输出ip"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "category": "manga",
+  "subtopic": "User",
+  "source": [
+    "docs/manga/User.md"
+  ],
+  "generated_at": "2026-08-22T14:03:12+08:00",
+  "endpoints": [
+    {
+      "name": "获取拥有的漫读券列表",
+      "method": "POST",
+      "url": "https://manga.bilibili.com/twirp/user.v1.User/GetCoupons",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/manga/User.md#获取拥有的漫读券列表",
+      "notes": "认证方式：Cookie（SESSDATA）/ APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP登录凭证",
+          "note": "使用APP鉴权方式时必填"
+        },
+        {
+          "name": "pageNum",
+          "type": "num",
+          "required": true,
+          "description": "页数"
+        },
+        {
+          "name": "pageSize",
+          "type": "num",
+          "required": true,
+          "description": "分页大小",
+          "note": "默认20，取值范围[1,100]"
+        },
+        {
+          "name": "notExpired",
+          "type": "bool",
+          "required": false,
+          "description": "true"
+        },
+        {
+          "name": "tabType",
+          "type": "num",
+          "required": false,
+          "description": "1"
+        },
+        {
+          "name": "type",
+          "type": "num",
+          "required": false,
+          "description": "0"
+        }
+      ]
+    },
+    {
+      "name": "获取已购漫画",
+      "method": "POST",
+      "url": "https://manga.bilibili.com/twirp/user.v1.User/GetAutoBuyComics",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/manga/User.md#获取已购漫画",
+      "notes": "认证方式：Cookie（SESSDATA）/ APP",
+      "params": [
+        {
+          "name": "device",
+          "type": "str",
+          "required": false,
+          "description": "设备"
+        },
+        {
+          "name": "platform",
+          "type": "str",
+          "required": false,
+          "description": "平台"
+        },
+        {
+          "name": "page_num",
+          "type": "num",
+          "required": true,
+          "description": "页数"
+        },
+        {
+          "name": "page_size",
+          "type": "num",
+          "required": true,
+          "description": "分页大小",
+          "note": "默认15"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "category": "opus",
+  "subtopic": "detail",
+  "source": [
+    "docs/opus/detail.md"
+  ],
+  "generated_at": "2026-08-22T14:03:14+08:00",
+  "endpoints": [
+    {
+      "name": "获取图文详细信息",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/opus/detail",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/opus/detail.md#获取图文详细信息",
+      "notes": "鉴权方式: `Cookie` 中 `buvid3` 存在且不为空",
+      "params": [
+        {
+          "name": "id",
+          "type": "unknown",
+          "required": true,
+          "description": "动态 id",
+          "note": "数字"
+        },
+        {
+          "name": "timezone_offset",
+          "type": "unknown",
+          "required": false,
+          "description": "时区偏移",
+          "note": "如 `-480`"
+        },
+        {
+          "name": "features",
+          "type": "unknown",
+          "required": false,
+          "description": "功能",
+          "note": "`onlyfansVote,onlyfansAssetsV2,decorationCard,htmlNewStyle,ugcDelete,editable,opusPrivateVisible,tribeeEdit,avatarAutoTheme,avatarTypeOpus`"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "category": "login",
+  "subtopic": "cookie_refresh",
+  "source": [
+    "docs/login/cookie_refresh.md"
+  ],
+  "generated_at": "2026-08-22T14:03:18+08:00",
+  "endpoints": [
+    {
+      "name": "检查是否需要刷新",
+      "method": "GET",
+      "url": "https://passport.bilibili.com/x/passport-login/web/cookie/info",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/login/cookie_refresh.md#检查是否需要刷新",
+      "notes": "鉴权方式：Cookie",
+      "params": [
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": false,
+          "description": "CSRF Token（位于 Cookie）",
+          "note": "位于 Cookie 中的bili_jct字段"
+        }
+      ]
+    },
+    {
+      "name": "生成CorrespondPath算法",
+      "method": "OTHER",
+      "url": "https://s1.hdslb.com/bfs/static/jinkela/long/wasm/wasm_rsa_encrypt_bg.wasm",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/login/cookie_refresh.md#生成CorrespondPath算法",
+      "params": []
+    },
+    {
+      "name": "生成CorrespondPath算法",
+      "method": "OTHER",
+      "url": "https://s1.hdslb.com/bfs/static/jinkela/long/wasm/wasm_ras_umd.js",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/login/cookie_refresh.md#生成CorrespondPath算法",
+      "params": []
+    },
+    {
+      "name": "获取refresh_csrf",
+      "method": "GET",
+      "url": "https://www.bilibili.com/correspond/1/{correspondPath}",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/login/cookie_refresh.md#获取refresh_csrf",
+      "notes": "鉴权方式：Cookie",
+      "params": [
+        {
+          "name": "correspondPath",
+          "type": "str",
+          "required": true,
+          "description": "使用当前毫秒时间戳生成的签名",
+          "note": "由 [生成CorrespondPath算法](#生成CorrespondPath算法) 加密获得"
+        }
+      ]
+    },
+    {
+      "name": "获取refresh_csrf",
+      "method": "GET",
+      "url": "https://www.bilibili.com/correspond/1/0248397e5139a8b878894cae46f8d6742ef7c728e46403706452b5dda90fe248e58e73bd6c2da0dba515c53af107dc1ecda757ce843579bcf197fcd7800586126e9b896b646cc94c23183a5a067642e96f7b6e803880e1d3cceabc9f1dc52a121b5e3ba5619e008f6b6dcb65a09d7864084ac114f4ec9ccf6218776fe4f2fa95",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/login/cookie_refresh.md#获取refresh_csrf",
+      "params": []
+    },
+    {
+      "name": "刷新Cookie",
+      "method": "POST",
+      "url": "https://passport.bilibili.com/x/passport-login/web/cookie/refresh",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/login/cookie_refresh.md#刷新Cookie",
+      "notes": "鉴权方式：Cookie",
+      "params": [
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token",
+          "note": "位于 Cookie 中的`bili_jct`字段"
+        },
+        {
+          "name": "refresh_csrf",
+          "type": "str",
+          "required": true,
+          "description": "实时刷新口令",
+          "note": "通过 [获取refresh_csrf](#获取refresh_csrf) 获得"
+        },
+        {
+          "name": "source",
+          "type": "str",
+          "required": true,
+          "description": "访问来源？",
+          "note": "一般为`main_web`"
+        },
+        {
+          "name": "refresh_token",
+          "type": "str",
+          "required": true,
+          "description": "持久化刷新口令",
+          "note": "localStorage 中的`ac_time_value`字段，在登录成功后返回并保存"
+        }
+      ]
+    },
+    {
+      "name": "确认更新",
+      "method": "POST",
+      "url": "https://passport.bilibili.com/x/passport-login/web/confirm/refresh",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/login/cookie_refresh.md#确认更新",
+      "notes": "鉴权方式：Cookie",
+      "params": [
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于 cookie）",
+          "note": "从新的 cookie 中获取，位于 Cookie 中的`bili_jct`字段"
+        },
+        {
+          "name": "refresh_token",
+          "type": "str",
+          "required": true,
+          "description": "旧的持久化刷新口令",
+          "note": "在刷新前 localStorage 中的`ac_time_value`获取，**并非刷新后返回的值**"
+        }
+      ]
+    }
+  ]
+}

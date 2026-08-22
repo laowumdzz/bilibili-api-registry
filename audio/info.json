@@ -1,0 +1,75 @@
+{
+  "category": "audio",
+  "subtopic": "info",
+  "source": [
+    "docs/audio/info.md"
+  ],
+  "generated_at": "2026-08-22T14:03:05+08:00",
+  "endpoints": [
+    {
+      "name": "查询歌曲基本信息",
+      "method": "GET",
+      "url": "https://www.bilibili.com/audio/music-service-c/web/song/info",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/audio/info.md#查询歌曲基本信息",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "sid",
+          "type": "num",
+          "required": true,
+          "description": "音频auid"
+        }
+      ]
+    },
+    {
+      "name": "查询歌曲TAG",
+      "method": "GET",
+      "url": "https://www.bilibili.com/audio/music-service-c/web/tag/song",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/audio/info.md#查询歌曲TAG",
+      "params": [
+        {
+          "name": "sid",
+          "type": "num",
+          "required": true,
+          "description": "音频auid"
+        }
+      ]
+    },
+    {
+      "name": "查询歌曲创作成员列表",
+      "method": "GET",
+      "url": "https://www.bilibili.com/audio/music-service-c/web/member/song",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/audio/info.md#查询歌曲创作成员列表",
+      "params": [
+        {
+          "name": "sid",
+          "type": "num",
+          "required": true,
+          "description": "音频auid"
+        }
+      ]
+    },
+    {
+      "name": "获取歌曲歌词",
+      "method": "GET",
+      "url": "https://www.bilibili.com/audio/music-service-c/web/song/lyric",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/audio/info.md#获取歌曲歌词",
+      "params": [
+        {
+          "name": "sid",
+          "type": "num",
+          "required": true,
+          "description": "音频auid"
+        }
+      ]
+    }
+  ]
+}

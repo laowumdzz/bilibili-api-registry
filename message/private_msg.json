@@ -1,0 +1,984 @@
+{
+  "category": "message",
+  "subtopic": "private_msg",
+  "source": [
+    "docs/message/private_msg.md"
+  ],
+  "generated_at": "2026-08-22T14:03:13+08:00",
+  "endpoints": [
+    {
+      "name": "获取未读私信数",
+      "method": "GET",
+      "url": "https://api.vc.bilibili.com/session_svr/v1/session_svr/single_unread",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/message/private_msg.md#获取未读私信数",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "unread_type",
+          "type": "num",
+          "required": false,
+          "description": "未读类型",
+          "note": "0：所有<br />1：仅已关注<br />2：仅未关注<br />3：仅被拦截 (须同时设置参数 `show_dustbin=1`)<br />默认为 `0`"
+        },
+        {
+          "name": "show_unfollow_list",
+          "type": "num",
+          "required": false,
+          "description": "是否返回未关注人推送消息数",
+          "note": "0：否<br />1：是"
+        },
+        {
+          "name": "show_dustbin",
+          "type": "num",
+          "required": false,
+          "description": "是否返回被拦截私信数",
+          "note": "0：否<br />1：是"
+        },
+        {
+          "name": "build",
+          "type": "num",
+          "required": false,
+          "description": "客户端内部版本号",
+          "note": "默认为 `0`"
+        },
+        {
+          "name": "mobi_app",
+          "type": "str",
+          "required": false,
+          "description": "平台标识",
+          "note": "可为 `web` 等"
+        }
+      ]
+    },
+    {
+      "name": "获取未读粉丝团私信数",
+      "method": "GET",
+      "url": "https://api.vc.bilibili.com/session_svr/v1/session_svr/my_group_unread",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/message/private_msg.md#获取未读粉丝团私信数",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "build",
+          "type": "num",
+          "required": false,
+          "description": "客户端内部版本号",
+          "note": "默认为 `0`"
+        },
+        {
+          "name": "mobi_app",
+          "type": "str",
+          "required": false,
+          "description": "平台标识",
+          "note": "可为 `web` 等"
+        }
+      ]
+    },
+    {
+      "name": "获取指定类型会话列表",
+      "method": "GET",
+      "url": "https://api.vc.bilibili.com/session_svr/v1/session_svr/get_sessions",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/message/private_msg.md#获取指定类型会话列表",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "session_type",
+          "type": "num",
+          "required": true,
+          "description": "会话类型",
+          "note": "1：用户与系统<br />2：未关注人<br />3：粉丝团<br />4：所有<br />5：被拦截<br />6：花火商单<br />7：所有系统消息<br />8：陌生人（与 “未关注人” 不同，不包含官方消息）<br />9：关注的人与系统"
+        },
+        {
+          "name": "group_fold",
+          "type": "num",
+          "required": false,
+          "description": "是否折叠粉丝团消息",
+          "note": "0：否<br />1：是"
+        },
+        {
+          "name": "unfollow_fold",
+          "type": "num",
+          "required": false,
+          "description": "是否折叠未关注人消息",
+          "note": "0：否<br />1：是"
+        },
+        {
+          "name": "sort_rule",
+          "type": "num",
+          "required": false,
+          "description": "排序方式",
+          "note": "仅当 `session_type` 不为 `4`、`7` 时有效<br />1、2：按会话时间逆向排序<br />3：按已读时间逆向排序<br />其他：用户与系统按会话时间逆向排序，粉丝团按加入时间正向排序"
+        },
+        {
+          "name": "begin_ts",
+          "type": "num",
+          "required": false,
+          "description": "起始时间",
+          "note": "微秒级时间戳"
+        },
+        {
+          "name": "end_ts",
+          "type": "num",
+          "required": false,
+          "description": "终止时间",
+          "note": "微秒级时间戳"
+        },
+        {
+          "name": "size",
+          "type": "num",
+          "required": false,
+          "description": "返回的会话数",
+          "note": "默认为 `20`，最大为 `100`"
+        },
+        {
+          "name": "build",
+          "type": "num",
+          "required": false,
+          "description": "客户端内部版本号",
+          "note": "默认为 `0`"
+        },
+        {
+          "name": "mobi_app",
+          "type": "str",
+          "required": false,
+          "description": "平台标识",
+          "note": "可为 `web` 等"
+        }
+      ]
+    },
+    {
+      "name": "获取新会话列表",
+      "method": "GET",
+      "url": "https://api.vc.bilibili.com/session_svr/v1/session_svr/new_sessions",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/message/private_msg.md#获取新会话列表",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "begin_ts",
+          "type": "num",
+          "required": false,
+          "description": "起始时间",
+          "note": "微秒级时间戳"
+        },
+        {
+          "name": "size",
+          "type": "num",
+          "required": false,
+          "description": "返回的会话数",
+          "note": "默认为 `20`，最大为 `100`"
+        },
+        {
+          "name": "build",
+          "type": "num",
+          "required": false,
+          "description": "客户端内部版本号",
+          "note": "默认为 `0`"
+        },
+        {
+          "name": "mobi_app",
+          "type": "str",
+          "required": false,
+          "description": "平台标识",
+          "note": "可为 `web` 等"
+        }
+      ]
+    },
+    {
+      "name": "获取会话详细信息",
+      "method": "GET",
+      "url": "https://api.vc.bilibili.com/session_svr/v1/session_svr/session_detail",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/message/private_msg.md#获取会话详细信息",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "talker_id",
+          "type": "num",
+          "required": true,
+          "description": "聊天对象的id",
+          "note": "`session_type` 为 `1` 时表示用户 mid，为 `2` 时表示粉丝团 id"
+        },
+        {
+          "name": "session_type",
+          "type": "num",
+          "required": true,
+          "description": "聊天对象的类型",
+          "note": "1：用户<br />2：粉丝团"
+        },
+        {
+          "name": "build",
+          "type": "num",
+          "required": false,
+          "description": "客户端内部版本号",
+          "note": "默认为 `0`"
+        },
+        {
+          "name": "mobi_app",
+          "type": "str",
+          "required": false,
+          "description": "平台标识",
+          "note": "可为 `web` 等"
+        }
+      ]
+    },
+    {
+      "name": "获取会话限制状态",
+      "method": "GET",
+      "url": "https://api.vc.bilibili.com/link_setting/v1/link_setting/is_limit",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/message/private_msg.md#获取会话限制状态",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "uid",
+          "type": "num",
+          "required": true,
+          "description": "聊天对象mid"
+        },
+        {
+          "name": "type",
+          "type": "num",
+          "required": true,
+          "description": "1"
+        }
+      ]
+    },
+    {
+      "name": "获取会话免打扰状态",
+      "method": "GET",
+      "url": "https://api.vc.bilibili.com/link_setting/v1/link_setting/get_msg_dnd",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/message/private_msg.md#获取会话免打扰状态",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "own_uid",
+          "type": "num",
+          "required": true,
+          "description": "自己的mid"
+        },
+        {
+          "name": "uids",
+          "type": "num",
+          "required": false,
+          "description": "用户mid",
+          "note": "仅支持填入 **1 个** mid"
+        },
+        {
+          "name": "group_ids",
+          "type": "num",
+          "required": false,
+          "description": "粉丝团id",
+          "note": "仅支持填入 **1 个** id"
+        },
+        {
+          "name": "build",
+          "type": "num",
+          "required": false,
+          "description": "客户端内部版本号",
+          "note": "默认为 `0`"
+        },
+        {
+          "name": "mobi_app",
+          "type": "str",
+          "required": false,
+          "description": "平台标识",
+          "note": "可为 `web` 等"
+        }
+      ]
+    },
+    {
+      "name": "获取会话推送设置",
+      "method": "GET",
+      "url": "https://api.vc.bilibili.com/link_setting/v1/link_setting/get_session_ss",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/message/private_msg.md#获取会话推送设置",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "talker_uid",
+          "type": "num",
+          "required": true,
+          "description": "聊天对象mid"
+        },
+        {
+          "name": "build",
+          "type": "num",
+          "required": false,
+          "description": "客户端内部版本号",
+          "note": "默认为 `0`"
+        },
+        {
+          "name": "mobi_app",
+          "type": "str",
+          "required": false,
+          "description": "平台标识",
+          "note": "可为 `web` 等"
+        }
+      ]
+    },
+    {
+      "name": "设置会话为已读",
+      "method": "POST",
+      "url": "https://api.vc.bilibili.com/session_svr/v1/session_svr/update_ack",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/message/private_msg.md#设置会话为已读",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "talker_id",
+          "type": "num",
+          "required": true,
+          "description": "聊天对象的id",
+          "note": "`session_type` 为 `1` 时表示用户 mid，为 `2` 时表示粉丝团 id"
+        },
+        {
+          "name": "session_type",
+          "type": "num",
+          "required": true,
+          "description": "聊天对象的类型",
+          "note": "1：用户<br />2：粉丝团"
+        },
+        {
+          "name": "ack_seqno",
+          "type": "num",
+          "required": false,
+          "description": "设置为已读的消息序列号",
+          "note": "留空表示最新的消息"
+        },
+        {
+          "name": "csrf_token",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        },
+        {
+          "name": "build",
+          "type": "num",
+          "required": false,
+          "description": "客户端内部版本号",
+          "note": "默认为 `0`"
+        },
+        {
+          "name": "mobi_app",
+          "type": "str",
+          "required": false,
+          "description": "平台标识",
+          "note": "可为 `web` 等"
+        }
+      ]
+    },
+    {
+      "name": "移除指定会话",
+      "method": "POST",
+      "url": "https://api.vc.bilibili.com/session_svr/v1/session_svr/remove_session",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/message/private_msg.md#移除指定会话",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "talker_id",
+          "type": "num",
+          "required": true,
+          "description": "聊天对象的id",
+          "note": "`session_type` 为 `1` 时表示用户 mid，为 `2` 时表示粉丝团 id"
+        },
+        {
+          "name": "session_type",
+          "type": "num",
+          "required": true,
+          "description": "聊天对象的类型",
+          "note": "1：用户<br />2：粉丝团"
+        },
+        {
+          "name": "csrf_token",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        },
+        {
+          "name": "build",
+          "type": "num",
+          "required": false,
+          "description": "客户端内部版本号",
+          "note": "默认为 `0`"
+        },
+        {
+          "name": "mobi_app",
+          "type": "str",
+          "required": false,
+          "description": "平台标识",
+          "note": "可为 `web` 等"
+        }
+      ]
+    },
+    {
+      "name": "修改会话置顶状态",
+      "method": "POST",
+      "url": "https://api.vc.bilibili.com/session_svr/v1/session_svr/set_top",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/message/private_msg.md#修改会话置顶状态",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "talker_id",
+          "type": "num",
+          "required": true,
+          "description": "聊天对象的id",
+          "note": "`session_type` 为 `1` 时表示用户 mid，为 `2` 时表示粉丝团 id"
+        },
+        {
+          "name": "session_type",
+          "type": "num",
+          "required": true,
+          "description": "聊天对象的类型",
+          "note": "1：用户<br />2：粉丝团"
+        },
+        {
+          "name": "op_type",
+          "type": "num",
+          "required": true,
+          "description": "操作类型",
+          "note": "0：置顶<br />1：取消置顶"
+        },
+        {
+          "name": "csrf_token",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        },
+        {
+          "name": "build",
+          "type": "num",
+          "required": false,
+          "description": "客户端内部版本号",
+          "note": "默认为 `0`"
+        },
+        {
+          "name": "mobi_app",
+          "type": "str",
+          "required": false,
+          "description": "平台标识",
+          "note": "可为 `web` 等"
+        }
+      ]
+    },
+    {
+      "name": "修改会话免打扰状态",
+      "method": "POST",
+      "url": "https://api.vc.bilibili.com/link_setting/v1/link_setting/set_msg_dnd",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/message/private_msg.md#修改会话免打扰状态",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "uid",
+          "type": "num",
+          "required": false,
+          "description": "自己的mid"
+        },
+        {
+          "name": "setting",
+          "type": "num",
+          "required": true,
+          "description": "免打扰设置",
+          "note": "0：取消免打扰<br />1：开启免打扰"
+        },
+        {
+          "name": "dnd_uid",
+          "type": "num",
+          "required": true,
+          "description": "用户mid",
+          "note": "当聊天对象为用户时有效"
+        },
+        {
+          "name": "dnd_group_id",
+          "type": "num",
+          "required": true,
+          "description": "粉丝团id",
+          "note": "当聊天对象为粉丝团时有效"
+        },
+        {
+          "name": "csrf_token",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        },
+        {
+          "name": "build",
+          "type": "num",
+          "required": false,
+          "description": "客户端内部版本号",
+          "note": "默认为 `0`"
+        },
+        {
+          "name": "mobi_app",
+          "type": "str",
+          "required": false,
+          "description": "平台标识",
+          "note": "可为 `web` 等"
+        }
+      ]
+    },
+    {
+      "name": "修改会话推送设置",
+      "method": "POST",
+      "url": "https://api.vc.bilibili.com/link_setting/v1/link_setting/set_push_ss",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/message/private_msg.md#修改会话推送设置",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "talker_uid",
+          "type": "num",
+          "required": true,
+          "description": "聊天对象mid"
+        },
+        {
+          "name": "setting",
+          "type": "num",
+          "required": true,
+          "description": "推送设置",
+          "note": "0：接收推送<br />1：不接收推送"
+        },
+        {
+          "name": "csrf_token",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        },
+        {
+          "name": "build",
+          "type": "num",
+          "required": false,
+          "description": "客户端内部版本号",
+          "note": "默认为 `0`"
+        },
+        {
+          "name": "mobi_app",
+          "type": "str",
+          "required": false,
+          "description": "平台标识",
+          "note": "可为 `web` 等"
+        }
+      ]
+    },
+    {
+      "name": "修改会话拦截状态",
+      "method": "POST",
+      "url": "https://api.vc.bilibili.com/session_svr/v1/session_svr/update_intercept",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/message/private_msg.md#修改会话拦截状态",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "talker_id",
+          "type": "num",
+          "required": true,
+          "description": "聊天对象mid"
+        },
+        {
+          "name": "status",
+          "type": "num",
+          "required": true,
+          "description": "拦截状态",
+          "note": "0：取消拦截<br />1：设置拦截"
+        },
+        {
+          "name": "csrf_token",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        },
+        {
+          "name": "build",
+          "type": "num",
+          "required": false,
+          "description": "客户端内部版本号",
+          "note": "默认为 `0`"
+        },
+        {
+          "name": "mobi_app",
+          "type": "str",
+          "required": false,
+          "description": "平台标识",
+          "note": "可为 `web` 等"
+        }
+      ]
+    },
+    {
+      "name": "设置所有拦截会话为已读",
+      "method": "POST",
+      "url": "https://api.vc.bilibili.com/session_svr/v1/session_svr/batch_update_dustbin_ack",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/message/private_msg.md#设置所有拦截会话为已读",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "csrf_token",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        },
+        {
+          "name": "build",
+          "type": "num",
+          "required": false,
+          "description": "客户端内部版本号",
+          "note": "默认为 `0`"
+        },
+        {
+          "name": "mobi_app",
+          "type": "str",
+          "required": false,
+          "description": "平台标识",
+          "note": "可为 `web` 等"
+        }
+      ]
+    },
+    {
+      "name": "移除所有拦截会话",
+      "method": "POST",
+      "url": "https://api.vc.bilibili.com/session_svr/v1/session_svr/batch_rm_dustbin",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/message/private_msg.md#移除所有拦截会话",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "csrf_token",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        },
+        {
+          "name": "build",
+          "type": "num",
+          "required": false,
+          "description": "客户端内部版本号",
+          "note": "默认为 `0`"
+        },
+        {
+          "name": "mobi_app",
+          "type": "str",
+          "required": false,
+          "description": "平台标识",
+          "note": "可为 `web` 等"
+        }
+      ]
+    },
+    {
+      "name": "查询私信消息记录",
+      "method": "GET",
+      "url": "https://api.vc.bilibili.com/svr_sync/v1/svr_sync/fetch_session_msgs",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/message/private_msg.md#查询私信消息记录",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "talker_id",
+          "type": "num",
+          "required": true,
+          "description": "聊天对象的id",
+          "note": "`session_type` 为 `1` 时表示用户 mid，为 `2` 时表示粉丝团 id"
+        },
+        {
+          "name": "session_type",
+          "type": "num",
+          "required": true,
+          "description": "聊天对象的类型",
+          "note": "1：用户<br />2：粉丝团"
+        },
+        {
+          "name": "size",
+          "type": "num",
+          "required": false,
+          "description": "返回消息数量",
+          "note": "默认为 0，最大为 2000<br />当本参数为 `0` 或不存在时，只返回系统提示"
+        },
+        {
+          "name": "begin_seqno",
+          "type": "num",
+          "required": false,
+          "description": "开始的序列号",
+          "note": "提供本参数时返回以本序列号开始（不包括本序列号）的消息"
+        },
+        {
+          "name": "end_seqno",
+          "type": "num",
+          "required": false,
+          "description": "结束的序列号",
+          "note": "提供本参数时返回以本序列号结束（不包括本序列号）的消息"
+        },
+        {
+          "name": "sender_device_id",
+          "type": "num",
+          "required": false,
+          "description": "发送者设备",
+          "note": "默认为 `1`"
+        },
+        {
+          "name": "build",
+          "type": "num",
+          "required": false,
+          "description": "客户端内部版本号",
+          "note": "默认为 `0`"
+        },
+        {
+          "name": "mobi_app",
+          "type": "str",
+          "required": false,
+          "description": "平台标识",
+          "note": "可为 `web` 等；**若本参数值为 `web`，则返回新版表情包**"
+        }
+      ]
+    },
+    {
+      "name": "获取多个视频、番剧、专栏的信息",
+      "method": "GET",
+      "url": "https://api.vc.bilibili.com/x/im/feed/infoweb",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/message/private_msg.md#获取多个视频、番剧、专栏的信息",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "aids",
+          "type": "array",
+          "required": true,
+          "description": "视频AV号列表",
+          "note": "`aids`、`ep_ids` 与 `article_ids` 中须至少存在一个参数，每个成员间用 `,` 分隔，最多 50 个成员"
+        },
+        {
+          "name": "ep_ids",
+          "type": "array",
+          "required": true,
+          "description": "番剧epid列表",
+          "note": "`aids`、`ep_ids` 与 `article_ids` 中须至少存在一个参数，每个成员间用 `,` 分隔，最多 50 个成员"
+        },
+        {
+          "name": "article_ids",
+          "type": "array",
+          "required": true,
+          "description": "专栏CV号列表",
+          "note": "`aids`、`ep_ids` 与 `article_ids` 中须至少存在一个参数，每个成员间用 `,` 分隔，无成员限制"
+        },
+        {
+          "name": "build",
+          "type": "num",
+          "required": false,
+          "description": "客户端内部版本号",
+          "note": "默认为 `0`"
+        },
+        {
+          "name": "mobi_app",
+          "type": "str",
+          "required": true,
+          "description": "平台标识",
+          "note": "可为 `web` 等"
+        }
+      ]
+    },
+    {
+      "name": "发送私信（web端）",
+      "method": "POST",
+      "url": "https://api.vc.bilibili.com/web_im/v1/web_im/send_msg",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/message/private_msg.md#发送私信（web端）",
+      "notes": "认证方式：Cookie（SESSDATA）; 鉴权方式：[Wbi 签名](../misc/sign/wbi.md)",
+      "params": [
+        {
+          "name": "w_sender_uid",
+          "type": "num",
+          "required": false,
+          "description": "发送者mid",
+          "note": "同正文参数 `msg[sender_uid]`"
+        },
+        {
+          "name": "w_receiver_id",
+          "type": "num",
+          "required": false,
+          "description": "接收者id",
+          "note": "同正文参数 `msg[receiver_id]`"
+        },
+        {
+          "name": "w_dev_id",
+          "type": "str",
+          "required": false,
+          "description": "设备id",
+          "note": "同正文参数 `msg[dev_id]`"
+        },
+        {
+          "name": "w_rid",
+          "type": "str",
+          "required": false,
+          "description": "Wbi 签名",
+          "note": "参见 [Wbi 签名](../misc/sign/wbi.md)"
+        },
+        {
+          "name": "wts",
+          "type": "str",
+          "required": false,
+          "description": "UNIX 秒级时间戳",
+          "note": "参见 [Wbi 签名](../misc/sign/wbi.md)"
+        },
+        {
+          "name": "msg\\[sender_uid\\]",
+          "type": "num",
+          "required": true,
+          "description": "发送者mid",
+          "note": "必须为自己的 mid"
+        },
+        {
+          "name": "msg\\[receiver_id\\]",
+          "type": "num",
+          "required": true,
+          "description": "接收者id",
+          "note": "`msg[receiver_type]` 为 `1` 时表示用户 mid，为 `2` 时表示粉丝团 id"
+        },
+        {
+          "name": "msg\\[receiver_type\\]",
+          "type": "num",
+          "required": true,
+          "description": "接收者类型",
+          "note": "1：用户<br />2：粉丝团"
+        },
+        {
+          "name": "msg\\[msg_type\\]",
+          "type": "num",
+          "required": true,
+          "description": "消息类型",
+          "note": "详见[私信消息类型、内容说明](private_msg_content.md)<br />**此接口仅支持传入 `1`、`2` 或 `5`**"
+        },
+        {
+          "name": "msg\\[msg_status\\]",
+          "type": "num",
+          "required": false,
+          "description": "消息状态",
+          "note": "恒为 `0`"
+        },
+        {
+          "name": "msg\\[dev_id\\]",
+          "type": "str",
+          "required": true,
+          "description": "设备id",
+          "note": "实质上即 UUID（版本 4），**生成方式见下**"
+        },
+        {
+          "name": "msg\\[timestamp\\]",
+          "type": "num",
+          "required": true,
+          "description": "当前时间戳（秒）"
+        },
+        {
+          "name": "msg\\[new_face_version\\]",
+          "type": "num",
+          "required": false,
+          "description": "表情包版本",
+          "note": "提供 `0` 或者未提供本参数表示旧版表情包，此时 B 站会自动转换成新版表情包，例如 `[doge]` -> `[tv_doge]`；`1` 为新版"
+        },
+        {
+          "name": "msg\\[content\\]",
+          "type": "str",
+          "required": true,
+          "description": "消息内容",
+          "note": "详见[私信消息类型、内容说明](private_msg_content.md)，接受最多2000字节的内容"
+        },
+        {
+          "name": "csrf_token",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        },
+        {
+          "name": "build",
+          "type": "num",
+          "required": false,
+          "description": "客户端内部版本号",
+          "note": "默认为 `0`"
+        },
+        {
+          "name": "mobi_app",
+          "type": "str",
+          "required": false,
+          "description": "平台标识",
+          "note": "可为 `web` 等"
+        }
+      ]
+    }
+  ]
+}

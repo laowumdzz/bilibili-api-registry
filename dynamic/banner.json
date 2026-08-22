@@ -1,0 +1,64 @@
+{
+  "category": "dynamic",
+  "subtopic": "banner",
+  "source": [
+    "docs/dynamic/banner.md"
+  ],
+  "generated_at": "2026-08-22T14:03:08+08:00",
+  "endpoints": [
+    {
+      "name": "动态首页公告栏 (新版)",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/dynamic/feed/dyn/banner",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/dynamic/banner.md#动态首页公告栏 (新版)",
+      "params": [
+        {
+          "name": "platform",
+          "type": "unknown",
+          "required": false,
+          "description": "平台?",
+          "note": "默认为 `1`, 留空无"
+        },
+        {
+          "name": "position",
+          "type": "unknown",
+          "required": false,
+          "description": "位置?",
+          "note": "默认为 `web动态`, 留空无"
+        },
+        {
+          "name": "web_location",
+          "type": "unknown",
+          "required": false,
+          "description": "`333.1365`"
+        }
+      ]
+    },
+    {
+      "name": "动态首页公告栏 (旧版)",
+      "method": "GET",
+      "url": "https://api.vc.bilibili.com/banner_svr/v1/banner_svr/show",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/dynamic/banner.md#动态首页公告栏 (旧版)",
+      "params": [
+        {
+          "name": "platform",
+          "type": "unknown",
+          "required": false,
+          "description": "平台?",
+          "note": "默认为 `1`"
+        },
+        {
+          "name": "position",
+          "type": "unknown",
+          "required": false,
+          "description": "位置?",
+          "note": "默认为 `web动态`"
+        }
+      ]
+    }
+  ]
+}

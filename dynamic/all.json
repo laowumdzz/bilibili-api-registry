@@ -1,0 +1,115 @@
+{
+  "category": "dynamic",
+  "subtopic": "all",
+  "source": [
+    "docs/dynamic/all.md"
+  ],
+  "generated_at": "2026-08-22T14:03:08+08:00",
+  "endpoints": [
+    {
+      "name": "获取全部动态列表",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/feed/all",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/dynamic/all.md#获取全部动态列表",
+      "notes": "认证方式: Cookie (SESSDATA)",
+      "params": [
+        {
+          "name": "timezone_offset",
+          "type": "str",
+          "required": false,
+          "description": "`-480`",
+          "note": "新版无"
+        },
+        {
+          "name": "type",
+          "type": "str",
+          "required": false,
+          "description": "分类",
+          "note": "新版无, `all`：全部(默认)<br/>`video`：视频投稿<br/>`pgc`：追番追剧<br/>`article`：专栏"
+        },
+        {
+          "name": "host_mid",
+          "type": "num",
+          "required": false,
+          "description": "UP主UID",
+          "note": "仅新版, 如 `293793435`"
+        },
+        {
+          "name": "offset",
+          "type": "num",
+          "required": false,
+          "description": "分页偏移量",
+          "note": "默认为空, 翻页时使用"
+        },
+        {
+          "name": "update_baseline",
+          "type": "str",
+          "required": false,
+          "description": "更新基线",
+          "note": "获取新动态时使用"
+        },
+        {
+          "name": "page",
+          "type": "num",
+          "required": false,
+          "description": "页数",
+          "note": "无效参数"
+        },
+        {
+          "name": "platform",
+          "type": "str",
+          "required": false,
+          "description": "平台",
+          "note": "仅新版, 如 `web`"
+        },
+        {
+          "name": "features",
+          "type": "str",
+          "required": false,
+          "description": "功能开关?",
+          "note": "旧版 `itemOpusStyle,listOnlyfans`<br />新版 `itemOpusStyle,listOnlyfans,opusBigCover,onlyfansVote,decorationCard,onlyfansAssetsV2,forwardListHidden,ugcDelete`"
+        },
+        {
+          "name": "web_location",
+          "type": "str",
+          "required": false,
+          "description": "333.1365",
+          "note": "仅新版存在"
+        }
+      ]
+    },
+    {
+      "name": "检测是否有新动态",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/feed/all/update",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/dynamic/all.md#检测是否有新动态",
+      "notes": "认证方式: Cookie (SESSDATA)",
+      "params": [
+        {
+          "name": "type",
+          "type": "str",
+          "required": false,
+          "description": "动态类型",
+          "note": "默认为 `all`"
+        },
+        {
+          "name": "update_baseline",
+          "type": "unknown",
+          "required": true,
+          "description": "更新基线",
+          "note": "用于检测是否有新动态, 默认为上次请求 [获取全部动态列表](#获取全部动态列表) 返回的 `update_baseline`, 实测填 `0` 也可正常获取"
+        },
+        {
+          "name": "web_location",
+          "type": "str",
+          "required": false,
+          "description": "333.1365"
+        }
+      ]
+    }
+  ]
+}

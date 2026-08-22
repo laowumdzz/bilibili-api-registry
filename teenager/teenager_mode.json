@@ -1,0 +1,113 @@
+{
+  "category": "teenager",
+  "subtopic": "teenager_mode",
+  "source": [
+    "docs/teenager/teenager_mode.md"
+  ],
+  "generated_at": "2026-08-22T14:03:14+08:00",
+  "endpoints": [
+    {
+      "name": "开启/关闭",
+      "method": "POST",
+      "url": "https://app.bilibili.com/x/v2/account/teenagers/update",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/teenager/teenager_mode.md#开启/关闭",
+      "notes": "认证方式：APP（详见[设备各类标识算法](../misc/device_identity.md)）",
+      "params": [
+        {
+          "name": "appkey",
+          "type": "str",
+          "required": true,
+          "description": "APP密钥"
+        },
+        {
+          "name": "ts",
+          "type": "num",
+          "required": true,
+          "description": "当前时间戳"
+        },
+        {
+          "name": "sign",
+          "type": "str",
+          "required": true,
+          "description": "APP签名"
+        },
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP登录Token"
+        },
+        {
+          "name": "device_model",
+          "type": "str",
+          "required": true,
+          "description": "设备 Model"
+        },
+        {
+          "name": "channel",
+          "type": "str",
+          "required": true,
+          "description": "APP下载渠道",
+          "note": "比如yingyongbao"
+        },
+        {
+          "name": "mobi_app",
+          "type": "str",
+          "required": true,
+          "description": "APP 包类型"
+        },
+        {
+          "name": "platform",
+          "type": "str",
+          "required": true,
+          "description": "平台类型",
+          "note": "android"
+        },
+        {
+          "name": "c_locale",
+          "type": "str",
+          "required": false,
+          "description": "语言",
+          "note": "zh_CN"
+        },
+        {
+          "name": "s_locale",
+          "type": "str",
+          "required": false,
+          "description": "语言",
+          "note": "zh_CN"
+        },
+        {
+          "name": "statistics",
+          "type": "str",
+          "required": true,
+          "description": "?",
+          "note": "一般固定为{\"appId\":1,\"platform\":3,\"version\":\"7.27.0\",\"abtest\":\"\"},非key-value入参需要转URL编码"
+        },
+        {
+          "name": "pwd",
+          "type": "num",
+          "required": true,
+          "description": "密码",
+          "note": "开启时为4位，关闭时必须为空"
+        },
+        {
+          "name": "teenagers_mode",
+          "type": "num",
+          "required": true,
+          "description": "开启/关闭模式",
+          "note": "0为开启，1为关闭"
+        },
+        {
+          "name": "teenagers_status",
+          "type": "num",
+          "required": true,
+          "description": "当前模式状态",
+          "note": "0为已经开启，1为目前关闭"
+        }
+      ]
+    }
+  ]
+}

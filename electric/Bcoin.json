@@ -1,0 +1,105 @@
+{
+  "category": "electric",
+  "subtopic": "Bcoin",
+  "source": [
+    "docs/electric/Bcoin.md"
+  ],
+  "generated_at": "2026-08-22T14:03:09+08:00",
+  "endpoints": [
+    {
+      "name": "新版本B币充电",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/ugcpay/web/v2/trade/elec/pay/quick",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/electric/Bcoin.md#新版本B币充电",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "bp_num",
+          "type": "num",
+          "required": true,
+          "description": "贝壳数量",
+          "note": "必须在2-9999之间"
+        },
+        {
+          "name": "is_bp_remains_prior",
+          "type": "bool",
+          "required": true,
+          "description": "是否优先扣除B币余额",
+          "note": "[true,false]，B币充电请选择true"
+        },
+        {
+          "name": "up_mid",
+          "type": "num",
+          "required": true,
+          "description": "充电对象用户mid"
+        },
+        {
+          "name": "otype",
+          "type": "str",
+          "required": true,
+          "description": "充电来源",
+          "note": "up：空间充电<br />archive：视频充电"
+        },
+        {
+          "name": "oid",
+          "type": "num",
+          "required": true,
+          "description": "充电来源代码",
+          "note": "空间充电：充电对象用户mid<br />视频充电：稿件avid"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    },
+    {
+      "name": "老版本B币充电",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/ugcpay/trade/elec/pay/quick",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/electric/Bcoin.md#老版本B币充电",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "elec_num",
+          "type": "num",
+          "required": true,
+          "description": "充电电池数量",
+          "note": "必须在2-9999之间"
+        },
+        {
+          "name": "up_mid",
+          "type": "num",
+          "required": true,
+          "description": "充电对象用户mid"
+        },
+        {
+          "name": "otype",
+          "type": "str",
+          "required": true,
+          "description": "充电来源",
+          "note": "up：空间充电<br />archive：视频充电"
+        },
+        {
+          "name": "oid",
+          "type": "num",
+          "required": true,
+          "description": "充电来源代码",
+          "note": "空间充电：充电对象用户mid<br />视频充电：稿件avid"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    }
+  ]
+}

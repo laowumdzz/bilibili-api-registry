@@ -1,0 +1,149 @@
+{
+  "category": "login",
+  "subtopic": "QR",
+  "source": [
+    "docs/login/QR.md"
+  ],
+  "generated_at": "2026-08-22T14:03:18+08:00",
+  "endpoints": [
+    {
+      "name": "申请二维码(web端)",
+      "method": "GET",
+      "url": "https://passport.bilibili.com/x/passport-login/web/qrcode/generate",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/login/QR.md#申请二维码(web端)",
+      "params": []
+    },
+    {
+      "name": "扫码登录(web端)",
+      "method": "GET",
+      "url": "https://passport.bilibili.com/x/passport-login/web/qrcode/poll",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/login/QR.md#扫码登录(web端)",
+      "params": [
+        {
+          "name": "qrcode_key",
+          "type": "str",
+          "required": true,
+          "description": "扫码登录秘钥"
+        }
+      ]
+    },
+    {
+      "name": "申请二维码(web端-旧版)",
+      "method": "GET",
+      "url": "https://passport.bilibili.com/qrcode/getLoginUrl",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/login/QR.md#申请二维码(web端-旧版)",
+      "params": []
+    },
+    {
+      "name": "申请二维码(TV端)",
+      "method": "POST",
+      "url": "https://passport.snm0516.aisee.tv/x/passport-tv-login/qrcode/auth_code",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/login/QR.md#申请二维码(TV端)",
+      "params": []
+    },
+    {
+      "name": "申请二维码(TV端)",
+      "method": "POST",
+      "url": "https://passport.bilibili.com/x/passport-tv-login/qrcode/auth_code",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/login/QR.md#申请二维码(TV端)",
+      "notes": "鉴权方式：appkey",
+      "params": [
+        {
+          "name": "appkey",
+          "type": "str",
+          "required": true,
+          "description": "APP 密钥",
+          "note": "[可用](#appkey-可用列表)"
+        },
+        {
+          "name": "local_id",
+          "type": "num",
+          "required": true,
+          "description": "TV 端 id",
+          "note": "可为`0`"
+        },
+        {
+          "name": "ts",
+          "type": "num",
+          "required": true,
+          "description": "当前时间戳"
+        },
+        {
+          "name": "sign",
+          "type": "str",
+          "required": true,
+          "description": "APP 签名"
+        },
+        {
+          "name": "mobi_app",
+          "type": "str",
+          "required": false,
+          "description": "平台标识",
+          "note": "会被拼接到返回的 url query"
+        }
+      ]
+    },
+    {
+      "name": "扫码登录(TV端)",
+      "method": "POST",
+      "url": "https://passport.snm0516.aisee.tv/x/passport-tv-login/qrcode/poll",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/login/QR.md#扫码登录(TV端)",
+      "params": []
+    },
+    {
+      "name": "扫码登录(TV端)",
+      "method": "POST",
+      "url": "https://passport.bilibili.com/x/passport-tv-login/qrcode/poll",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/login/QR.md#扫码登录(TV端)",
+      "notes": "鉴权方式：appkey",
+      "params": [
+        {
+          "name": "appkey",
+          "type": "str",
+          "required": true,
+          "description": "APP密钥",
+          "note": "[可用](#appkey-可用列表)"
+        },
+        {
+          "name": "auth_code",
+          "type": "str",
+          "required": true,
+          "description": "扫码秘钥"
+        },
+        {
+          "name": "local_id",
+          "type": "num",
+          "required": true,
+          "description": "TV端id",
+          "note": "可为0"
+        },
+        {
+          "name": "ts",
+          "type": "num",
+          "required": true,
+          "description": "当前时间戳"
+        },
+        {
+          "name": "sign",
+          "type": "str",
+          "required": true,
+          "description": "APP签名"
+        }
+      ]
+    }
+  ]
+}

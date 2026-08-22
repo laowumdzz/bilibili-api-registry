@@ -1,0 +1,202 @@
+{
+  "category": "garb",
+  "subtopic": "lottery",
+  "source": [
+    "docs/garb/lottery.md"
+  ],
+  "generated_at": "2026-08-22T14:03:10+08:00",
+  "endpoints": [
+    {
+      "name": "装扮/收藏集搜索API",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/garb/v2/mall/home/search",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/garb/lottery.md#装扮/收藏集搜索API",
+      "params": [
+        {
+          "name": "key_word",
+          "type": "str",
+          "required": false,
+          "description": "关键词"
+        },
+        {
+          "name": "ps",
+          "type": "num",
+          "required": false,
+          "description": "每页返回数据的最大值"
+        },
+        {
+          "name": "pn",
+          "type": "num",
+          "required": false,
+          "description": "当前页数"
+        }
+      ]
+    },
+    {
+      "name": "收藏集信息API",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/vas/dlc_act/lottery_home_detail",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/garb/lottery.md#收藏集信息API",
+      "params": [
+        {
+          "name": "act_id",
+          "type": "num",
+          "required": true,
+          "description": "收藏集活动id"
+        },
+        {
+          "name": "lottery_id",
+          "type": "num",
+          "required": false,
+          "description": "收藏集抽奖id",
+          "note": "但缺了不返回数据"
+        }
+      ]
+    },
+    {
+      "name": "主题装扮信息API",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/garb/v2/mall/suit/detail",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/garb/lottery.md#主题装扮信息API",
+      "params": [
+        {
+          "name": "buvid",
+          "type": "str",
+          "required": false,
+          "description": "设备唯一标识"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": false,
+          "description": "用户csrf"
+        },
+        {
+          "name": "from",
+          "type": "str",
+          "required": false,
+          "description": "来源页面"
+        },
+        {
+          "name": "from_id",
+          "type": "num",
+          "required": false,
+          "description": "来源页面id"
+        },
+        {
+          "name": "item_id",
+          "type": "num",
+          "required": true,
+          "description": "装扮id"
+        },
+        {
+          "name": "part",
+          "type": "str",
+          "required": false,
+          "description": "?分类"
+        }
+      ]
+    },
+    {
+      "name": "主题装扮列表API",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/garb/v2/mall/partition/item/list",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/garb/lottery.md#主题装扮列表API",
+      "params": [
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": false,
+          "description": "用户csrf"
+        },
+        {
+          "name": "group_id",
+          "type": "num",
+          "required": false,
+          "description": "分组id",
+          "note": "建议加上，不填的时候为0，一般配合`part_id`使用。<br />`0`: 装扮<br />`22`: 头像挂件<br />`5`: 动态卡片"
+        },
+        {
+          "name": "location",
+          "type": "str",
+          "required": false,
+          "description": "",
+          "note": "**尚不明确**"
+        },
+        {
+          "name": "part_id",
+          "type": "num",
+          "required": true,
+          "description": "分类id",
+          "note": "一般配合`group_id`使用。<br />`6`: 装扮<br />`1`: 头像挂件<br />`2`: 动态卡片<br />"
+        },
+        {
+          "name": "pn",
+          "type": "num",
+          "required": false,
+          "description": "页码",
+          "note": "不填为1"
+        },
+        {
+          "name": "ps",
+          "type": "num",
+          "required": false,
+          "description": "每页的数据数量",
+          "note": "不填为20，默认值和最大值也都为20"
+        },
+        {
+          "name": "sort_type",
+          "type": "num",
+          "required": false,
+          "description": "排序方式",
+          "note": "`0`: 默认排序<br />`1`: 按销量排序<br />`2`: 按最新上架时间排序"
+        },
+        {
+          "name": "user_info",
+          "type": "str",
+          "required": false,
+          "description": "用户信息",
+          "note": "为json对象，其中包含`buvid`和`buvid3`两个字段。"
+        }
+      ]
+    },
+    {
+      "name": "收藏集列表API",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/vas/dlc_act/act/list",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/garb/lottery.md#收藏集列表API",
+      "params": [
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": false,
+          "description": "用户csrf"
+        },
+        {
+          "name": "scene",
+          "type": "num",
+          "required": false,
+          "description": "",
+          "note": "**作用尚不明确，默认为1，不填则获取到空数据**"
+        },
+        {
+          "name": "site",
+          "type": "unknown",
+          "required": false,
+          "description": "位置",
+          "note": "不填为20，但建议填上，会影响到后面的json数据"
+        }
+      ]
+    }
+  ]
+}

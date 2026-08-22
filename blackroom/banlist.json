@@ -1,0 +1,57 @@
+{
+  "category": "blackroom",
+  "subtopic": "banlist",
+  "source": [
+    "docs/blackroom/banlist.md"
+  ],
+  "generated_at": "2026-08-22T14:03:06+08:00",
+  "endpoints": [
+    {
+      "name": "获取封禁用户公示列表",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/credit/blocked/list",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/blackroom/banlist.md#获取封禁用户公示列表",
+      "params": [
+        {
+          "name": "btype",
+          "type": "num",
+          "required": false,
+          "description": "来源筛选",
+          "note": "空：全部类型<br />`0`：系统封禁<br />`1`：风纪仲裁（仲裁系统升级后此类型已不再更新）"
+        },
+        {
+          "name": "otype",
+          "type": "num",
+          "required": false,
+          "description": "类型筛选",
+          "note": "**见[表2](#表2已知的违规类型代码)**<br />默认为`0`：全部类型"
+        },
+        {
+          "name": "pn",
+          "type": "num",
+          "required": false,
+          "description": "页码",
+          "note": "默认为`1`"
+        }
+      ]
+    },
+    {
+      "name": "封禁处理公示详情",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/credit/blocked/info",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/blackroom/banlist.md#封禁处理公示详情",
+      "params": [
+        {
+          "name": "id",
+          "type": "num",
+          "required": true,
+          "description": "封禁公示id"
+        }
+      ]
+    }
+  ]
+}

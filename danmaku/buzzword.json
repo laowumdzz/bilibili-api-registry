@@ -1,0 +1,58 @@
+{
+  "category": "danmaku",
+  "subtopic": "buzzword",
+  "source": [
+    "docs/danmaku/buzzword.md"
+  ],
+  "generated_at": "2026-08-22T14:03:07+08:00",
+  "endpoints": [
+    {
+      "name": "拉取名词解释列表",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/v2/dm/buzzword/list",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/danmaku/buzzword.md#拉取名词解释列表",
+      "params": [
+        {
+          "name": "type_id",
+          "type": "num",
+          "required": true,
+          "description": "名词类型",
+          "note": "如：4代表“哔哩哔哩热词图鉴”<br />5代表“语言类”"
+        },
+        {
+          "name": "pn",
+          "type": "num",
+          "required": false,
+          "description": "页码",
+          "note": "默认为1"
+        },
+        {
+          "name": "ps",
+          "type": "num",
+          "required": false,
+          "description": "每页项数",
+          "note": "默认为20"
+        }
+      ]
+    },
+    {
+      "name": "查询名词解释详情",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/v2/dm/buzzword/detail",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/danmaku/buzzword.md#查询名词解释详情",
+      "params": [
+        {
+          "name": "id",
+          "type": "num",
+          "required": true,
+          "description": "名词id",
+          "note": "如：1代表“kksk”<br />2代表“打脸”"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "category": "electric",
+  "subtopic": "WeChat&Alipay",
+  "source": [
+    "docs/electric/WeChat&Alipay.md"
+  ],
+  "generated_at": "2026-08-22T14:03:10+08:00",
+  "endpoints": [
+    {
+      "name": "申请充电二维码及扫码秘钥",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/ugcpay/web/v2/trade/elec/pay/qr_code/create",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/electric/WeChat&Alipay.md#申请充电二维码及扫码秘钥",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "bp_num",
+          "type": "num",
+          "required": true,
+          "description": "充电B币数量",
+          "note": "必须在2-9999之间"
+        },
+        {
+          "name": "is_bp_remains_prior",
+          "type": "bool",
+          "required": true,
+          "description": "是否优先扣除B币",
+          "note": "true：是<br />false：否<br />在B币不足时剩余的部分利用支付平台支付"
+        },
+        {
+          "name": "up_mid",
+          "type": "num",
+          "required": true,
+          "description": "充电对象用户mid"
+        },
+        {
+          "name": "otype",
+          "type": "str",
+          "required": true,
+          "description": "充电来源",
+          "note": "up：空间充电<br />archive：视频充电"
+        },
+        {
+          "name": "oid",
+          "type": "num",
+          "required": true,
+          "description": "充电来源代码",
+          "note": "空间充电：充电对象用户mid<br />视频充电：稿件avid"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    },
+    {
+      "name": "检查扫码支付结果",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/ugcpay/trade/elec/pay/order/status",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/electric/WeChat&Alipay.md#检查扫码支付结果",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "qr_token",
+          "type": "str",
+          "required": true,
+          "description": "扫码秘钥"
+        }
+      ]
+    }
+  ]
+}

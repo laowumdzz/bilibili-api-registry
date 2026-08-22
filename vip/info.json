@@ -1,0 +1,20 @@
+{
+  "category": "vip",
+  "subtopic": "info",
+  "source": [
+    "docs/vip/info.md"
+  ],
+  "generated_at": "2026-08-22T14:03:16+08:00",
+  "endpoints": [
+    {
+      "name": "卡券状态查询",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/vip/privilege/my",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/vip/info.md#卡券状态查询",
+      "notes": "认证方式：Cookie (SESSDATA) / access_key",
+      "params": []
+    }
+  ]
+}

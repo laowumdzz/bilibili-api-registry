@@ -1,0 +1,133 @@
+{
+  "category": "note",
+  "subtopic": "list",
+  "source": [
+    "docs/note/list.md"
+  ],
+  "generated_at": "2026-08-22T14:03:14+08:00",
+  "endpoints": [
+    {
+      "name": "查询稿件私有笔记",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/note/list/archive",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/note/list.md#查询稿件私有笔记",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "oid",
+          "type": "num",
+          "required": true,
+          "description": "目标id"
+        },
+        {
+          "name": "oid_type",
+          "type": "num",
+          "required": true,
+          "description": "目标id类型",
+          "note": "`0`视频(oid=avid)"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": false,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    },
+    {
+      "name": "查询用户私有笔记",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/note/list",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/note/list.md#查询用户私有笔记",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "ps",
+          "type": "num",
+          "required": true,
+          "description": "每页项数"
+        },
+        {
+          "name": "pn",
+          "type": "num",
+          "required": true,
+          "description": "页码"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": false,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    },
+    {
+      "name": "查询稿件公开笔记",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/note/publish/list/archive",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/note/list.md#查询稿件公开笔记",
+      "params": [
+        {
+          "name": "oid",
+          "type": "num",
+          "required": true,
+          "description": "目标id"
+        },
+        {
+          "name": "oid_type",
+          "type": "num",
+          "required": true,
+          "description": "目标id类型",
+          "note": "`0`视频(oid=avid)"
+        },
+        {
+          "name": "ps",
+          "type": "num",
+          "required": true,
+          "description": "每页项数"
+        },
+        {
+          "name": "pn",
+          "type": "num",
+          "required": true,
+          "description": "页码"
+        }
+      ]
+    },
+    {
+      "name": "查询用户公开笔记",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/note/publish/list/user",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/note/list.md#查询用户公开笔记",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "ps",
+          "type": "num",
+          "required": true,
+          "description": "每页项数"
+        },
+        {
+          "name": "pn",
+          "type": "num",
+          "required": true,
+          "description": "页码"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": false,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    }
+  ]
+}

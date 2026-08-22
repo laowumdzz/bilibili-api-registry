@@ -1,0 +1,175 @@
+{
+  "category": "live",
+  "subtopic": "user",
+  "source": [
+    "docs/live/user.md"
+  ],
+  "generated_at": "2026-08-22T14:03:12+08:00",
+  "endpoints": [
+    {
+      "name": "获取自己持有的粉丝勋章信息",
+      "method": "GET",
+      "url": "https://api.live.bilibili.com/xlive/app-ucenter/v1/user/GetMyMedals",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/user.md#获取自己持有的粉丝勋章信息",
+      "notes": "认证方式：Cookie（SESSDATA）或 APP",
+      "params": [
+        {
+          "name": "page_size",
+          "type": "num",
+          "required": true,
+          "description": "每页的数量",
+          "note": "最大为 10，超出 `1002002：参数异常`"
+        },
+        {
+          "name": "page",
+          "type": "num",
+          "required": true,
+          "description": "返回结果页数",
+          "note": "两个参数不填返回空，只 page 不填或错误则 500 异常"
+        }
+      ]
+    },
+    {
+      "name": "佩戴勋章",
+      "method": "POST",
+      "url": "https://api.live.bilibili.com/xlive/web-room/v1/fansMedal/wear",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/user.md#佩戴勋章",
+      "params": [
+        {
+          "name": "medal_id",
+          "type": "num",
+          "required": true,
+          "description": "勋章 id"
+        },
+        {
+          "name": "csrf",
+          "type": "num",
+          "required": true,
+          "description": "cookie 中 bili_jct 字段"
+        },
+        {
+          "name": "csrf_token",
+          "type": "num",
+          "required": true,
+          "description": "同上"
+        }
+      ]
+    },
+    {
+      "name": "~~直播签到（已下线）~~",
+      "method": "GET",
+      "url": "https://api.live.bilibili.com/xlive/web-ucenter/v1/sign/DoSign",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/user.md#~~直播签到（已下线）~~",
+      "notes": "认证方式：Cookie（SESSDATA）或 APP",
+      "params": []
+    },
+    {
+      "name": "本月直播签到信息",
+      "method": "GET",
+      "url": "https://api.live.bilibili.com/xlive/web-ucenter/v1/sign/WebGetSignInfo",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/user.md#本月直播签到信息",
+      "notes": "认证方式：Cookie（SESSDATA）或 APP",
+      "params": []
+    },
+    {
+      "name": "上月直播签到信息",
+      "method": "GET",
+      "url": "https://api.live.bilibili.com/sign/getLastMonthSignDays",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/user.md#上月直播签到信息",
+      "notes": "认证方式：Cookie（SESSDATA）或 APP",
+      "params": []
+    },
+    {
+      "name": "查询直播间贡献榜",
+      "method": "GET",
+      "url": "https://api.live.bilibili.com//xlive/general-interface/v1/rank/getOnlineGoldRank",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/user.md#查询直播间贡献榜",
+      "notes": "认证方式：无",
+      "params": [
+        {
+          "name": "roomId",
+          "type": "num",
+          "required": true,
+          "description": "房间号"
+        },
+        {
+          "name": "page",
+          "type": "num",
+          "required": true,
+          "description": "返回结果页数"
+        },
+        {
+          "name": "pageSize",
+          "type": "num",
+          "required": true,
+          "description": "返回结果页大小",
+          "note": "最大50"
+        },
+        {
+          "name": "ruid",
+          "type": "num",
+          "required": true,
+          "description": "主播uid"
+        }
+      ]
+    },
+    {
+      "name": "查询自己在某直播间观看时长",
+      "method": "GET",
+      "url": "https://api.live.bilibili.com/xlive/general-interface/v1/guard/GuardActive",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/user.md#查询自己在某直播间观看时长",
+      "notes": "认证方式：Cookie（SESSDATA）或 APP",
+      "params": [
+        {
+          "name": "platform",
+          "type": "str",
+          "required": true,
+          "description": "android"
+        },
+        {
+          "name": "ruid",
+          "type": "num",
+          "required": true,
+          "description": "主播uid"
+        }
+      ]
+    },
+    {
+      "name": "查询用户在直播间的信息",
+      "method": "GET",
+      "url": "https://api.live.bilibili.com/xlive/app-ucenter/v2/card/user",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/user.md#查询用户在直播间的信息",
+      "notes": "认证方式：无",
+      "params": [
+        {
+          "name": "uid",
+          "type": "num",
+          "required": true,
+          "description": "目标用户uid"
+        },
+        {
+          "name": "ruid",
+          "type": "num",
+          "required": true,
+          "description": "主播uid"
+        }
+      ]
+    }
+  ]
+}

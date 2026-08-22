@@ -1,0 +1,94 @@
+{
+  "category": "user",
+  "subtopic": "status_number",
+  "source": [
+    "docs/user/status_number.md"
+  ],
+  "generated_at": "2026-08-22T14:03:15+08:00",
+  "endpoints": [
+    {
+      "name": "关系状态数",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/relation/stat",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/status_number.md#关系状态数",
+      "notes": "认证方式：Cookie（SESSDATA）或APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP登录Token"
+        },
+        {
+          "name": "vmid",
+          "type": "num",
+          "required": true,
+          "description": "目标用户mid"
+        }
+      ]
+    },
+    {
+      "name": "UP主状态数",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/space/upstat",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/status_number.md#UP主状态数",
+      "notes": "认证方式：Cookie（SESSDATA）或APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP登录Token"
+        },
+        {
+          "name": "mid",
+          "type": "num",
+          "required": true,
+          "description": "目标用户mid"
+        }
+      ]
+    },
+    {
+      "name": "用户导航栏状态数",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/space/navnum",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/status_number.md#用户导航栏状态数",
+      "params": [
+        {
+          "name": "mid",
+          "type": "num",
+          "required": true,
+          "description": "目标用户mid"
+        },
+        {
+          "name": "web_location",
+          "type": "str",
+          "required": false,
+          "description": "333.999"
+        }
+      ]
+    },
+    {
+      "name": "相簿投稿数",
+      "method": "GET",
+      "url": "https://api.vc.bilibili.com/link_draw/v1/doc/upload_count",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/status_number.md#相簿投稿数",
+      "params": [
+        {
+          "name": "uid",
+          "type": "num",
+          "required": true,
+          "description": "目标用户mid"
+        }
+      ]
+    }
+  ]
+}

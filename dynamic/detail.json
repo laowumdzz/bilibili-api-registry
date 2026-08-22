@@ -1,0 +1,498 @@
+{
+  "category": "dynamic",
+  "subtopic": "detail",
+  "source": [
+    "docs/dynamic/detail.md"
+  ],
+  "generated_at": "2026-08-22T14:03:09+08:00",
+  "endpoints": [
+    {
+      "name": "动态详情",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/dynamic/detail.md#动态详情",
+      "params": []
+    },
+    {
+      "name": "动态详情",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/polymer/web-dynamic/desktop/v1/detail",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/dynamic/detail.md#动态详情",
+      "notes": "认证方式: Cookie (SESSDATA) (非必要); 鉴权方式: Cookie (User-Agent) (必要), [Wbi 签名](../misc/sign/wbi.md) (非必要)",
+      "params": [
+        {
+          "name": "id",
+          "type": "num",
+          "required": true,
+          "description": "动态 ID"
+        },
+        {
+          "name": "timezone_offset",
+          "type": "num",
+          "required": false,
+          "description": "-480"
+        },
+        {
+          "name": "platform",
+          "type": "str",
+          "required": false,
+          "description": "平台",
+          "note": "`web`"
+        },
+        {
+          "name": "gaia_source",
+          "type": "str",
+          "required": false,
+          "description": "来源",
+          "note": "`main_web`"
+        },
+        {
+          "name": "features",
+          "type": "str",
+          "required": true,
+          "description": "功能",
+          "note": "`itemOpusStyle,opusBigCover,onlyfansVote,endFooterHidden,decorationCard,onlyfansAssetsV2,ugcDelete,onlyfansQaCard,commentsNewVersion`, 参见 [图文 功能模块](../opus/features.md)"
+        },
+        {
+          "name": "web_location",
+          "type": "str",
+          "required": false,
+          "description": "`333.1368`"
+        },
+        {
+          "name": "x-bili-device-req-json",
+          "type": "object",
+          "required": false,
+          "description": "设备信息?",
+          "note": "`{\"platform\":\"web\",\"device\":\"pc\"}`"
+        },
+        {
+          "name": "x-bili-web-req-json",
+          "type": "object",
+          "required": false,
+          "description": "请求信息?",
+          "note": "`{\"spm_id\":\"333.1368\"}`"
+        },
+        {
+          "name": "w_rid",
+          "type": "str",
+          "required": false,
+          "description": "Wbi 签名",
+          "note": "参见 [Wbi 签名](../misc/sign/wbi.md)"
+        },
+        {
+          "name": "wts",
+          "type": "num",
+          "required": false,
+          "description": "UNIX 秒级时间戳",
+          "note": "参见 [Wbi 签名](../misc/sign/wbi.md)"
+        },
+        {
+          "name": "code",
+          "type": "num",
+          "required": false,
+          "description": "响应码",
+          "note": "0: 成功<br/>-352: 风控校验失败<br />500: 服务器错误<br />4101139: 4101139"
+        },
+        {
+          "name": "message",
+          "type": "str",
+          "required": false,
+          "description": ""
+        },
+        {
+          "name": "ttl",
+          "type": "num",
+          "required": false,
+          "description": "1"
+        },
+        {
+          "name": "data",
+          "type": "object",
+          "required": false,
+          "description": "信息本体"
+        },
+        {
+          "name": "item",
+          "type": "object",
+          "required": false,
+          "description": ""
+        }
+      ]
+    },
+    {
+      "name": "动态赞与转发列表",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail/reaction",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/dynamic/detail.md#动态赞与转发列表",
+      "notes": "认证方式: Cookie (SESSDATA)",
+      "params": [
+        {
+          "name": "id",
+          "type": "num",
+          "required": true,
+          "description": "动态 id"
+        },
+        {
+          "name": "offset",
+          "type": "object",
+          "required": false,
+          "description": "偏移量",
+          "note": "用于翻页, 即响应的 `data.offset`"
+        },
+        {
+          "name": "web_location",
+          "type": "str",
+          "required": false,
+          "description": "333.1369"
+        }
+      ]
+    },
+    {
+      "name": "动态抽奖详情",
+      "method": "GET",
+      "url": "https://api.vc.bilibili.com/lottery_svr/v1/lottery_svr/lottery_notice",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/dynamic/detail.md#动态抽奖详情",
+      "params": [
+        {
+          "name": "business_id",
+          "type": "num",
+          "required": true,
+          "description": "动态 id"
+        },
+        {
+          "name": "bussiness_type",
+          "type": "num",
+          "required": true,
+          "description": "业务类型?",
+          "note": "1: 动态抽奖"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": false,
+          "description": "CSRF Token (即 Cookie 中 bili_jct 字段)"
+        },
+        {
+          "name": "web_location",
+          "type": "str",
+          "required": false,
+          "description": "333.1330"
+        },
+        {
+          "name": "dynamic_id",
+          "type": "num",
+          "required": true,
+          "description": "动态 id"
+        },
+        {
+          "name": "code",
+          "type": "num",
+          "required": false,
+          "description": "返回值",
+          "note": "0: 成功<br />-9999: 服务系统错误"
+        },
+        {
+          "name": "message",
+          "type": "str",
+          "required": false,
+          "description": "错误信息",
+          "note": "无则为空串"
+        },
+        {
+          "name": "msg",
+          "type": "str",
+          "required": false,
+          "description": "错误信息",
+          "note": "无则为空串"
+        },
+        {
+          "name": "data",
+          "type": "object",
+          "required": false,
+          "description": "信息本体",
+          "note": "错误时为空对象"
+        },
+        {
+          "name": "lottery_id",
+          "type": "num",
+          "required": false,
+          "description": "抽奖 id"
+        },
+        {
+          "name": "sender_uid",
+          "type": "num",
+          "required": false,
+          "description": "发送者 mid"
+        },
+        {
+          "name": "business_type",
+          "type": "num",
+          "required": false,
+          "description": "业务类型",
+          "note": "1: 动态抽奖"
+        },
+        {
+          "name": "business_id",
+          "type": "num",
+          "required": false,
+          "description": "业务 id",
+          "note": "可能与请求参数不同"
+        },
+        {
+          "name": "status",
+          "type": "num",
+          "required": false,
+          "description": "抽奖状态",
+          "note": "0: 未开奖<br />2: 已开奖"
+        },
+        {
+          "name": "lottery_time",
+          "type": "num",
+          "required": false,
+          "description": "开奖时间",
+          "note": "UNIX 秒级时间戳"
+        },
+        {
+          "name": "lottery_at_num",
+          "type": "num",
+          "required": false,
+          "description": "at 人数?"
+        },
+        {
+          "name": "lottery_feed_limit",
+          "type": "num",
+          "required": false,
+          "description": "转发限制?"
+        },
+        {
+          "name": "need_post",
+          "type": "num",
+          "required": false,
+          "description": "是否需要发布?"
+        },
+        {
+          "name": "pay_status",
+          "type": "num",
+          "required": false,
+          "description": "支付状态?"
+        },
+        {
+          "name": "first_prize",
+          "type": "num",
+          "required": false,
+          "description": "一等奖数量"
+        },
+        {
+          "name": "second_prize",
+          "type": "num",
+          "required": false,
+          "description": "二等奖数量"
+        },
+        {
+          "name": "third_prize",
+          "type": "num",
+          "required": false,
+          "description": "三等奖数量"
+        },
+        {
+          "name": "ts",
+          "type": "num",
+          "required": false,
+          "description": "发布时间",
+          "note": "UNIX 秒级时间戳"
+        },
+        {
+          "name": "participants",
+          "type": "num",
+          "required": false,
+          "description": "参与人数"
+        },
+        {
+          "name": "has_charge_right",
+          "type": "bool",
+          "required": false,
+          "description": "是否有充值权?"
+        },
+        {
+          "name": "participated",
+          "type": "bool",
+          "required": false,
+          "description": "是否参与过?"
+        },
+        {
+          "name": "followed",
+          "type": "bool",
+          "required": false,
+          "description": "是否关注过"
+        },
+        {
+          "name": "reposted",
+          "type": "bool",
+          "required": false,
+          "description": "是否转发过"
+        },
+        {
+          "name": "lottery_detail_url",
+          "type": "str",
+          "required": false,
+          "description": "抽奖详情页 URL?"
+        },
+        {
+          "name": "first_prize_cmt",
+          "type": "str",
+          "required": false,
+          "description": "一等奖奖品名称"
+        },
+        {
+          "name": "third_prize_cmt",
+          "type": "str",
+          "required": false,
+          "description": "三等奖奖品名称"
+        },
+        {
+          "name": "first_prize_pic",
+          "type": "str",
+          "required": false,
+          "description": "一等奖奖品图片 URL"
+        },
+        {
+          "name": "second_prize_pic",
+          "type": "str",
+          "required": false,
+          "description": "二等奖奖品图片 URL"
+        },
+        {
+          "name": "third_prize_pic",
+          "type": "str",
+          "required": false,
+          "description": "三等奖奖品图片 URL"
+        },
+        {
+          "name": "vip_batch_sign",
+          "type": "str",
+          "required": false,
+          "description": "？"
+        },
+        {
+          "name": "prize_type_first",
+          "type": "object",
+          "required": false,
+          "description": "一等奖奖品类型"
+        },
+        {
+          "name": "prize_type_second",
+          "type": "object",
+          "required": false,
+          "description": "二等奖奖品类型",
+          "note": "无则不存在"
+        },
+        {
+          "name": "prize_type_third",
+          "type": "object",
+          "required": false,
+          "description": "三等奖奖品类型",
+          "note": "无则不存在"
+        },
+        {
+          "name": "lottery_result",
+          "type": "object",
+          "required": false,
+          "description": "抽奖结果",
+          "note": "无则不存在"
+        },
+        {
+          "name": "type",
+          "type": "num",
+          "required": false,
+          "description": "奖品类型?",
+          "note": "0"
+        },
+        {
+          "name": "value",
+          "type": "object",
+          "required": false,
+          "description": "奖品价值?"
+        },
+        {
+          "name": "stype",
+          "type": "num",
+          "required": false,
+          "description": "子奖品类型?",
+          "note": "0"
+        },
+        {
+          "name": "first_prize_result",
+          "type": "array",
+          "required": false,
+          "description": "一等奖结果"
+        },
+        {
+          "name": "second_prize_result",
+          "type": "array",
+          "required": false,
+          "description": "二等奖结果",
+          "note": "无则不存在"
+        },
+        {
+          "name": "third_prize_result",
+          "type": "array",
+          "required": false,
+          "description": "三等奖结果",
+          "note": "无则不存在"
+        }
+      ]
+    },
+    {
+      "name": "动态转发列表",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail/forward",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/dynamic/detail.md#动态转发列表",
+      "notes": "鉴权方式: `User-Agent` 为有效浏览器等",
+      "params": [
+        {
+          "name": "id",
+          "type": "unknown",
+          "required": true,
+          "description": "动态 id"
+        },
+        {
+          "name": "offset",
+          "type": "unknown",
+          "required": false,
+          "description": "偏移",
+          "note": "来自上一次请求的 `data.offset`"
+        }
+      ]
+    },
+    {
+      "name": "获取动态中图片",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail/pic",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/dynamic/detail.md#获取动态中图片",
+      "params": []
+    },
+    {
+      "name": "获取转发动态信息",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail/forward/item",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/dynamic/detail.md#获取转发动态信息",
+      "notes": "认证方式: Cookie (SESSDATA)",
+      "params": []
+    }
+  ]
+}

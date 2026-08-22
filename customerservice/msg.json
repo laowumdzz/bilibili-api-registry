@@ -1,0 +1,82 @@
+{
+  "category": "customerservice",
+  "subtopic": "msg",
+  "source": [
+    "docs/customerservice/msg.md"
+  ],
+  "generated_at": "2026-08-22T14:03:07+08:00",
+  "endpoints": [
+    {
+      "name": "心跳",
+      "method": "GET",
+      "url": "https://customerservice.bilibili.com/x/custom/session_svr/v1/heart_beat",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/customerservice/msg.md#心跳",
+      "notes": "认证方式: Cookie (SESSDATA)",
+      "params": [
+        {
+          "name": "shop_id",
+          "type": "num",
+          "required": false,
+          "description": "0"
+        },
+        {
+          "name": "shop_father_id",
+          "type": "num",
+          "required": false,
+          "description": "0"
+        },
+        {
+          "name": "build",
+          "type": "num",
+          "required": false,
+          "description": "客户端版本",
+          "note": "web: 0"
+        },
+        {
+          "name": "mobi_app",
+          "type": "str",
+          "required": false,
+          "description": "客户端类型",
+          "note": "如 `web`"
+        }
+      ]
+    },
+    {
+      "name": "上传文件",
+      "method": "POST",
+      "url": "https://customerservice.bilibili.com/x/custom/msg_svr/v1/upload",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/customerservice/msg.md#上传文件",
+      "notes": "认证方式: Cookie (SESSDATA)",
+      "params": [
+        {
+          "name": "file",
+          "type": "unknown",
+          "required": true,
+          "description": "文件内容"
+        },
+        {
+          "name": "filename",
+          "type": "str",
+          "required": true,
+          "description": "文件名"
+        },
+        {
+          "name": "mid",
+          "type": "num",
+          "required": true,
+          "description": "用户 mid"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token (位于 Cookie 中 bili_jct)"
+        }
+      ]
+    }
+  ]
+}

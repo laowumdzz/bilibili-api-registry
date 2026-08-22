@@ -1,0 +1,173 @@
+{
+  "category": "vip",
+  "subtopic": "center",
+  "source": [
+    "docs/vip/center.md"
+  ],
+  "generated_at": "2026-08-22T14:03:16+08:00",
+  "endpoints": [
+    {
+      "name": "大会员中心信息",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/vip/web/vip_center/combine",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/vip/center.md#大会员中心信息",
+      "notes": "认证方式：Cookie (SESSDATA) / access_key",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP登录Token"
+        },
+        {
+          "name": "platform",
+          "type": "str",
+          "required": false,
+          "description": "平台表示",
+          "note": "web端：`web`<br />安卓APP：`android`"
+        },
+        {
+          "name": "mobi_app",
+          "type": "str",
+          "required": false,
+          "description": "APP 名称",
+          "note": "安卓APP：`android`"
+        },
+        {
+          "name": "build",
+          "type": "num",
+          "required": false,
+          "description": "构建 id"
+        }
+      ]
+    },
+    {
+      "name": "大积分中心信息",
+      "method": "GET",
+      "url": "https://api.biliapi.com/x/vip_point/homepage/combine",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/vip/center.md#大积分中心信息",
+      "notes": "认证方式：Cookie (SESSDATA) / access_key",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP登录Token"
+        }
+      ]
+    },
+    {
+      "name": "大积分改变记录",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/vip_point/list",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/vip/center.md#大积分改变记录",
+      "notes": "认证方式：Cookie (SESSDATA) / access_key",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP 登录 Token"
+        },
+        {
+          "name": "change_type",
+          "type": "num",
+          "required": false,
+          "description": "改变类型",
+          "note": "默认 `0` <br /> 0：所有类型<br />1：获取记录<br />2：消耗记录"
+        },
+        {
+          "name": "pn",
+          "type": "num",
+          "required": false,
+          "description": "分页页数",
+          "note": "默认 `1`"
+        },
+        {
+          "name": "ps",
+          "type": "num",
+          "required": false,
+          "description": "分页大小",
+          "note": "默认 `20`"
+        },
+        {
+          "name": "code",
+          "type": "num",
+          "required": false,
+          "description": "响应码",
+          "note": "0：成功<br />-101：账号未登录"
+        },
+        {
+          "name": "message",
+          "type": "str",
+          "required": false,
+          "description": "0"
+        },
+        {
+          "name": "ttl",
+          "type": "num",
+          "required": false,
+          "description": "1"
+        },
+        {
+          "name": "data",
+          "type": "object",
+          "required": false,
+          "description": "信息本体"
+        },
+        {
+          "name": "total",
+          "type": "num",
+          "required": false,
+          "description": "总记录数"
+        },
+        {
+          "name": "big_point_list",
+          "type": "array",
+          "required": false,
+          "description": "积分记录数组",
+          "note": "不存在时为 null，而不是空数组"
+        },
+        {
+          "name": "point",
+          "type": "num",
+          "required": false,
+          "description": "改变的积分数",
+          "note": "消耗为负数"
+        },
+        {
+          "name": "change_time",
+          "type": "num",
+          "required": false,
+          "description": "改变时间戳",
+          "note": "秒"
+        },
+        {
+          "name": "remark",
+          "type": "str",
+          "required": false,
+          "description": "批注，积分改变的原因"
+        },
+        {
+          "name": "order_no",
+          "type": "str",
+          "required": false,
+          "description": "编号"
+        },
+        {
+          "name": "image_url",
+          "type": "str",
+          "required": false,
+          "description": "商品图片",
+          "note": "消耗时存在，获取时为空"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "category": "blackroom",
+  "subtopic": "jury_judgement_info",
+  "source": [
+    "docs/blackroom/jury_judgement_info.md"
+  ],
+  "generated_at": "2026-08-22T14:03:19+08:00",
+  "endpoints": [
+    {
+      "name": "获取单个案件信息",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/credit/v2/jury/case/info",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/blackroom/jury_judgement_info.md#获取单个案件信息",
+      "notes": "认证方式：Cookie（SESSDATA）或APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP登录Token"
+        },
+        {
+          "name": "case_id",
+          "type": "str",
+          "required": true,
+          "description": "案件id"
+        }
+      ]
+    },
+    {
+      "name": "获取单个案件信息",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/credit/jury/juryCase",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/blackroom/jury_judgement_info.md#获取单个案件信息",
+      "notes": "认证方式：Cookie（SESSDATA）或APP",
+      "params": []
+    },
+    {
+      "name": "查询案件众裁信息",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/credit/jury/caseInfo",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/blackroom/jury_judgement_info.md#查询案件众裁信息",
+      "params": [
+        {
+          "name": "cid",
+          "type": "num",
+          "required": true,
+          "description": "案件id"
+        }
+      ]
+    },
+    {
+      "name": "查询我的众裁记录",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/credit/v2/jury/case/list",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/blackroom/jury_judgement_info.md#查询我的众裁记录",
+      "notes": "认证方式：Cookie",
+      "params": [
+        {
+          "name": "pn",
+          "type": "num",
+          "required": false,
+          "description": "页码",
+          "note": "默认为1"
+        },
+        {
+          "name": "ps",
+          "type": "num",
+          "required": false,
+          "description": "每页显示数量",
+          "note": "默认为30<br />最大30"
+        },
+        {
+          "name": "cookie",
+          "type": "str",
+          "required": true,
+          "description": ""
+        }
+      ]
+    },
+    {
+      "name": "查询案件众裁信息(旧 api)",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/credit/jury/caseList",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/blackroom/jury_judgement_info.md#查询案件众裁信息(旧 api)",
+      "notes": "认证方式：Cookie（SESSDATA）或APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP登录Token"
+        },
+        {
+          "name": "pn",
+          "type": "num",
+          "required": false,
+          "description": "页码",
+          "note": "默认为1"
+        },
+        {
+          "name": "ps",
+          "type": "num",
+          "required": false,
+          "description": "每页显示数量",
+          "note": "默认为30<br />最大30"
+        }
+      ]
+    },
+    {
+      "name": "获取众议观点",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/credit/v2/jury/case/opinion",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/blackroom/jury_judgement_info.md#获取众议观点",
+      "notes": "认证方式：Cookie",
+      "params": [
+        {
+          "name": "Cookie",
+          "type": "str",
+          "required": true,
+          "description": "Cookie"
+        },
+        {
+          "name": "case_id",
+          "type": "str",
+          "required": false,
+          "description": "仲裁案件id",
+          "note": "**必填**"
+        },
+        {
+          "name": "pn",
+          "type": "num",
+          "required": false,
+          "description": "",
+          "note": "显示第x页（default = 1）"
+        },
+        {
+          "name": "ps",
+          "type": "num",
+          "required": false,
+          "description": "",
+          "note": "每页显示y条观点（Max = 20）（default = 10）"
+        }
+      ]
+    },
+    {
+      "name": "获取众议观点",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/credit/jury/case/opinion",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/blackroom/jury_judgement_info.md#获取众议观点",
+      "params": []
+    }
+  ]
+}

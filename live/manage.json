@@ -1,0 +1,380 @@
+{
+  "category": "live",
+  "subtopic": "manage",
+  "source": [
+    "docs/live/manage.md"
+  ],
+  "generated_at": "2026-08-22T14:03:11+08:00",
+  "endpoints": [
+    {
+      "name": "开通直播间",
+      "method": "POST",
+      "url": "https://api.live.bilibili.com/xlive/app-blink/v1/preLive/CreateRoom",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/manage.md#开通直播间",
+      "notes": "认证方式：Cookie（SESSDATA）; 鉴权方式：Cookie中`bili_jct`的值正确并与`csrf`相同",
+      "params": [
+        {
+          "name": "platform",
+          "type": "str",
+          "required": true,
+          "description": "客户端？",
+          "note": "默认值web"
+        },
+        {
+          "name": "visit_id",
+          "type": "str",
+          "required": false,
+          "description": "未知",
+          "note": "默认空"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        },
+        {
+          "name": "csrf_token",
+          "type": "str",
+          "required": false,
+          "description": "CSRF Token（位于 cookie）"
+        }
+      ]
+    },
+    {
+      "name": "更新直播间信息",
+      "method": "POST",
+      "url": "https://api.live.bilibili.com/room/v1/Room/update",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/manage.md#更新直播间信息",
+      "notes": "认证方式：Cookie（SESSDATA）; 鉴权方式：Cookie中`bili_jct`的值正确并与`csrf`相同",
+      "params": [
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        },
+        {
+          "name": "csrf_token",
+          "type": "str",
+          "required": false,
+          "description": "CSRF Token（位于 cookie）"
+        },
+        {
+          "name": "platform",
+          "type": "str",
+          "required": false,
+          "description": "平台标识"
+        },
+        {
+          "name": "visit_id",
+          "type": "str",
+          "required": false,
+          "description": "(?)",
+          "note": "某种标识？"
+        },
+        {
+          "name": "room_id",
+          "type": "num",
+          "required": true,
+          "description": "直播间id",
+          "note": "必须为自己的直播间id"
+        },
+        {
+          "name": "title",
+          "type": "str",
+          "required": false,
+          "description": "直播间标题",
+          "note": "上限40个字符"
+        },
+        {
+          "name": "area\\_id",
+          "type": "num",
+          "required": false,
+          "description": "直播分区id（子分区id）",
+          "note": "详见[直播分区](live_area.md)"
+        },
+        {
+          "name": "add\\_tag",
+          "type": "str",
+          "required": false,
+          "description": "要添加的标签",
+          "note": "开播设置界面上限10个字符"
+        },
+        {
+          "name": "del\\_tag",
+          "type": "str",
+          "required": false,
+          "description": "要删除的标签",
+          "note": "若存在`add_tag`时不起作用"
+        }
+      ]
+    },
+    {
+      "name": "开始直播",
+      "method": "POST",
+      "url": "https://api.live.bilibili.com/room/v1/Room/startLive",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/manage.md#开始直播",
+      "notes": "认证方式：Cookie（SESSDATA）; 鉴权方式：Cookie中`bili_jct`的值正确并与`csrf`相同",
+      "params": [
+        {
+          "name": "room_id",
+          "type": "num",
+          "required": true,
+          "description": "直播间id",
+          "note": "必须为自己的直播间 id"
+        },
+        {
+          "name": "area_v2",
+          "type": "num",
+          "required": true,
+          "description": "直播分区id（子分区 id）",
+          "note": "详见[直播分区](live_area.md)"
+        },
+        {
+          "name": "platform",
+          "type": "str",
+          "required": true,
+          "description": "直播平台",
+          "note": "可选值：`pc`、`pc_link` (直播姬 PC), `android_link` (直播姬 Android)"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于 cookie）"
+        },
+        {
+          "name": "csrf_token",
+          "type": "str",
+          "required": false,
+          "description": "CSRF Token（位于 cookie）"
+        },
+        {
+          "name": "version",
+          "type": "str",
+          "required": false,
+          "description": "直播姬版本号",
+          "note": "建议与 `build` 一同提供，详见下方说明。可从[直播姬版本号获取](#直播姬版本号获取)接口获得。"
+        },
+        {
+          "name": "build",
+          "type": "num",
+          "required": false,
+          "description": "直播姬构建号",
+          "note": "建议与 `version` 一同提供。"
+        },
+        {
+          "name": "appkey",
+          "type": "str",
+          "required": true,
+          "description": "APP密钥",
+          "note": "特定情况下必要，详见下方说明。"
+        },
+        {
+          "name": "sign",
+          "type": "str",
+          "required": true,
+          "description": "APP API签名得到的 sign",
+          "note": "特定情况下必要，详见下方说明。"
+        }
+      ]
+    },
+    {
+      "name": "关闭直播",
+      "method": "POST",
+      "url": "https://api.live.bilibili.com/room/v1/Room/stopLive",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/manage.md#关闭直播",
+      "notes": "认证方式：Cookie（SESSDATA）; 鉴权方式：Cookie中`bili_jct`的值正确并与`csrf`相同",
+      "params": [
+        {
+          "name": "platform",
+          "type": "str",
+          "required": true,
+          "description": "直播平台",
+          "note": "直播姬（pc）：pc_link<br />直播姬（android）：android_link"
+        },
+        {
+          "name": "room_id",
+          "type": "num",
+          "required": true,
+          "description": "直播间id",
+          "note": "必须为自己的直播间id"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    },
+    {
+      "name": "预更新直播间信息",
+      "method": "POST",
+      "url": "https://api.live.bilibili.com/xlive/app-blink/v1/preLive/UpdatePreLiveInfo",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/manage.md#预更新直播间信息",
+      "notes": "认证方式：Cookie（SESSDATA）; 鉴权方式：Cookie中`bili_jct`的值正确并与`csrf`相同",
+      "params": [
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        },
+        {
+          "name": "csrf_token",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        },
+        {
+          "name": "platform",
+          "type": "str",
+          "required": true,
+          "description": "平台标识",
+          "note": "似乎可随意提供<br />网页端: web"
+        },
+        {
+          "name": "mobi_app",
+          "type": "str",
+          "required": true,
+          "description": "平台标识?",
+          "note": "似乎可随意提供<br />网页端: web"
+        },
+        {
+          "name": "build",
+          "type": "num",
+          "required": true,
+          "description": "构建标识?",
+          "note": "建议取`1`，似乎可随意提供"
+        },
+        {
+          "name": "cover",
+          "type": "str",
+          "required": false,
+          "description": "直播封面链接",
+          "note": "图片链接需要在`.hdslb.com`域名下"
+        },
+        {
+          "name": "title",
+          "type": "str",
+          "required": false,
+          "description": "直播间标题",
+          "note": "参见[更新直播间信息](#更新直播间信息)的title参数"
+        },
+        {
+          "name": "coverVertical",
+          "type": "str",
+          "required": false,
+          "description": "(?)",
+          "note": "作用尚不明确"
+        },
+        {
+          "name": "liveDirectionType",
+          "type": "num",
+          "required": false,
+          "description": "(?)",
+          "note": "`1`"
+        },
+        {
+          "name": "visit_id",
+          "type": "str",
+          "required": false,
+          "description": "(?)",
+          "note": "`\"\"`"
+        }
+      ]
+    },
+    {
+      "name": "更新直播间公告",
+      "method": "POST",
+      "url": "https://api.live.bilibili.com/xlive/app-blink/v1/index/updateRoomNews",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/manage.md#更新直播间公告",
+      "notes": "认证方式：Cookie（SESSDATA）; 鉴权方式：Cookie中`bili_jct`的值正确并与`csrf`相同",
+      "params": [
+        {
+          "name": "room_id",
+          "type": "num",
+          "required": true,
+          "description": "直播间id",
+          "note": "必须为自己的直播间id"
+        },
+        {
+          "name": "uid",
+          "type": "num",
+          "required": true,
+          "description": "用户id"
+        },
+        {
+          "name": "content",
+          "type": "str",
+          "required": true,
+          "description": "公告内容",
+          "note": "最大60个字符,可以为空"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        },
+        {
+          "name": "csrf_token",
+          "type": "str",
+          "required": false,
+          "description": "CSRF Token（位于 cookie）"
+        }
+      ]
+    },
+    {
+      "name": "PC直播姬版本号获取",
+      "method": "GET",
+      "url": "https://api.live.bilibili.com/xlive/app-blink/v1/liveVersionInfo/getHomePageLiveVersion",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/manage.md#PC直播姬版本号获取",
+      "notes": "认证方式：无; 鉴权方式：无",
+      "params": [
+        {
+          "name": "appkey",
+          "type": "str",
+          "required": false,
+          "description": "APP密钥",
+          "note": "使用PC投稿工具的appkey和appsec"
+        },
+        {
+          "name": "sign",
+          "type": "str",
+          "required": false,
+          "description": "APP API签名得到的sign"
+        },
+        {
+          "name": "system_version",
+          "type": "num",
+          "required": true,
+          "description": "暂不清楚",
+          "note": "可以直接写2"
+        },
+        {
+          "name": "ts",
+          "type": "num",
+          "required": false,
+          "description": "10位时间戳"
+        }
+      ]
+    }
+  ]
+}

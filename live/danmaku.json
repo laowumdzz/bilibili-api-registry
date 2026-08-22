@@ -1,0 +1,239 @@
+{
+  "category": "live",
+  "subtopic": "danmaku",
+  "source": [
+    "docs/live/danmaku.md"
+  ],
+  "generated_at": "2026-08-22T14:03:10+08:00",
+  "endpoints": [
+    {
+      "name": "获取当前用户对应直播间可发弹幕配置",
+      "method": "GET",
+      "url": "https://api.live.bilibili.com/xlive/web-room/v1/dM/GetDMConfigByGroup",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/danmaku.md#获取当前用户对应直播间可发弹幕配置",
+      "notes": "认证方式: Cookie (SESSDATA)",
+      "params": [
+        {
+          "name": "room_id",
+          "type": "num",
+          "required": true,
+          "description": "直播间id"
+        },
+        {
+          "name": "web_location",
+          "type": "str",
+          "required": false,
+          "description": "(?)",
+          "note": "作用尚不明确"
+        },
+        {
+          "name": "w_rid",
+          "type": "str",
+          "required": false,
+          "description": "wbi签名",
+          "note": "不强制需要"
+        },
+        {
+          "name": "wts",
+          "type": "num",
+          "required": false,
+          "description": "秒时间戳",
+          "note": "不强制需要"
+        }
+      ]
+    },
+    {
+      "name": "获取直播间最近历史弹幕",
+      "method": "GET",
+      "url": "https://api.live.bilibili.com/xlive/web-room/v1/dM/gethistory",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/danmaku.md#获取直播间最近历史弹幕",
+      "params": [
+        {
+          "name": "roomid",
+          "type": "num",
+          "required": true,
+          "description": "直播间短ID"
+        }
+      ]
+    },
+    {
+      "name": "设置弹幕样式",
+      "method": "POST",
+      "url": "https://api.live.bilibili.com/xlive/web-room/v1/dM/AjaxSetConfig",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/danmaku.md#设置弹幕样式",
+      "notes": "认证方式: Cookie (SESSDATA); 鉴权方式: Cookie中`bili_jct`的值正确并与`csrf`相同",
+      "params": [
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        },
+        {
+          "name": "csrf\\_token",
+          "type": "str",
+          "required": false,
+          "description": "同csrf"
+        },
+        {
+          "name": "room\\_id",
+          "type": "num",
+          "required": true,
+          "description": "直播间id"
+        },
+        {
+          "name": "color",
+          "type": "str",
+          "required": true,
+          "description": "颜色值",
+          "note": "color和mode任选一个"
+        },
+        {
+          "name": "mode",
+          "type": "num",
+          "required": true,
+          "description": "弹幕模式",
+          "note": "color和mode任选一个"
+        }
+      ]
+    },
+    {
+      "name": "发送直播弹幕",
+      "method": "POST",
+      "url": "https://api.live.bilibili.com/msg/send",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/danmaku.md#发送直播弹幕",
+      "notes": "认证方式: Cookie (SESSDATA); 鉴权方式: Cookie中`bili_jct`的值正确并与`csrf`相同",
+      "params": [
+        {
+          "name": "w_rid",
+          "type": "str",
+          "required": false,
+          "description": "wbi签名",
+          "note": "不强制需要"
+        },
+        {
+          "name": "wts",
+          "type": "num",
+          "required": false,
+          "description": "Unix 秒时间戳",
+          "note": "不强制需要"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        },
+        {
+          "name": "roomid",
+          "type": "num",
+          "required": true,
+          "description": "直播间id"
+        },
+        {
+          "name": "msg",
+          "type": "str",
+          "required": true,
+          "description": "弹幕内容"
+        },
+        {
+          "name": "rnd",
+          "type": "num",
+          "required": true,
+          "description": "当前 Unix 秒时间戳"
+        },
+        {
+          "name": "fontsize",
+          "type": "num",
+          "required": true,
+          "description": "字体大小",
+          "note": "默认为`25`"
+        },
+        {
+          "name": "color",
+          "type": "num",
+          "required": true,
+          "description": "十进制颜色值",
+          "note": "实际无效果"
+        },
+        {
+          "name": "mode",
+          "type": "num",
+          "required": false,
+          "description": "展示模式",
+          "note": "默认为`1`"
+        },
+        {
+          "name": "bubble",
+          "type": "num",
+          "required": false,
+          "description": "(?)",
+          "note": "值为`0`"
+        },
+        {
+          "name": "room\\_type",
+          "type": "num",
+          "required": false,
+          "description": "(?)",
+          "note": "`0`"
+        },
+        {
+          "name": "jumpfrom",
+          "type": "num",
+          "required": false,
+          "description": "(?)",
+          "note": "`0`"
+        },
+        {
+          "name": "reply\\_mid",
+          "type": "num",
+          "required": false,
+          "description": "要“@”的用户mid",
+          "note": "默认为`0`"
+        },
+        {
+          "name": "reply\\_attr",
+          "type": "num",
+          "required": false,
+          "description": "(?)",
+          "note": "`0`"
+        },
+        {
+          "name": "reply\\_uname",
+          "type": "str",
+          "required": false,
+          "description": "要“@”的用户名称",
+          "note": "默认为`\"\"`，提供reply\\_mid时不需要提供"
+        },
+        {
+          "name": "replay\\_dmid",
+          "type": "str",
+          "required": false,
+          "description": "要回复的弹幕id",
+          "note": "默认为`\"\"`"
+        },
+        {
+          "name": "statistics",
+          "type": "str",
+          "required": false,
+          "description": "(?)",
+          "note": "`{\"appId\":100,\"platform\":5}`"
+        },
+        {
+          "name": "csrf_token",
+          "type": "str",
+          "required": false,
+          "description": "同csrf"
+        }
+      ]
+    }
+  ]
+}

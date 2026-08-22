@@ -1,0 +1,100 @@
+{
+  "category": "album",
+  "subtopic": "action",
+  "source": [
+    "docs/album/action.md"
+  ],
+  "generated_at": "2026-08-22T14:03:04+08:00",
+  "endpoints": [
+    {
+      "name": "~~点赞相簿~~",
+      "method": "POST",
+      "url": "https://api.vc.bilibili.com/link_draw/v2/Vote/operate",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/album/action.md#~~点赞相簿~~",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "doc_id",
+          "type": "num",
+          "required": true,
+          "description": "相簿id"
+        },
+        {
+          "name": "type",
+          "type": "num",
+          "required": true,
+          "description": "操作方式",
+          "note": "1：点赞<br />2：取消赞"
+        },
+        {
+          "name": "csrf_token",
+          "type": "str",
+          "required": false,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    },
+    {
+      "name": "~~收藏相簿~~",
+      "method": "POST",
+      "url": "https://api.vc.bilibili.com/user_plus/v1/Fav/add",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/album/action.md#~~收藏相簿~~",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "fav_id",
+          "type": "num",
+          "required": true,
+          "description": "相簿id"
+        },
+        {
+          "name": "biz_type",
+          "type": "num",
+          "required": true,
+          "description": "2",
+          "note": "作用尚不明确"
+        },
+        {
+          "name": "csrf_token",
+          "type": "str",
+          "required": false,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    },
+    {
+      "name": "取消收藏相簿",
+      "method": "POST",
+      "url": "https://api.vc.bilibili.com/user_plus/v1/Fav/delete",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/album/action.md#取消收藏相簿",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "fav_id",
+          "type": "num",
+          "required": true,
+          "description": "相簿id"
+        },
+        {
+          "name": "biz_type",
+          "type": "num",
+          "required": true,
+          "description": "2",
+          "note": "作用尚不明确"
+        },
+        {
+          "name": "csrf_token",
+          "type": "str",
+          "required": false,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    }
+  ]
+}

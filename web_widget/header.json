@@ -1,0 +1,27 @@
+{
+  "category": "web_widget",
+  "subtopic": "header",
+  "source": [
+    "docs/web_widget/header.md"
+  ],
+  "generated_at": "2026-08-22T14:03:16+08:00",
+  "endpoints": [
+    {
+      "name": "获取首页头图",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/web-show/page/header",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/web_widget/header.md#获取首页头图",
+      "params": [
+        {
+          "name": "resource_id",
+          "type": "num",
+          "required": true,
+          "description": "资源 ID?",
+          "note": "默认为 `142`, 实测可为任意有效整数"
+        }
+      ]
+    }
+  ]
+}

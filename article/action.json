@@ -1,0 +1,106 @@
+{
+  "category": "article",
+  "subtopic": "action",
+  "source": [
+    "docs/article/action.md"
+  ],
+  "generated_at": "2026-08-22T14:03:05+08:00",
+  "endpoints": [
+    {
+      "name": "点赞文章",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/article/like",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/article/action.md#点赞文章",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "id",
+          "type": "num",
+          "required": true,
+          "description": "文章cvid"
+        },
+        {
+          "name": "type",
+          "type": "num",
+          "required": true,
+          "description": "操作方式",
+          "note": "1：点赞<br />2：取消赞"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    },
+    {
+      "name": "投币文章",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/web-interface/coin/add",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/article/action.md#投币文章",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "aid",
+          "type": "num",
+          "required": true,
+          "description": "文章cvid"
+        },
+        {
+          "name": "upid",
+          "type": "num",
+          "required": true,
+          "description": "文章作者mid"
+        },
+        {
+          "name": "multiply",
+          "type": "num",
+          "required": true,
+          "description": "投币数量",
+          "note": "上限为2"
+        },
+        {
+          "name": "avtype",
+          "type": "num",
+          "required": true,
+          "description": "2",
+          "note": "必须为2"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    },
+    {
+      "name": "收藏文章",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/article/favorites/add",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/article/action.md#收藏文章",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "id",
+          "type": "num",
+          "required": true,
+          "description": "文章cvid"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "category": "login",
+  "subtopic": "login_notice",
+  "source": [
+    "docs/login/login_notice.md"
+  ],
+  "generated_at": "2026-08-22T14:03:18+08:00",
+  "endpoints": [
+    {
+      "name": "查询登录记录",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/safecenter/login_notice",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/login/login_notice.md#查询登录记录",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "mid",
+          "type": "num",
+          "required": true,
+          "description": "用户mid",
+          "note": "必须为自己的mid"
+        },
+        {
+          "name": "buvid",
+          "type": "str",
+          "required": false,
+          "description": "设备虚拟id",
+          "note": "web端为操作登录接口时Cookie中的`buvid3`<br />若登录设备无`buvid`则留空"
+        }
+      ]
+    },
+    {
+      "name": "最近一周的登录情况",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/member/web/login/log",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/login/login_notice.md#最近一周的登录情况",
+      "notes": "认证方式: Cookie (SESSDATA)",
+      "params": [
+        {
+          "name": "jsonp",
+          "type": "str",
+          "required": false,
+          "description": "回调函数名?",
+          "note": "默认 jsonp"
+        },
+        {
+          "name": "web_location",
+          "type": "str",
+          "required": false,
+          "description": "网页位置?",
+          "note": "默认 333.33"
+        }
+      ]
+    }
+  ]
+}

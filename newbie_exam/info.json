@@ -1,0 +1,47 @@
+{
+  "category": "newbie_exam",
+  "subtopic": "info",
+  "source": [
+    "docs/newbie_exam/info.md"
+  ],
+  "generated_at": "2026-08-22T14:03:13+08:00",
+  "endpoints": [
+    {
+      "name": "查询答题状态",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/answer/v4/status",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/newbie_exam/info.md#查询答题状态",
+      "notes": "认证方式：Cookie或APP",
+      "params": []
+    },
+    {
+      "name": "查询自选题分类",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/answer/v4/pro/type",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/newbie_exam/info.md#查询自选题分类",
+      "notes": "认证方式：Cookie或APP",
+      "params": []
+    },
+    {
+      "name": "查询答题结果",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/answer/v4/result",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/newbie_exam/info.md#查询答题结果",
+      "notes": "认证方式：无",
+      "params": [
+        {
+          "name": "hid",
+          "type": "num",
+          "required": true,
+          "description": "答题会话id"
+        }
+      ]
+    }
+  ]
+}

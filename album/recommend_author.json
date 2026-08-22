@@ -1,0 +1,44 @@
+{
+  "category": "album",
+  "subtopic": "recommend_author",
+  "source": [
+    "docs/album/recommend_author.md"
+  ],
+  "generated_at": "2026-08-22T14:03:04+08:00",
+  "endpoints": [
+    {
+      "name": "获取摄影推荐作者",
+      "method": "GET",
+      "url": "https://api.vc.bilibili.com/link_draw/v2/Photo/uper",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/album/recommend_author.md#获取摄影推荐作者",
+      "params": [
+        {
+          "name": "num",
+          "type": "num",
+          "required": false,
+          "description": "请求数量",
+          "note": "默认为6"
+        }
+      ]
+    },
+    {
+      "name": "获取画友推荐作者",
+      "method": "GET",
+      "url": "https://api.vc.bilibili.com/link_draw/v2/Doc/drawer",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/album/recommend_author.md#获取画友推荐作者",
+      "params": [
+        {
+          "name": "num",
+          "type": "num",
+          "required": false,
+          "description": "请求数量",
+          "note": "默认为6"
+        }
+      ]
+    }
+  ]
+}

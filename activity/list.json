@@ -1,0 +1,53 @@
+{
+  "category": "activity",
+  "subtopic": "list",
+  "source": [
+    "docs/activity/list.md"
+  ],
+  "generated_at": "2026-08-22T14:03:04+08:00",
+  "endpoints": [
+    {
+      "name": "获取活动列表",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/activity/page/list",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/activity/list.md#获取活动列表",
+      "params": [
+        {
+          "name": "plat",
+          "type": "str",
+          "required": true,
+          "description": "活动平台类型?",
+          "note": "可选范围 [1, 3], 以半角逗号分隔, 默认 `1,3`"
+        },
+        {
+          "name": "mold",
+          "type": "num",
+          "required": false,
+          "description": "0"
+        },
+        {
+          "name": "http",
+          "type": "num",
+          "required": false,
+          "description": "3"
+        },
+        {
+          "name": "pn",
+          "type": "num",
+          "required": false,
+          "description": "目标页码",
+          "note": "默认为 `1`"
+        },
+        {
+          "name": "ps",
+          "type": "num",
+          "required": false,
+          "description": "每页条数",
+          "note": "默认为 `15`"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "category": "live",
+  "subtopic": "redpocket",
+  "source": [
+    "docs/live/redpocket.md"
+  ],
+  "generated_at": "2026-08-22T14:03:12+08:00",
+  "endpoints": [
+    {
+      "name": "获取指定直播间的红包信息",
+      "method": "GET",
+      "url": "https://api.live.bilibili.com/xlive/lottery-interface/v1/lottery/getLotteryInfoWeb",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/redpocket.md#获取指定直播间的红包信息",
+      "notes": "认证方式（可选）：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "roomid",
+          "type": "str",
+          "required": true,
+          "description": "直播间id"
+        }
+      ]
+    }
+  ]
+}

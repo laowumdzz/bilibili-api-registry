@@ -1,0 +1,124 @@
+{
+  "category": "blackroom",
+  "subtopic": "jury_action",
+  "source": [
+    "docs/blackroom/jury_action.md"
+  ],
+  "generated_at": "2026-08-22T14:03:18+08:00",
+  "endpoints": [
+    {
+      "name": "申请加入风纪委员会",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/credit/v2/jury/apply",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/blackroom/jury_action.md#申请加入风纪委员会",
+      "notes": "认证方式：Cookie",
+      "params": [
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "cookie中`bili_jct`的值"
+        }
+      ]
+    },
+    {
+      "name": "申请加入风纪委员会",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/credit/jury/apply",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/blackroom/jury_action.md#申请加入风纪委员会",
+      "notes": "认证方式：Cookie（SESSDATA）或APP",
+      "params": []
+    },
+    {
+      "name": "拉取新案件",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/credit/v2/jury/case/next",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/blackroom/jury_action.md#拉取新案件",
+      "notes": "认证方式：Cookie",
+      "params": [
+        {
+          "name": "Cookie",
+          "type": "str",
+          "required": true,
+          "description": "Cookie"
+        }
+      ]
+    },
+    {
+      "name": "拉取新案件",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/credit/jury/caseObtain",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/blackroom/jury_action.md#拉取新案件",
+      "notes": "认证方式：Cookie（SESSDATA）或APP",
+      "params": []
+    },
+    {
+      "name": "进行仲裁投票",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/credit/v2/jury/vote",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/blackroom/jury_action.md#进行仲裁投票",
+      "notes": "认证方式：Cookie",
+      "params": [
+        {
+          "name": "case_id",
+          "type": "str",
+          "required": true,
+          "description": "案件id"
+        },
+        {
+          "name": "vote",
+          "type": "num",
+          "required": true,
+          "description": "投票类型",
+          "note": "见「[众裁信息](judgement_info.md)」中表"
+        },
+        {
+          "name": "insiders",
+          "type": "num",
+          "required": false,
+          "description": "是否观看此类视频",
+          "note": "默认值为0<br/>见「[众裁信息](judgement_info.md)」中表"
+        },
+        {
+          "name": "content",
+          "type": "str",
+          "required": false,
+          "description": "理由"
+        },
+        {
+          "name": "anonymous",
+          "type": "num",
+          "required": false,
+          "description": "是否匿名",
+          "note": "默认值为0<br/>0：不匿名<br />1：匿名"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "cookie中`bili_jct`的值"
+        }
+      ]
+    },
+    {
+      "name": "进行仲裁投票",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/credit/jury/vote",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/blackroom/jury_action.md#进行仲裁投票",
+      "notes": "认证方式：Cookie（SESSDATA）或APP",
+      "params": []
+    }
+  ]
+}

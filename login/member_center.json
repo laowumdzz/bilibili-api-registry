@@ -1,0 +1,212 @@
+{
+  "category": "login",
+  "subtopic": "member_center",
+  "source": [
+    "docs/login/member_center.md"
+  ],
+  "generated_at": "2026-08-22T14:03:18+08:00",
+  "endpoints": [
+    {
+      "name": "获取我的信息",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/member/web/account",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/login/member_center.md#获取我的信息",
+      "notes": "认证方式：Cookie（SESSDATA）或APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP登录Token"
+        }
+      ]
+    },
+    {
+      "name": "查询每日奖励状态",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/member/web/exp/reward",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/login/member_center.md#查询每日奖励状态",
+      "notes": "认证方式：Cookie（SESSDATA）或APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP登录Token"
+        }
+      ]
+    },
+    {
+      "name": "查询每日投币获得经验数",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/web-interface/coin/today/exp",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/login/member_center.md#查询每日投币获得经验数",
+      "notes": "认证方式：仅可Cookie（SESSDATA）",
+      "params": []
+    },
+    {
+      "name": "查询大会员状态",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/vip/web/user/info",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/login/member_center.md#查询大会员状态",
+      "notes": "认证方式：仅可Cookie（SESSDATA）",
+      "params": []
+    },
+    {
+      "name": "查询账号安全情况",
+      "method": "GET",
+      "url": "https://passport.bilibili.com/web/site/user/info",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/login/member_center.md#查询账号安全情况",
+      "notes": "认证方式：Cookie（SESSDATA）或APP; 鉴权方式：如用Cookie方式认证时Cookie中`DedeUserID`存在且不为0",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP登录Token"
+        }
+      ]
+    },
+    {
+      "name": "查询账号实名认证状态",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/member/realname/status",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/login/member_center.md#查询账号实名认证状态",
+      "notes": "认证方式：Cookie（SESSDATA）或APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP登录Token"
+        }
+      ]
+    },
+    {
+      "name": "查询实名认证详细信息",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/member/realname/apply/status",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/login/member_center.md#查询实名认证详细信息",
+      "notes": "认证方式：Cookie（SESSDATA）或APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP登录Token"
+        }
+      ]
+    },
+    {
+      "name": "查询硬币变化情况",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/member/web/coin/log",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/login/member_center.md#查询硬币变化情况",
+      "notes": "认证方式：Cookie（SESSDATA）或APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP登录Token"
+        }
+      ]
+    },
+    {
+      "name": "修改个人签名",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/member/web/sign/update",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/login/member_center.md#修改个人签名",
+      "notes": "认证方式：Cookie（SESSDATA）或APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP登录Token"
+        },
+        {
+          "name": "user_sign",
+          "type": "str",
+          "required": false,
+          "description": "要设置的签名内容",
+          "note": "删除签名留空或省去即可<br />最多支持70个字符"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    },
+    {
+      "name": "最近一周的经验记录",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/member/web/exp/log",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/login/member_center.md#最近一周的经验记录",
+      "notes": "认证方式: Cookie (SESSDATA)",
+      "params": [
+        {
+          "name": "jsonp",
+          "type": "str",
+          "required": false,
+          "description": "回调函数名?",
+          "note": "默认 jsonp"
+        },
+        {
+          "name": "web_location",
+          "type": "str",
+          "required": false,
+          "description": "网页位置?",
+          "note": "默认 333.33"
+        }
+      ]
+    },
+    {
+      "name": "最近一周的节操记录",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/member/web/moral/log",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/login/member_center.md#最近一周的节操记录",
+      "notes": "认证方式: Cookie (SESSDATA)",
+      "params": [
+        {
+          "name": "jsonp",
+          "type": "str",
+          "required": false,
+          "description": "回调函数名?",
+          "note": "默认 jsonp"
+        },
+        {
+          "name": "web_location",
+          "type": "str",
+          "required": false,
+          "description": "网页位置?",
+          "note": "默认 333.33"
+        }
+      ]
+    }
+  ]
+}

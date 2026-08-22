@@ -1,0 +1,92 @@
+{
+  "category": "login",
+  "subtopic": "login_info",
+  "source": [
+    "docs/login/login_info.md"
+  ],
+  "generated_at": "2026-08-22T14:03:18+08:00",
+  "endpoints": [
+    {
+      "name": "导航栏用户信息",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/web-interface/nav（原始数据）",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/login/login_info.md#导航栏用户信息",
+      "notes": "认证方式：仅可Cookie（SESSDATA）",
+      "params": []
+    },
+    {
+      "name": "~~登录用户信息仅部分（已弃用）~~",
+      "method": "GET",
+      "url": "https://account.bilibili.com/home/userInfo",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/login/login_info.md#~~登录用户信息仅部分（已弃用）~~",
+      "notes": "认证方式：仅可Cookie（SESSDATA）; 鉴权方式：Cookie中`DedeUserID`存在且不为0",
+      "params": []
+    },
+    {
+      "name": "登录用户信息（APP端）",
+      "method": "GET",
+      "url": "https://app.bilibili.com/x/v2/account/myinfo",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/login/login_info.md#登录用户信息（APP端）",
+      "notes": "认证方式：仅可APP; 鉴权方式：appkey",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP登录Token"
+        },
+        {
+          "name": "appkey",
+          "type": "str",
+          "required": true,
+          "description": "APP密钥"
+        },
+        {
+          "name": "ts",
+          "type": "num",
+          "required": true,
+          "description": "当前时间戳"
+        },
+        {
+          "name": "sign",
+          "type": "str",
+          "required": true,
+          "description": "APP签名"
+        }
+      ]
+    },
+    {
+      "name": "登录用户状态数（双端）",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/web-interface/nav/stat",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/login/login_info.md#登录用户状态数（双端）",
+      "notes": "认证方式：Cookie（SESSDATA）或APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP登录Token"
+        }
+      ]
+    },
+    {
+      "name": "获取硬币数",
+      "method": "GET",
+      "url": "https://account.bilibili.com/site/getCoin",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/login/login_info.md#获取硬币数",
+      "notes": "认证方式：仅可Cookie（SESSDATA）; 鉴权方式：Cookie中` DedeUserID `存在且不为0",
+      "params": []
+    }
+  ]
+}

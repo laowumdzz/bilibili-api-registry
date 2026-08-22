@@ -1,0 +1,19 @@
+{
+  "category": "web_widget",
+  "subtopic": "zone_upload",
+  "source": [
+    "docs/web_widget/zone_upload.md"
+  ],
+  "generated_at": "2026-08-22T14:03:16+08:00",
+  "endpoints": [
+    {
+      "name": "获取分区当日投稿稿件数",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/web-interface/online",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/web_widget/zone_upload.md#获取分区当日投稿稿件数",
+      "params": []
+    }
+  ]
+}

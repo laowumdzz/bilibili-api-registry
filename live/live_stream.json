@@ -1,0 +1,48 @@
+{
+  "category": "live",
+  "subtopic": "live_stream",
+  "source": [
+    "docs/live/live_stream.md"
+  ],
+  "generated_at": "2026-08-22T14:03:11+08:00",
+  "endpoints": [
+    {
+      "name": "根据真实直播间号获取直播视频流",
+      "method": "GET",
+      "url": "https://api.live.bilibili.com/room/v1/Room/playUrl",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/live_stream.md#根据真实直播间号获取直播视频流",
+      "params": [
+        {
+          "name": "cid",
+          "type": "num",
+          "required": true,
+          "description": "目标真实直播间号",
+          "note": "直播间的`room_id`（非短号）"
+        },
+        {
+          "name": "platform",
+          "type": "str",
+          "required": false,
+          "description": "直播流格式",
+          "note": "h5：hls方式<br />web：http-flv方式<br />默认为http-flv方式"
+        },
+        {
+          "name": "quality",
+          "type": "num",
+          "required": false,
+          "description": "画质",
+          "note": "`qn`与`quality`任选其一<br />2：流畅<br />3：高清<br />4：原画"
+        },
+        {
+          "name": "qn",
+          "type": "str",
+          "required": false,
+          "description": "画质",
+          "note": "`qn`与`quality`任选其一<br />80：流畅<br />150：高清<br />250：超清<br />400：蓝光<br />10000：原画<br />20000：4K<br />25000：默认<br />30000：杜比"
+        }
+      ]
+    }
+  ]
+}

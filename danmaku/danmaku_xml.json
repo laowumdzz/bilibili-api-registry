@@ -1,0 +1,42 @@
+{
+  "category": "danmaku",
+  "subtopic": "danmaku_xml",
+  "source": [
+    "docs/danmaku/danmaku_xml.md"
+  ],
+  "generated_at": "2026-08-22T14:03:08+08:00",
+  "endpoints": [
+    {
+      "name": "获取实时弹幕1",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/v1/dm/list.so",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/danmaku/danmaku_xml.md#获取实时弹幕1",
+      "params": [
+        {
+          "name": "oid",
+          "type": "num",
+          "required": true,
+          "description": "视频cid"
+        }
+      ]
+    },
+    {
+      "name": "获取实时弹幕2",
+      "method": "GET",
+      "url": "https://comment.bilibili.com/{cid}.xml",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/danmaku/danmaku_xml.md#获取实时弹幕2",
+      "params": [
+        {
+          "name": "cid",
+          "type": "num",
+          "required": true,
+          "description": "视频cid"
+        }
+      ]
+    }
+  ]
+}

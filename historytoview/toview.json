@@ -1,0 +1,127 @@
+{
+  "category": "historytoview",
+  "subtopic": "toview",
+  "source": [
+    "docs/historytoview/toview.md"
+  ],
+  "generated_at": "2026-08-22T14:03:10+08:00",
+  "endpoints": [
+    {
+      "name": "视频添加稍后再看",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/v2/history/toview/add",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/historytoview/toview.md#视频添加稍后再看",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "aid",
+          "type": "num",
+          "required": true,
+          "description": "稿件avid",
+          "note": "avid与bvid任选一个"
+        },
+        {
+          "name": "bvid",
+          "type": "str",
+          "required": true,
+          "description": "稿件bvid",
+          "note": "avid与bvid任选一个"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    },
+    {
+      "name": "添加频道中所有视频到稍后再看",
+      "method": "POST",
+      "url": "https://space.bilibili.com/ajax/channel/addAllToView",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/historytoview/toview.md#添加频道中所有视频到稍后再看",
+      "notes": "认证方式：Cookie（SESSDATA）; 鉴权方式：Cookie中`DedeUserID`及`DedeUserID__ckMd5`存在且不为0，referer为 `.bilibili.com`域名下",
+      "params": [
+        {
+          "name": "cid",
+          "type": "num",
+          "required": true,
+          "description": "目标频道id"
+        },
+        {
+          "name": "mid",
+          "type": "num",
+          "required": true,
+          "description": "目标频道所属的用户mid"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    },
+    {
+      "name": "获取稍后再看视频列表",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/v2/history/toview",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/historytoview/toview.md#获取稍后再看视频列表",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": []
+    },
+    {
+      "name": "删除稍后再看视频",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/v2/history/toview/del",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/historytoview/toview.md#删除稍后再看视频",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "viewed",
+          "type": "bool",
+          "required": false,
+          "description": "是否删除所有已观看的视频",
+          "note": "true：删除已观看视频<br />false：不删除已观看视频<br />默认为false"
+        },
+        {
+          "name": "aid",
+          "type": "num",
+          "required": false,
+          "description": "删除的目标记录的avid"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    },
+    {
+      "name": "清空稍后再看视频列表",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/v2/history/toview/clear",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/historytoview/toview.md#清空稍后再看视频列表",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "csrf",
+          "type": "num",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    }
+  ]
+}

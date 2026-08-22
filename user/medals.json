@@ -1,0 +1,27 @@
+{
+  "category": "user",
+  "subtopic": "medals",
+  "source": [
+    "docs/user/medals.md"
+  ],
+  "generated_at": "2026-08-22T14:03:15+08:00",
+  "endpoints": [
+    {
+      "name": "指定用户的所有粉丝勋章信息",
+      "method": "GET",
+      "url": "https://api.live.bilibili.com/xlive/web-ucenter/user/MedalWall",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/medals.md#指定用户的所有粉丝勋章信息",
+      "notes": "认证方式: Cookie (SESSDATA)",
+      "params": [
+        {
+          "name": "target_id",
+          "type": "num",
+          "required": true,
+          "description": "目标 mid"
+        }
+      ]
+    }
+  ]
+}

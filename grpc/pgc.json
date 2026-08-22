@@ -1,0 +1,65 @@
+{
+  "category": "grpc",
+  "subtopic": "pgc",
+  "source": [
+    "grpc_api/pgc/gateway/vega/v1/vega.proto"
+  ],
+  "generated_at": "2026-08-22T14:00:59+08:00",
+  "endpoints": [
+    {
+      "name": "Vega/CreateTunnel",
+      "method": "GRPC",
+      "url": "Vega/CreateTunnel",
+      "description": "",
+      "endpoint_type": "grpc",
+      "doc_source": "grpc_api/pgc/gateway/vega/v1/vega.proto",
+      "grpc_package": "pgc.gateway.vega.v1",
+      "request_type": "VegaFrame",
+      "response_type": "VegaFrame"
+    },
+    {
+      "name": "VegaFrameDoc/Auth",
+      "method": "GRPC",
+      "url": "VegaFrameDoc/Auth",
+      "description": "",
+      "endpoint_type": "grpc",
+      "doc_source": "grpc_api/pgc/gateway/vega/v1/vega.proto",
+      "grpc_package": "pgc.gateway.vega.v1",
+      "request_type": "AuthReq",
+      "response_type": "AuthResp"
+    },
+    {
+      "name": "VegaFrameDoc/Heartbeat",
+      "method": "GRPC",
+      "url": "VegaFrameDoc/Heartbeat",
+      "description": "",
+      "endpoint_type": "grpc",
+      "doc_source": "grpc_api/pgc/gateway/vega/v1/vega.proto",
+      "grpc_package": "pgc.gateway.vega.v1",
+      "request_type": "HeartbeatReq",
+      "response_type": "HeartbeatResp"
+    },
+    {
+      "name": "VegaFrameDoc/MessageAck",
+      "method": "GRPC",
+      "url": "VegaFrameDoc/MessageAck",
+      "description": "",
+      "endpoint_type": "grpc",
+      "doc_source": "grpc_api/pgc/gateway/vega/v1/vega.proto",
+      "grpc_package": "pgc.gateway.vega.v1",
+      "request_type": "MessageAckReq",
+      "response_type": "google.protobuf.Empty"
+    },
+    {
+      "name": "VegaFrameDoc/Subscribe",
+      "method": "GRPC",
+      "url": "VegaFrameDoc/Subscribe",
+      "description": "",
+      "endpoint_type": "grpc",
+      "doc_source": "grpc_api/pgc/gateway/vega/v1/vega.proto",
+      "grpc_package": "pgc.gateway.vega.v1",
+      "request_type": "SubscribeReq",
+      "response_type": "google.protobuf.Empty"
+    }
+  ]
+}

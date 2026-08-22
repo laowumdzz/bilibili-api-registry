@@ -1,0 +1,26 @@
+{
+  "category": "danmaku",
+  "subtopic": "snapshot",
+  "source": [
+    "docs/danmaku/snapshot.md"
+  ],
+  "generated_at": "2026-08-22T14:03:08+08:00",
+  "endpoints": [
+    {
+      "name": "获取弹幕快照",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/v2/dm/ajax",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/danmaku/snapshot.md#获取弹幕快照",
+      "params": [
+        {
+          "name": "aid",
+          "type": "num",
+          "required": true,
+          "description": "稿件avid或稿件bvid"
+        }
+      ]
+    }
+  ]
+}

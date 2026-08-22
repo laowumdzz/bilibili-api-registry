@@ -1,0 +1,28 @@
+{
+  "category": "misc",
+  "subtopic": "buvid3_4",
+  "source": [
+    "docs/misc/buvid3_4.md"
+  ],
+  "generated_at": "2026-08-22T14:03:13+08:00",
+  "endpoints": [
+    {
+      "name": "仅获取 buvid3",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/web-frontend/getbuvid",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/misc/buvid3_4.md#仅获取 buvid3",
+      "params": []
+    },
+    {
+      "name": "接口获取 buvid3 / buvid4",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/frontend/finger/spi",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/misc/buvid3_4.md#接口获取 buvid3 / buvid4",
+      "params": []
+    }
+  ]
+}

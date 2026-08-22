@@ -1,0 +1,110 @@
+{
+  "category": "audio",
+  "subtopic": "rank",
+  "source": [
+    "docs/audio/rank.md"
+  ],
+  "generated_at": "2026-08-22T14:03:06+08:00",
+  "endpoints": [
+    {
+      "name": "获取音频榜单每期列表",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/copyright-music-publicity/toplist/all_period",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/audio/rank.md#获取音频榜单每期列表",
+      "params": [
+        {
+          "name": "list_type",
+          "type": "num",
+          "required": true,
+          "description": "榜单类型",
+          "note": "1：热榜<br />2：原创榜"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": false,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    },
+    {
+      "name": "查询音频榜单单期信息",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/copyright-music-publicity/toplist/detail",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/audio/rank.md#查询音频榜单单期信息",
+      "params": [
+        {
+          "name": "list_id",
+          "type": "num",
+          "required": true,
+          "description": "榜单 id",
+          "note": "见 [获取音频榜单每期列表](#获取音频榜单每期列表)"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": false,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    },
+    {
+      "name": "获取音频榜单单期内容",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/copyright-music-publicity/toplist/music_list",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/audio/rank.md#获取音频榜单单期内容",
+      "params": [
+        {
+          "name": "list_id",
+          "type": "num",
+          "required": true,
+          "description": "榜单 id",
+          "note": "见 [获取音频榜单每期列表](#获取音频榜单每期列表)"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": false,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    },
+    {
+      "name": "订阅或退订榜单",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/copyright-music-publicity/toplist/subscribe/update",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/audio/rank.md#订阅或退订榜单",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "state",
+          "type": "num",
+          "required": true,
+          "description": "操作代码",
+          "note": "1：订阅<br />2：退订"
+        },
+        {
+          "name": "list_id",
+          "type": "num",
+          "required": false,
+          "description": "榜单 id",
+          "note": "见 [获取音频榜单每期列表](#获取音频榜单每期列表)"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    }
+  ]
+}

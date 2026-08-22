@@ -1,0 +1,20 @@
+{
+  "category": "article",
+  "subtopic": "view",
+  "source": [
+    "docs/article/view.md"
+  ],
+  "generated_at": "2026-08-22T14:03:05+08:00",
+  "endpoints": [
+    {
+      "name": "获取专栏正文内容",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/article/view",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/article/view.md#获取专栏正文内容",
+      "notes": "鉴权方式: 请求头 `User-Agent`",
+      "params": []
+    }
+  ]
+}

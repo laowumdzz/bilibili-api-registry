@@ -1,0 +1,143 @@
+{
+  "category": "search",
+  "subtopic": "suggest",
+  "source": [
+    "docs/search/suggest.md"
+  ],
+  "generated_at": "2026-08-22T14:03:14+08:00",
+  "endpoints": [
+    {
+      "name": "获取搜索建议关键词（web端）",
+      "method": "GET",
+      "url": "https://s.search.bilibili.com/main/suggest",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/search/suggest.md#获取搜索建议关键词（web端）",
+      "params": [
+        {
+          "name": "term",
+          "type": "str",
+          "required": true,
+          "description": "需要获得建议的输入内容"
+        },
+        {
+          "name": "main_ver",
+          "type": "str",
+          "required": false,
+          "description": "v1",
+          "note": "默认为 `v1`"
+        },
+        {
+          "name": "highlight",
+          "type": "str",
+          "required": false,
+          "description": "任意, 无明显作用",
+          "note": "默认为空"
+        },
+        {
+          "name": "func",
+          "type": "str",
+          "required": false,
+          "description": "函数?",
+          "note": "默认为 `suggest`"
+        },
+        {
+          "name": "suggest_type",
+          "type": "str",
+          "required": false,
+          "description": "建议类型?",
+          "note": "默认为 `accurate`"
+        },
+        {
+          "name": "sub_type",
+          "type": "str",
+          "required": false,
+          "description": "子类型?",
+          "note": "默认为 `tag`"
+        },
+        {
+          "name": "userid",
+          "type": "num",
+          "required": false,
+          "description": "本用户 mid",
+          "note": "可能用于个性化推荐"
+        },
+        {
+          "name": "bangumi_acc_num",
+          "type": "num",
+          "required": false,
+          "description": "番剧累积数?",
+          "note": "默认为 `1`"
+        },
+        {
+          "name": "special_acc_num",
+          "type": "num",
+          "required": false,
+          "description": "特殊累积数?",
+          "note": "默认为 `1`"
+        },
+        {
+          "name": "topic_acc_num",
+          "type": "num",
+          "required": false,
+          "description": "话题累积数?",
+          "note": "默认为 `1`"
+        },
+        {
+          "name": "upuser_acc_num",
+          "type": "num",
+          "required": false,
+          "description": "UP主累积数?",
+          "note": "默认为 `1`"
+        },
+        {
+          "name": "tag_num",
+          "type": "num",
+          "required": false,
+          "description": "Tag 数?",
+          "note": "默认为 `10`"
+        },
+        {
+          "name": "special_num",
+          "type": "num",
+          "required": false,
+          "description": "特殊推荐数?",
+          "note": "默认为 `10`"
+        },
+        {
+          "name": "bangumi_num",
+          "type": "num",
+          "required": false,
+          "description": "番剧推荐数?",
+          "note": "默认为 `10`"
+        },
+        {
+          "name": "upuser_num",
+          "type": "num",
+          "required": false,
+          "description": "UP主推荐数?",
+          "note": "默认为 `3`"
+        },
+        {
+          "name": "rnd",
+          "type": "num",
+          "required": false,
+          "description": "一个随机浮点数",
+          "note": "由 `Math.random()` 生成?"
+        },
+        {
+          "name": "buvid",
+          "type": "str",
+          "required": false,
+          "description": "同 Cookie 中 buvid3"
+        },
+        {
+          "name": "spmid",
+          "type": "str",
+          "required": false,
+          "description": "333.1007"
+        }
+      ]
+    }
+  ]
+}

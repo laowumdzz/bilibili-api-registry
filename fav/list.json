@@ -1,0 +1,99 @@
+{
+  "category": "fav",
+  "subtopic": "list",
+  "source": [
+    "docs/fav/list.md"
+  ],
+  "generated_at": "2026-08-22T14:03:10+08:00",
+  "endpoints": [
+    {
+      "name": "获取收藏夹内容明细列表",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/v3/fav/resource/list",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/fav/list.md#获取收藏夹内容明细列表",
+      "notes": "认证方式：Cookie或APP",
+      "params": [
+        {
+          "name": "media_id",
+          "type": "num",
+          "required": true,
+          "description": "目标收藏夹mlid（完整id）"
+        },
+        {
+          "name": "tid",
+          "type": "num",
+          "required": false,
+          "description": "分区tid",
+          "note": "默认为全部分区<br />0：全部分区<br />[详见说明](../video/video_zone.md)"
+        },
+        {
+          "name": "keyword",
+          "type": "str",
+          "required": false,
+          "description": "搜索关键字"
+        },
+        {
+          "name": "order",
+          "type": "str",
+          "required": false,
+          "description": "排序方式",
+          "note": "按收藏时间:mtime<br />按播放量: view<br />按投稿时间：pubtime"
+        },
+        {
+          "name": "type",
+          "type": "num",
+          "required": false,
+          "description": "查询范围",
+          "note": "0：当前收藏夹（对应media_id）<br /> 1：全部收藏夹"
+        },
+        {
+          "name": "ps",
+          "type": "num",
+          "required": true,
+          "description": "每页数量",
+          "note": "定义域：1-20"
+        },
+        {
+          "name": "pn",
+          "type": "num",
+          "required": false,
+          "description": "页码",
+          "note": "默认为1"
+        },
+        {
+          "name": "platform",
+          "type": "str",
+          "required": false,
+          "description": "平台标识",
+          "note": "可为web（影响内容列表类型）"
+        }
+      ]
+    },
+    {
+      "name": "获取收藏夹全部内容id",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/v3/fav/resource/ids",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/fav/list.md#获取收藏夹全部内容id",
+      "notes": "认证方式：Cookie或APP",
+      "params": [
+        {
+          "name": "media_id",
+          "type": "num",
+          "required": true,
+          "description": "目标收藏夹mlid（完整id）"
+        },
+        {
+          "name": "platform",
+          "type": "str",
+          "required": false,
+          "description": "平台标识",
+          "note": "可为web（影响内容列表类型）"
+        }
+      ]
+    }
+  ]
+}

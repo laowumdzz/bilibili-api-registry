@@ -1,0 +1,845 @@
+{
+  "category": "user",
+  "subtopic": "relation",
+  "source": [
+    "docs/user/relation.md"
+  ],
+  "generated_at": "2026-08-22T14:03:15+08:00",
+  "endpoints": [
+    {
+      "name": "查询用户粉丝明细（新）",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/relation/fans",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/relation.md#查询用户粉丝明细（新）",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "vmid",
+          "type": "num",
+          "required": true,
+          "description": "目标用户 mid"
+        },
+        {
+          "name": "ps",
+          "type": "num",
+          "required": false,
+          "description": "每页项数",
+          "note": "默认为 50"
+        },
+        {
+          "name": "pn",
+          "type": "num",
+          "required": false,
+          "description": "页码",
+          "note": "默认为 1"
+        },
+        {
+          "name": "offset",
+          "type": "str",
+          "required": false,
+          "description": "偏移量",
+          "note": "从上次请求的响应数据中的 `data.offset` 获取<br />此项有效且不为 `rcmd` 时会从此偏移量开始返回粉丝列表，忽略参数 `pn`"
+        },
+        {
+          "name": "last_access_ts",
+          "type": "num",
+          "required": false,
+          "description": "上次访问粉丝列表的时间",
+          "note": "秒级时间戳，从[获取自己粉丝列表的未读状态](#获取自己粉丝列表的未读状态)接口获取<br />当按照**智能推荐算法**排序时，会优先展示此时间后关注的粉丝"
+        },
+        {
+          "name": "from",
+          "type": "str",
+          "required": false,
+          "description": "请求来源",
+          "note": "当为 `main` 且目标用户为自己时，粉丝列表按照**智能推荐算法**排序，此时响应数据中的 `data.list` 的成员中的 `rec_reason` 与 `track_id` 为非空"
+        }
+      ]
+    },
+    {
+      "name": "查询用户粉丝明细（旧）",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/relation/followers",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/relation.md#查询用户粉丝明细（旧）",
+      "notes": "认证方式：Cookie（SESSDATA）或 APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP 登录 Token"
+        },
+        {
+          "name": "vmid",
+          "type": "num",
+          "required": true,
+          "description": "目标用户 mid"
+        },
+        {
+          "name": "ps",
+          "type": "num",
+          "required": false,
+          "description": "每页项数",
+          "note": "默认为 50"
+        },
+        {
+          "name": "pn",
+          "type": "num",
+          "required": false,
+          "description": "页码",
+          "note": "默认为 1<br />仅可查看前 1000 名粉丝"
+        }
+      ]
+    },
+    {
+      "name": "查询用户粉丝明细",
+      "method": "GET",
+      "url": "https://line3-h5-mobile-api.biligame.com/game/center/h5/user/relationship/follower_list",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/relation.md#查询用户粉丝明细",
+      "notes": "认证方式：无",
+      "params": [
+        {
+          "name": "vmid",
+          "type": "num",
+          "required": true,
+          "description": "目标用户 mid"
+        },
+        {
+          "name": "ps",
+          "type": "num",
+          "required": false,
+          "description": "每页项数",
+          "note": "默认为 20"
+        },
+        {
+          "name": "pn",
+          "type": "num",
+          "required": false,
+          "description": "页码",
+          "note": "默认为 1"
+        }
+      ]
+    },
+    {
+      "name": "获取自己粉丝列表的未读状态",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/relation/followers/unread/count",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/relation.md#获取自己粉丝列表的未读状态",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": []
+    },
+    {
+      "name": "查询用户关注明细",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/relation/followings",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/relation.md#查询用户关注明细",
+      "notes": "认证方式：Cookie（SESSDATA）或 APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP 登录 Token"
+        },
+        {
+          "name": "vmid",
+          "type": "num",
+          "required": true,
+          "description": "目标用户 mid"
+        },
+        {
+          "name": "order_type",
+          "type": "str",
+          "required": false,
+          "description": "排序方式",
+          "note": "当目标用户为自己时有效<br />按照关注顺序排列：留空<br />按照最常访问排列：attention"
+        },
+        {
+          "name": "ps",
+          "type": "num",
+          "required": false,
+          "description": "每页项数",
+          "note": "默认为 50"
+        },
+        {
+          "name": "pn",
+          "type": "num",
+          "required": false,
+          "description": "页码",
+          "note": "默认为 1<br />其他用户仅可查看前 100 个"
+        }
+      ]
+    },
+    {
+      "name": "查询用户关注明细2",
+      "method": "GET",
+      "url": "https://app.biliapi.net/x/v2/relation/followings",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/relation.md#查询用户关注明细2",
+      "params": [
+        {
+          "name": "vmid",
+          "type": "num",
+          "required": true,
+          "description": "目标用户 mid"
+        },
+        {
+          "name": "order",
+          "type": "str",
+          "required": false,
+          "description": "排序方式",
+          "note": "按照降序排列：desc<br />按照升序排列：asc<br />默认降序排列"
+        },
+        {
+          "name": "ps",
+          "type": "num",
+          "required": false,
+          "description": "每页项数",
+          "note": "默认为 50"
+        },
+        {
+          "name": "pn",
+          "type": "num",
+          "required": false,
+          "description": "页码",
+          "note": "默认为 1<br />仅可查看前 5 页"
+        }
+      ]
+    },
+    {
+      "name": "查询用户关注明细3",
+      "method": "GET",
+      "url": "https://line3-h5-mobile-api.biligame.com/game/center/h5/user/relationship/following_list",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/relation.md#查询用户关注明细3",
+      "params": [
+        {
+          "name": "vmid",
+          "type": "num",
+          "required": true,
+          "description": "目标用户mid"
+        },
+        {
+          "name": "ps",
+          "type": "num",
+          "required": false,
+          "description": "每页项数",
+          "note": "默认为20"
+        },
+        {
+          "name": "pn",
+          "type": "num",
+          "required": false,
+          "description": "页码",
+          "note": "默认为1"
+        }
+      ]
+    },
+    {
+      "name": "搜索关注明细",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/relation/followings/search",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/relation.md#搜索关注明细",
+      "notes": "认证方式：Cookie（SESSDATA）或 APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP 登录 Token"
+        },
+        {
+          "name": "vmid",
+          "type": "str",
+          "required": true,
+          "description": "目标用户 mid"
+        },
+        {
+          "name": "name",
+          "type": "str",
+          "required": false,
+          "description": "搜索关键词"
+        },
+        {
+          "name": "ps",
+          "type": "num",
+          "required": false,
+          "description": "每页项数",
+          "note": "默认为 50"
+        },
+        {
+          "name": "pn",
+          "type": "num",
+          "required": false,
+          "description": "页码",
+          "note": "默认为 1"
+        }
+      ]
+    },
+    {
+      "name": "查询共同关注明细",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/relation/same/followings",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/relation.md#查询共同关注明细",
+      "notes": "认证方式：Cookie（SESSDATA）或 APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP 登录 Token"
+        },
+        {
+          "name": "vmid",
+          "type": "num",
+          "required": true,
+          "description": "目标用户 mid"
+        },
+        {
+          "name": "ps",
+          "type": "num",
+          "required": false,
+          "description": "每页项数",
+          "note": "默认为 50"
+        },
+        {
+          "name": "pn",
+          "type": "num",
+          "required": false,
+          "description": "页码",
+          "note": "默认为 1"
+        }
+      ]
+    },
+    {
+      "name": "查询悄悄关注明细",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/relation/whispers",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/relation.md#查询悄悄关注明细",
+      "notes": "认证方式：Cookie（SESSDATA）或 APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP 登录 Token"
+        }
+      ]
+    },
+    {
+      "name": "查询互相关注明细",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/relation/friends",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/relation.md#查询互相关注明细",
+      "notes": "认证方式：Cookie（SESSDATA）或 APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP 登录 Token"
+        }
+      ]
+    },
+    {
+      "name": "查询黑名单明细",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/relation/blacks",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/relation.md#查询黑名单明细",
+      "notes": "认证方式：Cookie（SESSDATA）或 APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP 登录 Token"
+        },
+        {
+          "name": "ps",
+          "type": "num",
+          "required": false,
+          "description": "每页项数",
+          "note": "默认为 50，且最多为50，大于50则按50输出"
+        },
+        {
+          "name": "pn",
+          "type": "num",
+          "required": false,
+          "description": "页码",
+          "note": "默认为 1"
+        }
+      ]
+    },
+    {
+      "name": "操作用户关系",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/relation/modify",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/relation.md#操作用户关系",
+      "notes": "认证方式：Cookie（SESSDATA）或 APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP 登录 Token"
+        },
+        {
+          "name": "fid",
+          "type": "num",
+          "required": true,
+          "description": "目标用户mid"
+        },
+        {
+          "name": "act",
+          "type": "num",
+          "required": true,
+          "description": "操作代码",
+          "note": "**操作代码见下表**"
+        },
+        {
+          "name": "re_src",
+          "type": "num",
+          "required": false,
+          "description": "关注来源代码",
+          "note": "包月充电：1<br />个人空间：11<br />视频：14<br />评论区：15<br />视频播放器结束页面：17<br />H5推荐关注：58<br />H5关注列表：106<br />H5粉丝列表：107<br />专栏：115<br />私信：118<br />搜索：120<br />视频播放器左上角关注按钮：164<br />H5共同关注：167<br />创作激励计划：192<br />活动页面：222<br />联合投稿视频：229<br />消息中心点赞详情：235<br />视频播放器关注弹幕：245"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于 Cookie）"
+        }
+      ]
+    },
+    {
+      "name": "批量操作用户关系",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/relation/batch/modify",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/relation.md#批量操作用户关系",
+      "notes": "认证方式：Cookie（SESSDATA）或 APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP 登录 Token"
+        },
+        {
+          "name": "fids",
+          "type": "array",
+          "required": true,
+          "description": "目标用户 mid 列表",
+          "note": "每个成员之间用 `,` 间隔，最多 50 个成员，不能包含自己的 mid"
+        },
+        {
+          "name": "act",
+          "type": "num",
+          "required": true,
+          "description": "操作代码",
+          "note": "同上<br />仅可为 1 或 5，故只能进行批量关注和拉黑"
+        },
+        {
+          "name": "re_src",
+          "type": "num",
+          "required": false,
+          "description": "关注来源代码",
+          "note": "同上"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于 Cookie）"
+        }
+      ]
+    },
+    {
+      "name": "查询用户与自己关系（仅关注）",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/relation",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/relation.md#查询用户与自己关系（仅关注）",
+      "notes": "认证方式：Cookie（SESSDATA）或 APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP 登录 Token"
+        },
+        {
+          "name": "fid",
+          "type": "num",
+          "required": true,
+          "description": "目标用户 mid"
+        }
+      ]
+    },
+    {
+      "name": "批量查询用户与自己关系",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/relation/relations",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/relation.md#批量查询用户与自己关系",
+      "notes": "认证方式：Cookie（SESSDATA）或 APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP 登录 Token"
+        },
+        {
+          "name": "fids",
+          "type": "array",
+          "required": true,
+          "description": "目标用户 mid",
+          "note": "每个之间用`,`间隔，无成员限制"
+        }
+      ]
+    },
+    {
+      "name": "查询关注分组列表",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/relation/tags",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/relation.md#查询关注分组列表",
+      "notes": "认证方式：Cookie（SESSDATA）或 APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP 登录 Token"
+        }
+      ]
+    },
+    {
+      "name": "查询关注分组明细",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/relation/tag",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/relation.md#查询关注分组明细",
+      "notes": "认证方式：Cookie（SESSDATA）或 APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP 登录 Token"
+        },
+        {
+          "name": "tagid",
+          "type": "num",
+          "required": true,
+          "description": "分组 id",
+          "note": "0：默认分组<br />-10：特别关注<br />-20：所有"
+        },
+        {
+          "name": "order_type",
+          "type": "str",
+          "required": false,
+          "description": "排序方式",
+          "note": "按照关注顺序排列：留空<br />按照最常访问排列：attention"
+        },
+        {
+          "name": "ps",
+          "type": "num",
+          "required": false,
+          "description": "每页项数",
+          "note": "默认为 20"
+        },
+        {
+          "name": "pn",
+          "type": "num",
+          "required": false,
+          "description": "页数",
+          "note": "默认为1"
+        }
+      ]
+    },
+    {
+      "name": "查询目标用户所在的分组",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/relation/tag/user",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/relation.md#查询目标用户所在的分组",
+      "notes": "认证方式：Cookie（SESSDATA）或 APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP 登录 Token"
+        },
+        {
+          "name": "fid",
+          "type": "num",
+          "required": true,
+          "description": "目标用户 mid"
+        }
+      ]
+    },
+    {
+      "name": "查询所有特别关注 mid",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/relation/tag/special",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/relation.md#查询所有特别关注 mid",
+      "notes": "认证方式：Cookie（SESSDATA）或 APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP 登录 Token"
+        }
+      ]
+    },
+    {
+      "name": "创建分组",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/relation/tag/create",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/relation.md#创建分组",
+      "notes": "认证方式：Cookie（SESSDATA）或 APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP 登录 Token"
+        },
+        {
+          "name": "tag",
+          "type": "str",
+          "required": true,
+          "description": "分组名",
+          "note": "最长  16 字符"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于 Cookie）"
+        }
+      ]
+    },
+    {
+      "name": "重命名分组",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/relation/tag/update",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/relation.md#重命名分组",
+      "notes": "认证方式：Cookie（SESSDATA）或 APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP 登录 Token"
+        },
+        {
+          "name": "tagid",
+          "type": "num",
+          "required": true,
+          "description": "分组 id"
+        },
+        {
+          "name": "name",
+          "type": "str",
+          "required": true,
+          "description": "新名称",
+          "note": "最长 16 字符"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于 Cookie）"
+        }
+      ]
+    },
+    {
+      "name": "删除分组",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/relation/tag/del",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/relation.md#删除分组",
+      "notes": "认证方式：Cookie（SESSDATA）或 APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP 登录 Token"
+        },
+        {
+          "name": "tagid",
+          "type": "num",
+          "required": true,
+          "description": "分组 id"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于 Cookie）"
+        }
+      ]
+    },
+    {
+      "name": "修改分组成员",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/relation/tags/addUsers",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/relation.md#修改分组成员",
+      "notes": "认证方式：Cookie（SESSDATA）或 APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP 登录 Token"
+        },
+        {
+          "name": "fids",
+          "type": "array",
+          "required": true,
+          "description": "目标用户 mid 列表",
+          "note": "每个之间用`,`间隔"
+        },
+        {
+          "name": "tagids",
+          "type": "array",
+          "required": true,
+          "description": "分组 id 列表",
+          "note": "每个之间用`,`间隔"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于 Cookie）"
+        }
+      ]
+    },
+    {
+      "name": "复制关注到分组",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/relation/tags/copyUsers",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/relation.md#复制关注到分组",
+      "notes": "认证方式：Cookie（SESSDATA）或 APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP 登录 Token"
+        },
+        {
+          "name": "fids",
+          "type": "array",
+          "required": true,
+          "description": "待复制的用户 mid 列表",
+          "note": "每个之间用`,`间隔"
+        },
+        {
+          "name": "tagids",
+          "type": "array",
+          "required": true,
+          "description": "目标分组 id 列表",
+          "note": "每个之间用`,`间隔"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于 Cookie）"
+        }
+      ]
+    },
+    {
+      "name": "移动关注到分组",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/relation/tags/moveUsers",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/relation.md#移动关注到分组",
+      "notes": "认证方式：Cookie（SESSDATA）或 APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP 登录 Token"
+        },
+        {
+          "name": "beforeTagids",
+          "type": "array",
+          "required": true,
+          "description": "原分组 id 列表",
+          "note": "每个之间用`,`间隔"
+        },
+        {
+          "name": "afterTagids",
+          "type": "array",
+          "required": true,
+          "description": "新分组 id 列表",
+          "note": "每个之间用`,`间隔"
+        },
+        {
+          "name": "fids",
+          "type": "array",
+          "required": true,
+          "description": "待移动的用户 mid 列表",
+          "note": "每个之间用`,`间隔"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于 Cookie）"
+        }
+      ]
+    }
+  ]
+}

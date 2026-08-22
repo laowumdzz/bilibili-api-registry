@@ -1,0 +1,75 @@
+{
+  "category": "creativecenter",
+  "subtopic": "opus",
+  "source": [
+    "docs/creativecenter/opus.md"
+  ],
+  "generated_at": "2026-08-22T14:03:07+08:00",
+  "endpoints": [
+    {
+      "name": "删除动态",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/dynamic/feed/operate/remove",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/creativecenter/opus.md#删除动态",
+      "notes": "认证方式：Cookie (SESSDATA)",
+      "params": [
+        {
+          "name": "csrf",
+          "type": "unknown",
+          "required": true,
+          "description": "CSRF Token (即 Cookie 中 bili_jct)"
+        },
+        {
+          "name": "platform",
+          "type": "unknown",
+          "required": false,
+          "description": "平台标识",
+          "note": "如 `web`"
+        },
+        {
+          "name": "dyn_id_str",
+          "type": "unknown",
+          "required": true,
+          "description": "动态的 opus id"
+        },
+        {
+          "name": "dyn_type",
+          "type": "unknown",
+          "required": false,
+          "description": "动态类型?"
+        },
+        {
+          "name": "rid_str",
+          "type": "unknown",
+          "required": false,
+          "description": ""
+        }
+      ]
+    },
+    {
+      "name": "删除专栏",
+      "method": "POST",
+      "url": "https://member.bilibili.com/x/web/article/delete",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/creativecenter/opus.md#删除专栏",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "aid",
+          "type": "num",
+          "required": true,
+          "description": "文章cvid"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    }
+  ]
+}

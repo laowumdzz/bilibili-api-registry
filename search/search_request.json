@@ -1,0 +1,99 @@
+{
+  "category": "search",
+  "subtopic": "search_request",
+  "source": [
+    "docs/search/search_request.md"
+  ],
+  "generated_at": "2026-08-22T14:03:14+08:00",
+  "endpoints": [
+    {
+      "name": "综合搜索（web端）",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/web-interface/wbi/search/all/v2",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/search/search_request.md#综合搜索（web端）",
+      "notes": "鉴权方式：[Wbi 签名](../misc/sign/wbi.md), Cookie 中含有 [`buvid3`](../misc/buvid3_4.md) 字段",
+      "params": [
+        {
+          "name": "keyword",
+          "type": "str",
+          "required": true,
+          "description": "需要搜索的关键词"
+        }
+      ]
+    },
+    {
+      "name": "分类搜索（web端）",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/web-interface/wbi/search/type",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/search/search_request.md#分类搜索（web端）",
+      "params": [
+        {
+          "name": "search_type",
+          "type": "str",
+          "required": true,
+          "description": "搜索目标类型",
+          "note": "视频：video<br/>番剧：media_bangumi<br/>影视：media_ft<br/>直播间及主播：live<br />直播间：live_room<br/>主播：live_user<br/>专栏：article<br/>话题：topic<br/>用户：bili_user<br/>相簿：photo"
+        },
+        {
+          "name": "keyword",
+          "type": "str",
+          "required": true,
+          "description": "需要搜索的关键词"
+        },
+        {
+          "name": "order",
+          "type": "str",
+          "required": false,
+          "description": "结果排序方式",
+          "note": "搜索类型为视频、专栏及相簿时：<br />默认为totalrank<br />综合排序：totalrank<br/>最多点击：click<br/>最新发布：pubdate<br/>最多弹幕：dm<br/>最多收藏：stow<br/>最多评论：scores<br />最多喜欢：attention（仅用于专栏）<br />----------------------------<br/>搜索结果为直播间时：<br />默认为online<br />人气直播：online<br/>最新开播：live_time<br />----------------------------<br/>搜索结果为用户时：<br />默认为0<br />默认排序：0<br/>粉丝数：fans<br/>用户等级：level"
+        },
+        {
+          "name": "order_sort",
+          "type": "num",
+          "required": false,
+          "description": "用户粉丝数及等级排序顺序",
+          "note": "仅用于搜索用户<br />默认为0<br />由高到低：0<br/>由低到高：1"
+        },
+        {
+          "name": "user_type",
+          "type": "num",
+          "required": false,
+          "description": "用户分类筛选",
+          "note": "仅用于搜索用户<br />默认为0<br />全部用户：0<br/>up主：1<br/>普通用户：2<br/>认证用户：3"
+        },
+        {
+          "name": "duration",
+          "type": "num",
+          "required": false,
+          "description": "视频时长筛选",
+          "note": "仅用于搜索视频<br />默认为0<br />全部时长：0<br/>10分钟以下：1<br/>10-30分钟：2<br/>30-60分钟：3<br/>60分钟以上：4"
+        },
+        {
+          "name": "tids",
+          "type": "num",
+          "required": false,
+          "description": "视频分区筛选",
+          "note": "仅用于搜索视频<br />默认为0<br />全部分区：0<br/>筛选分区：目标分区tid"
+        },
+        {
+          "name": "category_id",
+          "type": "num",
+          "required": false,
+          "description": "专栏及相簿分区筛选",
+          "note": "搜索结果为专栏时：<br />默认为0<br />全部分区：0<br/>动画：2<br/>游戏：1<br/>影视：28<br/>生活：3<br/>兴趣：29<br/>轻小说：16<br/>科技：17<br/>--------<br/>搜索结果为相簿时：<br />默认为0<br />全部分区：0<br/>画友：1<br/>摄影：2"
+        },
+        {
+          "name": "page",
+          "type": "num",
+          "required": false,
+          "description": "页码",
+          "note": "默认为1"
+        }
+      ]
+    }
+  ]
+}

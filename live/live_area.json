@@ -1,0 +1,19 @@
+{
+  "category": "live",
+  "subtopic": "live_area",
+  "source": [
+    "docs/live/live_area.md"
+  ],
+  "generated_at": "2026-08-22T14:03:11+08:00",
+  "endpoints": [
+    {
+      "name": "获取全部直播间分区列表",
+      "method": "GET",
+      "url": "https://api.live.bilibili.com/room/v1/Area/getList",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/live_area.md#获取全部直播间分区列表",
+      "params": []
+    }
+  ]
+}

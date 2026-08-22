@@ -1,0 +1,179 @@
+{
+  "category": "danmaku",
+  "subtopic": "config",
+  "source": [
+    "docs/danmaku/config.md"
+  ],
+  "generated_at": "2026-08-22T14:03:08+08:00",
+  "endpoints": [
+    {
+      "name": "修改弹幕个人配置（web端）",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/v2/dm/web/config",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/danmaku/config.md#修改弹幕个人配置（web端）",
+      "notes": "认证方式：Cookie（SESSDATA）或APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP登录Token"
+        },
+        {
+          "name": "dm_switch",
+          "type": "bool",
+          "required": false,
+          "description": "弹幕开关",
+          "note": "true：开启<br />false：关闭"
+        },
+        {
+          "name": "blockscroll",
+          "type": "bool",
+          "required": false,
+          "description": "屏蔽类型-滚动",
+          "note": "true：不屏蔽<br />false：屏蔽"
+        },
+        {
+          "name": "blocktop",
+          "type": "bool",
+          "required": false,
+          "description": "屏蔽类型-顶部",
+          "note": "同上"
+        },
+        {
+          "name": "blockbottom",
+          "type": "bool",
+          "required": false,
+          "description": "屏蔽类型-底部",
+          "note": "同上"
+        },
+        {
+          "name": "blockcolor",
+          "type": "bool",
+          "required": false,
+          "description": "屏蔽类型-彩色",
+          "note": "同上"
+        },
+        {
+          "name": "blockspecial",
+          "type": "bool",
+          "required": false,
+          "description": "屏蔽类型-特殊",
+          "note": "同上"
+        },
+        {
+          "name": "ai_switch",
+          "type": "bool",
+          "required": false,
+          "description": "是否打开智能云屏蔽",
+          "note": "true：开启<br />false：关闭"
+        },
+        {
+          "name": "ai_level",
+          "type": "num",
+          "required": false,
+          "description": "智能云屏蔽等级",
+          "note": "区间：[0-10]<br />0为默认等级（3级）"
+        },
+        {
+          "name": "preventshade",
+          "type": "bool",
+          "required": false,
+          "description": "防挡弹幕（底部15%）",
+          "note": "true：开启<br />false：关闭"
+        },
+        {
+          "name": "dmask",
+          "type": "bool",
+          "required": false,
+          "description": "智能防挡弹幕（人像蒙版）",
+          "note": "同上"
+        },
+        {
+          "name": "opacity",
+          "type": "num",
+          "required": false,
+          "description": "弹幕不透明度",
+          "note": "区间：[0-1]"
+        },
+        {
+          "name": "dmarea",
+          "type": "num",
+          "required": false,
+          "description": "弹幕显示区域",
+          "note": "100：不重叠<br />75：3/4屏<br />50：半瓶<br />25：1/4屏<br />0：不限"
+        },
+        {
+          "name": "speedplus",
+          "type": "num",
+          "required": false,
+          "description": "弹幕速度",
+          "note": "区间：[0.4-1.6]"
+        },
+        {
+          "name": "fontsize",
+          "type": "num",
+          "required": false,
+          "description": "字体大小",
+          "note": "区间：[0.4-1.6]"
+        },
+        {
+          "name": "screensync",
+          "type": "bool",
+          "required": false,
+          "description": "跟随屏幕缩放比例",
+          "note": "true：开启<br />false：关闭"
+        },
+        {
+          "name": "speedsync",
+          "type": "bool",
+          "required": false,
+          "description": "根据播放倍速调整速度",
+          "note": "同上"
+        },
+        {
+          "name": "fontfamily",
+          "type": "str",
+          "required": false,
+          "description": "字体类型",
+          "note": "未启用"
+        },
+        {
+          "name": "bold",
+          "type": "bool",
+          "required": false,
+          "description": "粗体",
+          "note": "未启用"
+        },
+        {
+          "name": "fontborder",
+          "type": "num",
+          "required": false,
+          "description": "描边类型",
+          "note": "0：重墨<br />1：描边<br />2：45°投影"
+        },
+        {
+          "name": "drawType",
+          "type": "unknown",
+          "required": false,
+          "description": "渲染类型",
+          "note": "未启用"
+        },
+        {
+          "name": "ts",
+          "type": "num",
+          "required": false,
+          "description": "当前时间戳"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "category": "wallet",
+  "subtopic": "info",
+  "source": [
+    "docs/wallet/info.md"
+  ],
+  "generated_at": "2026-08-22T14:03:16+08:00",
+  "endpoints": [
+    {
+      "name": "获取用户钱包",
+      "method": "POST",
+      "url": "https://pay.bilibili.com/paywallet/wallet/getUserWallet",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/wallet/info.md#获取用户钱包",
+      "notes": "认证方式: Cookie (SESSDATA) (注意 `,` `*` 需要 URL 转义)",
+      "params": [
+        {
+          "name": "panelType",
+          "type": "num",
+          "required": false,
+          "description": "面板类型",
+          "note": "默认为 3"
+        },
+        {
+          "name": "platformType",
+          "type": "num",
+          "required": true,
+          "description": "平台类型",
+          "note": "任意有效数字, 默认为 3"
+        },
+        {
+          "name": "timestamp",
+          "type": "num",
+          "required": false,
+          "description": "当前时间",
+          "note": "UNIX 毫秒时间戳"
+        },
+        {
+          "name": "traceId",
+          "type": "num",
+          "required": false,
+          "description": "追踪 ID",
+          "note": "与 timestamp 值相同"
+        },
+        {
+          "name": "version",
+          "type": "str",
+          "required": false,
+          "description": "版本",
+          "note": "默认 `1.0`"
+        }
+      ]
+    }
+  ]
+}

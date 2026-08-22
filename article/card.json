@@ -1,0 +1,20 @@
+{
+  "category": "article",
+  "subtopic": "card",
+  "source": [
+    "docs/article/card.md"
+  ],
+  "generated_at": "2026-08-22T14:03:05+08:00",
+  "endpoints": [
+    {
+      "name": "获取专栏显示卡片信息",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/article/cards",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/article/card.md#获取专栏显示卡片信息",
+      "notes": "鉴权方式: 请求头 `Referer` 在 `.bilibili.com` 下",
+      "params": []
+    }
+  ]
+}

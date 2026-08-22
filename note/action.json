@@ -1,0 +1,142 @@
+{
+  "category": "note",
+  "subtopic": "action",
+  "source": [
+    "docs/note/action.md"
+  ],
+  "generated_at": "2026-08-22T14:03:14+08:00",
+  "endpoints": [
+    {
+      "name": "保存视频笔记",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/note/add",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/note/action.md#保存视频笔记",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "oid",
+          "type": "num",
+          "required": true,
+          "description": "目标id"
+        },
+        {
+          "name": "oid_type",
+          "type": "num",
+          "required": true,
+          "description": "目标id类型",
+          "note": "`0`视频(oid=avid)"
+        },
+        {
+          "name": "note_id",
+          "type": "num",
+          "required": false,
+          "description": "笔记id",
+          "note": "创建时无需此项"
+        },
+        {
+          "name": "title",
+          "type": "str",
+          "required": true,
+          "description": "笔记标题"
+        },
+        {
+          "name": "summary",
+          "type": "str",
+          "required": true,
+          "description": "笔记预览文本"
+        },
+        {
+          "name": "content",
+          "type": "str",
+          "required": true,
+          "description": "笔记正文json序列",
+          "note": "格式见[附表](readme.md#附表-笔记正文序列格式)"
+        },
+        {
+          "name": "tags",
+          "type": "str",
+          "required": false,
+          "description": "笔记跳转标签列表"
+        },
+        {
+          "name": "cls",
+          "type": "num",
+          "required": false,
+          "description": "1",
+          "note": "作用尚不明确"
+        },
+        {
+          "name": "from",
+          "type": "str",
+          "required": false,
+          "description": "提交类型",
+          "note": "`auto`自动提交<br />`save`手动提交<br />`close`关闭时自动提交"
+        },
+        {
+          "name": "cont_len",
+          "type": "num",
+          "required": false,
+          "description": "正文字数"
+        },
+        {
+          "name": "platform",
+          "type": "str",
+          "required": false,
+          "description": "平台",
+          "note": "可为`web`"
+        },
+        {
+          "name": "publish",
+          "type": "num",
+          "required": false,
+          "description": "是否公开笔记",
+          "note": "`0`不公开<br />`1`公开"
+        },
+        {
+          "name": "auto_comment",
+          "type": "num",
+          "required": false,
+          "description": "是否添加到评论区",
+          "note": "`0`不添加<br />`1`添加"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    },
+    {
+      "name": "删除视频笔记",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/note/del",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/note/action.md#删除视频笔记",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "oid",
+          "type": "num",
+          "required": true,
+          "description": "目标稿件avid"
+        },
+        {
+          "name": "note_id",
+          "type": "num",
+          "required": false,
+          "description": "笔记id"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    }
+  ]
+}

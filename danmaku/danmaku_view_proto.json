@@ -1,0 +1,40 @@
+{
+  "category": "danmaku",
+  "subtopic": "danmaku_view_proto",
+  "source": [
+    "docs/danmaku/danmaku_view_proto.md"
+  ],
+  "generated_at": "2026-08-22T14:03:08+08:00",
+  "endpoints": [
+    {
+      "name": "获取弹幕个人配置与互动弹幕及BAS（代码）弹幕专包（web端）",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/v2/dm/web/view",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/danmaku/danmaku_view_proto.md#获取弹幕个人配置与互动弹幕及BAS（代码）弹幕专包（web端）",
+      "notes": "认证方式：仅可Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "type",
+          "type": "num",
+          "required": true,
+          "description": "弹幕类",
+          "note": "1：视频弹幕"
+        },
+        {
+          "name": "oid",
+          "type": "num",
+          "required": true,
+          "description": "视频cid"
+        },
+        {
+          "name": "pid",
+          "type": "num",
+          "required": false,
+          "description": "稿件avid"
+        }
+      ]
+    }
+  ]
+}

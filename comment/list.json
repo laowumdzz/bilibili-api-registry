@@ -1,0 +1,392 @@
+{
+  "category": "comment",
+  "subtopic": "list",
+  "source": [
+    "docs/comment/list.md"
+  ],
+  "generated_at": "2026-08-22T14:03:07+08:00",
+  "endpoints": [
+    {
+      "name": "获取评论区明细_翻页加载",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/v2/reply",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/comment/list.md#获取评论区明细_翻页加载",
+      "notes": "认证方式：Cookie（SESSDATA）或APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP 登录 Token"
+        },
+        {
+          "name": "type",
+          "type": "num",
+          "required": true,
+          "description": "评论区类型代码",
+          "note": "[类型代码见表](readme.md#评论区类型代码)"
+        },
+        {
+          "name": "oid",
+          "type": "num",
+          "required": true,
+          "description": "目标评论区 id"
+        },
+        {
+          "name": "sort",
+          "type": "num",
+          "required": false,
+          "description": "排序方式",
+          "note": "默认为0<br />0：按时间<br />1：按点赞数<br />2：按回复数"
+        },
+        {
+          "name": "nohot",
+          "type": "num",
+          "required": false,
+          "description": "是否不显示热评",
+          "note": "默认为0<br />1：不显示<br />0：显示"
+        },
+        {
+          "name": "ps",
+          "type": "num",
+          "required": false,
+          "description": "每页项数",
+          "note": "默认为20<br />定义域：1-20"
+        },
+        {
+          "name": "pn",
+          "type": "num",
+          "required": false,
+          "description": "页码",
+          "note": "默认为1"
+        }
+      ]
+    },
+    {
+      "name": "获取评论区明细_懒加载",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/v2/reply/wbi/main",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/comment/list.md#获取评论区明细_懒加载",
+      "notes": "鉴权方式：[Wbi 签名](../misc/sign/wbi.md)",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP 登录 Token"
+        },
+        {
+          "name": "type",
+          "type": "num",
+          "required": true,
+          "description": "评论区类型代码",
+          "note": "[类型代码见表](readme.md#评论区类型代码)"
+        },
+        {
+          "name": "oid",
+          "type": "num",
+          "required": true,
+          "description": "目标评论区 id"
+        },
+        {
+          "name": "mode",
+          "type": "num",
+          "required": false,
+          "description": "排序方式",
+          "note": "默认为 3<br />0 3：仅按热度<br />1：按热度+按时间<br />2：仅按时间"
+        },
+        {
+          "name": "next",
+          "type": "num",
+          "required": false,
+          "description": "翻页",
+          "note": "不推荐, 已弃用, 优先级比 `pagination_str` 高"
+        },
+        {
+          "name": "pagination_str",
+          "type": "object",
+          "required": false,
+          "description": "分页信息",
+          "note": "见下"
+        },
+        {
+          "name": "plat",
+          "type": "num",
+          "required": false,
+          "description": "平台类型",
+          "note": "如 `1`"
+        },
+        {
+          "name": "seek_rpid",
+          "type": "str",
+          "required": false,
+          "description": "空",
+          "note": "当获取第一页评论时存在"
+        },
+        {
+          "name": "web_location",
+          "type": "str",
+          "required": false,
+          "description": "1315875"
+        },
+        {
+          "name": "offset",
+          "type": "str",
+          "required": false,
+          "description": "一个套着字符串皮的 JSON Object",
+          "note": "上次响应 `data.cursor.pagination_reply.next_offset` 的值, 获取第一页时为空, 其余见下参考"
+        },
+        {
+          "name": "type",
+          "type": "num",
+          "required": false,
+          "description": "类型",
+          "note": "当 URL 参数 mode 为 2 时, 此项为 3<br />当 URL 参数 mode 为 3 时, 此项为 1"
+        },
+        {
+          "name": "direction",
+          "type": "num",
+          "required": false,
+          "description": "方向",
+          "note": "1: 正序(默认)<br />2: 倒序"
+        },
+        {
+          "name": "data",
+          "type": "object",
+          "required": false,
+          "description": "分页数据",
+          "note": "当 type 为 1 时存在"
+        },
+        {
+          "name": "Data",
+          "type": "object",
+          "required": false,
+          "description": "分页数据",
+          "note": "当 type 为 3 时存在"
+        },
+        {
+          "name": "pn",
+          "type": "num",
+          "required": false,
+          "description": "页码 (上次响应 `data.cursor.next` 的值)"
+        },
+        {
+          "name": "cursor",
+          "type": "num",
+          "required": false,
+          "description": "上次响应 `data.cursor.next` 的值"
+        }
+      ]
+    },
+    {
+      "name": "获取指定评论的回复",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/v2/reply/reply",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/comment/list.md#获取指定评论的回复",
+      "notes": "认证方式：Cookie（SESSDATA）或APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP登录 Token"
+        },
+        {
+          "name": "type",
+          "type": "num",
+          "required": true,
+          "description": "评论区类型代码",
+          "note": "[类型代码见表](readme.md#评论区类型代码)"
+        },
+        {
+          "name": "oid",
+          "type": "num",
+          "required": true,
+          "description": "目标评论区 id"
+        },
+        {
+          "name": "root",
+          "type": "num",
+          "required": true,
+          "description": "根回复 rpid"
+        },
+        {
+          "name": "ps",
+          "type": "num",
+          "required": false,
+          "description": "每页项数",
+          "note": "默认为20<br />定义域：1-49 <br /> 但 data_replies 的最大内容数为20,因此设置为49其实也只会有20条回复被返回"
+        },
+        {
+          "name": "pn",
+          "type": "num",
+          "required": false,
+          "description": "页码",
+          "note": "默认为1"
+        }
+      ]
+    },
+    {
+      "name": "获取指定评论对话树",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/v2/reply/dialog/cursor",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/comment/list.md#获取指定评论对话树",
+      "notes": "认证方式：Cookie（SESSDATA）或APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP登录 Token"
+        },
+        {
+          "name": "type",
+          "type": "num",
+          "required": true,
+          "description": "评论区类型代码",
+          "note": "[类型代码见表](readme.md#评论区类型代码)"
+        },
+        {
+          "name": "oid",
+          "type": "num",
+          "required": true,
+          "description": "目标评论区 id"
+        },
+        {
+          "name": "root",
+          "type": "num",
+          "required": true,
+          "description": "根回复 rpid"
+        },
+        {
+          "name": "dialog",
+          "type": "num",
+          "required": true,
+          "description": "对话树根 rpid"
+        },
+        {
+          "name": "size",
+          "type": "num",
+          "required": true,
+          "description": "每页最大项数"
+        },
+        {
+          "name": "min_floor",
+          "type": "num",
+          "required": false,
+          "description": "(?)"
+        }
+      ]
+    },
+    {
+      "name": "获取评论区热评",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/v2/reply/hot",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/comment/list.md#获取评论区热评",
+      "notes": "认证方式：Cookie（SESSDATA）或APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP登录 Token"
+        },
+        {
+          "name": "type",
+          "type": "num",
+          "required": true,
+          "description": "评论区类型代码",
+          "note": "[类型代码见表](readme.md#评论区类型代码)"
+        },
+        {
+          "name": "oid",
+          "type": "num",
+          "required": true,
+          "description": "目标评论区 id"
+        },
+        {
+          "name": "root",
+          "type": "num",
+          "required": true,
+          "description": "根回复 rpid"
+        },
+        {
+          "name": "ps",
+          "type": "num",
+          "required": false,
+          "description": "每页项数",
+          "note": "默认为20<br />定义域：1-49"
+        },
+        {
+          "name": "pn",
+          "type": "num",
+          "required": false,
+          "description": "页码",
+          "note": "默认为1"
+        }
+      ]
+    },
+    {
+      "name": "获取指定评论信息",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/v2/reply/info",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/comment/list.md#获取指定评论信息",
+      "params": [
+        {
+          "name": "type",
+          "type": "num",
+          "required": false,
+          "description": "评论区类型代码",
+          "note": "**[类型代码见表](readme.md#评论区类型代码)**"
+        },
+        {
+          "name": "oid",
+          "type": "num",
+          "required": false,
+          "description": "目标评论区 id"
+        },
+        {
+          "name": "rpid",
+          "type": "num",
+          "required": true,
+          "description": "目标评论 rpid"
+        }
+      ]
+    },
+    {
+      "name": "获取评论区评论总数",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/v2/reply/count",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/comment/list.md#获取评论区评论总数",
+      "params": [
+        {
+          "name": "type",
+          "type": "num",
+          "required": true,
+          "description": "评论区类型代码",
+          "note": "**[类型代码见表](readme.md#评论区类型代码)**"
+        },
+        {
+          "name": "oid",
+          "type": "num",
+          "required": true,
+          "description": "目标评论区 id"
+        }
+      ]
+    }
+  ]
+}

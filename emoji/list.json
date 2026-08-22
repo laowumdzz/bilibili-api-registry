@@ -1,0 +1,70 @@
+{
+  "category": "emoji",
+  "subtopic": "list",
+  "source": [
+    "docs/emoji/list.md"
+  ],
+  "generated_at": "2026-08-22T14:03:10+08:00",
+  "endpoints": [
+    {
+      "name": "获取我的表情列表",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/emote/user/panel/web",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/emoji/list.md#获取我的表情列表",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "business",
+          "type": "str",
+          "required": true,
+          "description": "使用场景",
+          "note": "reply：评论区<br />dynamic：动态"
+        }
+      ]
+    },
+    {
+      "name": "获取指定的表情包明细",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/emote/package",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/emoji/list.md#获取指定的表情包明细",
+      "params": [
+        {
+          "name": "business",
+          "type": "str",
+          "required": true,
+          "description": "使用场景",
+          "note": "reply：评论区<br />dynamic：动态"
+        },
+        {
+          "name": "ids",
+          "type": "array",
+          "required": true,
+          "description": "表情包id",
+          "note": "id之间以`,`隔开"
+        }
+      ]
+    },
+    {
+      "name": "获取所有表情包列表",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/emote/setting/panel",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/emoji/list.md#获取所有表情包列表",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "business",
+          "type": "str",
+          "required": true,
+          "description": "使用场景",
+          "note": "reply：评论区<br />dynamic：动态"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "category": "clientinfo",
+  "subtopic": "ip",
+  "source": [
+    "docs/clientinfo/ip.md"
+  ],
+  "generated_at": "2026-08-22T14:03:07+08:00",
+  "endpoints": [
+    {
+      "name": "根据请求IP确定属地",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/web-interface/zone",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/clientinfo/ip.md#根据请求IP确定属地",
+      "params": []
+    },
+    {
+      "name": "根据请求IP确定属地",
+      "method": "GET",
+      "url": "https://api.live.bilibili.com/xlive/web-room/v1/index/getIpInfo",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/clientinfo/ip.md#根据请求IP确定属地",
+      "params": []
+    },
+    {
+      "name": "根据请求IP确定属地",
+      "method": "GET",
+      "url": "https://app.bilibili.com/x/resource/ip",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/clientinfo/ip.md#根据请求IP确定属地",
+      "params": []
+    },
+    {
+      "name": "查询任意 IP 地址的归属地",
+      "method": "GET",
+      "url": "https://api.live.bilibili.com/ip_service/v1/ip_service/get_ip_addr",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/clientinfo/ip.md#查询任意 IP 地址的归属地",
+      "params": []
+    },
+    {
+      "name": "查询任意 IP 地址的归属地",
+      "method": "GET",
+      "url": "https://api.live.bilibili.com/client/v1/Ip/getInfoNew",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/clientinfo/ip.md#查询任意 IP 地址的归属地",
+      "params": [
+        {
+          "name": "ip",
+          "type": "str",
+          "required": false,
+          "description": "IP地址",
+          "note": "IPv4或IPv6地址不限, 留空与[根据请求IP确定地理位置](#根据请求ip确定地理位置)基本相同"
+        }
+      ]
+    }
+  ]
+}

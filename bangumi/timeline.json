@@ -1,0 +1,42 @@
+{
+  "category": "bangumi",
+  "subtopic": "timeline",
+  "source": [
+    "docs/bangumi/timeline.md"
+  ],
+  "generated_at": "2026-08-22T14:03:06+08:00",
+  "endpoints": [
+    {
+      "name": "获取番剧或影视时间线",
+      "method": "GET",
+      "url": "https://api.bilibili.com/pgc/web/timeline",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/bangumi/timeline.md#获取番剧或影视时间线",
+      "notes": "鉴权方式：Cookie（SESSDATA）或APP",
+      "params": [
+        {
+          "name": "types",
+          "type": "str",
+          "required": true,
+          "description": "类别",
+          "note": "1：`番剧`<br />3：`电影`<br />4：`国创`"
+        },
+        {
+          "name": "before",
+          "type": "num",
+          "required": true,
+          "description": "开始于前几日",
+          "note": "∈N∩[0,7]"
+        },
+        {
+          "name": "after",
+          "type": "num",
+          "required": true,
+          "description": "结束于后几日",
+          "note": "∈N∩[0,7]"
+        }
+      ]
+    }
+  ]
+}

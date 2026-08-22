@@ -1,0 +1,440 @@
+{
+  "category": "dynamic",
+  "subtopic": "publish",
+  "source": [
+    "docs/dynamic/publish.md"
+  ],
+  "generated_at": "2026-08-22T14:03:09+08:00",
+  "endpoints": [
+    {
+      "name": "为图片动态上传图片",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/dynamic/feed/draw/upload_bfs",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/dynamic/publish.md#为图片动态上传图片",
+      "notes": "认证方式: Cookie (SESSDATA)",
+      "params": [
+        {
+          "name": "file_up",
+          "type": "unknown",
+          "required": true,
+          "description": "需要上传的图片文件",
+          "note": "格式仅支持 `jpg` `png` `gif`"
+        },
+        {
+          "name": "category",
+          "type": "unknown",
+          "required": false,
+          "description": "图片类型",
+          "note": "daily: 日常 (动态) (默认)<br />draw: 绘画 (画友)<br />cos: 摄影 (COSPLAY)"
+        },
+        {
+          "name": "biz",
+          "type": "unknown",
+          "required": false,
+          "description": "",
+          "note": "`new_dyn`"
+        },
+        {
+          "name": "csrf",
+          "type": "unknown",
+          "required": true,
+          "description": "CSRF Token (即 Cookie 中 bili_jct)"
+        }
+      ]
+    },
+    {
+      "name": "创建投票",
+      "method": "POST",
+      "url": "https://api.vc.bilibili.com/vote_svr/v1/vote_svr/create_vote",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/dynamic/publish.md#创建投票",
+      "notes": "认证方式: Cookie (SESSDATA)",
+      "params": [
+        {
+          "name": "info[title]",
+          "type": "unknown",
+          "required": true,
+          "description": "投票标题"
+        },
+        {
+          "name": "info[desc]",
+          "type": "unknown",
+          "required": false,
+          "description": "投票描述",
+          "note": "可为空"
+        },
+        {
+          "name": "info[type]",
+          "type": "unknown",
+          "required": true,
+          "description": "投票类型",
+          "note": "0: 文字投票<br />1: 图片投票"
+        },
+        {
+          "name": "info[choice_cnt]",
+          "type": "unknown",
+          "required": true,
+          "description": "最多选几项"
+        },
+        {
+          "name": "info[duration]",
+          "type": "unknown",
+          "required": true,
+          "description": "投票持续秒数",
+          "note": "常用:<br/>三天: 259200<br/>七天: 604800<br/>三十天: 2592000"
+        },
+        {
+          "name": "info[options]\\[ n ][desc]",
+          "type": "unknown",
+          "required": true,
+          "description": "第 n 项选项文字内容"
+        },
+        {
+          "name": "info[options]\\[ n ][img_url]",
+          "type": "unknown",
+          "required": false,
+          "description": "第 n 项选项投票图片"
+        },
+        {
+          "name": "csrf",
+          "type": "unknown",
+          "required": false,
+          "description": "CSRF Token (即 Cookie 中 bili_jct)"
+        }
+      ]
+    },
+    {
+      "name": "发表纯文本动态",
+      "method": "POST",
+      "url": "https://api.vc.bilibili.com/dynamic_svr/v1/dynamic_svr/create",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/dynamic/publish.md#发表纯文本动态",
+      "notes": "认证方式: Cookie (SESSDATA)",
+      "params": [
+        {
+          "name": "dynamic_id",
+          "type": "unknown",
+          "required": true,
+          "description": "0"
+        },
+        {
+          "name": "type",
+          "type": "unknown",
+          "required": true,
+          "description": "4"
+        },
+        {
+          "name": "rid",
+          "type": "unknown",
+          "required": true,
+          "description": "0"
+        },
+        {
+          "name": "content",
+          "type": "unknown",
+          "required": true,
+          "description": "动态内容"
+        },
+        {
+          "name": "up_choose_comment",
+          "type": "unknown",
+          "required": false,
+          "description": "0"
+        },
+        {
+          "name": "up_close_comment",
+          "type": "unknown",
+          "required": false,
+          "description": "0"
+        },
+        {
+          "name": "extension",
+          "type": "unknown",
+          "required": false,
+          "description": "位置信息"
+        },
+        {
+          "name": "at_uids",
+          "type": "unknown",
+          "required": false,
+          "description": "动态中 at 到的用户的 uid",
+          "note": "使用逗号`,`分隔"
+        },
+        {
+          "name": "ctrl",
+          "type": "array",
+          "required": false,
+          "description": "特殊格式控制 (如 at 别人时的蓝字体和链接)"
+        },
+        {
+          "name": "csrf_token",
+          "type": "unknown",
+          "required": false,
+          "description": "CSRF Token (即 Cookie 中 bili_jct)"
+        },
+        {
+          "name": "csrf",
+          "type": "unknown",
+          "required": false,
+          "description": "CSRF Token (即 Cookie 中 bili_jct)"
+        },
+        {
+          "name": "location",
+          "type": "unknown",
+          "required": false,
+          "description": "从全文第几个字开始变蓝"
+        },
+        {
+          "name": "type",
+          "type": "unknown",
+          "required": false,
+          "description": "1",
+          "note": "可能 1 代表链接到用户 mid"
+        },
+        {
+          "name": "length",
+          "type": "unknown",
+          "required": false,
+          "description": "这一段变蓝多少字"
+        },
+        {
+          "name": "data",
+          "type": "unknown",
+          "required": false,
+          "description": "链接目标",
+          "note": "被 at 人的 mid"
+        }
+      ]
+    },
+    {
+      "name": "发表复杂动态",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/dynamic/feed/create/dyn",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/dynamic/publish.md#发表复杂动态",
+      "notes": "认证方式：Cookie (SESSDATA)",
+      "params": [
+        {
+          "name": "csrf",
+          "type": "unknown",
+          "required": true,
+          "description": "CSRF Token (即 Cookie 中 bili_jct)"
+        },
+        {
+          "name": "dyn_req",
+          "type": "object",
+          "required": true,
+          "description": "请求本体"
+        },
+        {
+          "name": "attach_card",
+          "type": "object",
+          "required": false,
+          "description": "特殊卡片",
+          "note": "如直播预约等"
+        },
+        {
+          "name": "content",
+          "type": "object",
+          "required": false,
+          "description": "动态内容"
+        },
+        {
+          "name": "meta",
+          "type": "object",
+          "required": false,
+          "description": "元信息",
+          "note": "大概是来源信息"
+        },
+        {
+          "name": "scene",
+          "type": "unknown",
+          "required": true,
+          "description": "动态类型?",
+          "note": "纯文本: 1 (实际同 2)<br/>带图: 2<br />4: 转发"
+        },
+        {
+          "name": "pics",
+          "type": "unknown",
+          "required": false,
+          "description": "携带图片",
+          "note": "最多九个"
+        },
+        {
+          "name": "topic",
+          "type": "object",
+          "required": false,
+          "description": "话题"
+        },
+        {
+          "name": "option",
+          "type": "object",
+          "required": false,
+          "description": "互动设置",
+          "note": "没有此项时默认开启评论区"
+        },
+        {
+          "name": "upload_id",
+          "type": "unknown",
+          "required": false,
+          "description": "客户端生成的",
+          "note": "内容为`发送人mid`+`当前秒级时间戳`+`四位随机整数`,中间用`_`隔开"
+        },
+        {
+          "name": "contents",
+          "type": "unknown",
+          "required": true,
+          "description": "动态组件对象有序数组"
+        },
+        {
+          "name": "raw_text",
+          "type": "unknown",
+          "required": true,
+          "description": "文本"
+        },
+        {
+          "name": "type",
+          "type": "unknown",
+          "required": false,
+          "description": "组件类型 id",
+          "note": "参见 [富文本节点类型](../opus/rich_text_nodes.md)"
+        },
+        {
+          "name": "biz_id",
+          "type": "unknown",
+          "required": false,
+          "description": "动态组件的内容id转字符串",
+          "note": "参见 [富文本节点类型](../opus/rich_text_nodes.md)"
+        },
+        {
+          "name": "from_source",
+          "type": "unknown",
+          "required": false,
+          "description": "来源id?",
+          "note": "网页版直接选为 `dyn.web.list`"
+        },
+        {
+          "name": "from_topic_id",
+          "type": "unknown",
+          "required": false,
+          "description": "0"
+        },
+        {
+          "name": "id",
+          "type": "unknown",
+          "required": true,
+          "description": "话题id"
+        },
+        {
+          "name": "name",
+          "type": "unknown",
+          "required": false,
+          "description": "话题名"
+        },
+        {
+          "name": "img_height",
+          "type": "unknown",
+          "required": false,
+          "description": "图高",
+          "note": "这个东西会直接原封不动传到前端,比如你都写 0 在网页上就看不见了, 但是还会加载"
+        },
+        {
+          "name": "img_width",
+          "type": "unknown",
+          "required": false,
+          "description": "图宽",
+          "note": "同上"
+        },
+        {
+          "name": "img_size",
+          "type": "num",
+          "required": false,
+          "description": "图片文件大小(KB)"
+        },
+        {
+          "name": "img_src",
+          "type": "unknown",
+          "required": true,
+          "description": "图片 URL"
+        },
+        {
+          "name": "up_choose_comment",
+          "type": "unknown",
+          "required": false,
+          "description": "精选评论flag",
+          "note": "1: 开启"
+        },
+        {
+          "name": "close_comment",
+          "type": "unknown",
+          "required": false,
+          "description": "关闭评论flag",
+          "note": "同上, 上二选一"
+        },
+        {
+          "name": "from_source",
+          "type": "unknown",
+          "required": false,
+          "description": "`dyn.web.list`",
+          "note": "作用不明"
+        },
+        {
+          "name": "from_topic_id",
+          "type": "unknown",
+          "required": false,
+          "description": "0",
+          "note": "作用不明"
+        },
+        {
+          "name": "id",
+          "type": "unknown",
+          "required": true,
+          "description": "话题id"
+        },
+        {
+          "name": "name",
+          "type": "unknown",
+          "required": false,
+          "description": "话题名"
+        }
+      ]
+    },
+    {
+      "name": "发表复杂动态",
+      "method": "POST",
+      "url": "http://i0.hdslb.com/bfs/new_dyn/322acd0fa92cfa59c0ad70e95ab95476470310172.png",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/dynamic/publish.md#发表复杂动态",
+      "params": []
+    },
+    {
+      "name": "立即发布定时动态",
+      "method": "POST",
+      "url": "https://api.vc.bilibili.com/dynamic_draft/v1/dynamic_draft/publish_now",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/dynamic/publish.md#立即发布定时动态",
+      "notes": "认证方式: Cookie (SESSDATA)",
+      "params": [
+        {
+          "name": "draft_id",
+          "type": "unknown",
+          "required": true,
+          "description": "定时动态(草稿)id"
+        },
+        {
+          "name": "csrf",
+          "type": "unknown",
+          "required": true,
+          "description": "CSRF Token（即 Cookie 中 bili_jct)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "category": "misc",
+  "subtopic": "sign_v_voucher",
+  "source": [
+    "docs/misc/sign_v_voucher.md"
+  ],
+  "generated_at": "2026-08-22T14:03:19+08:00",
+  "endpoints": [
+    {
+      "name": "从 v_voucher 申请 captcha",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/gaia-vgate/v1/register",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/misc/sign_v_voucher.md#从 v_voucher 申请 captcha",
+      "params": [
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": false,
+          "description": "CSRF Token (位于 Cookie 的 bili_jct)"
+        },
+        {
+          "name": "v_voucher",
+          "type": "str",
+          "required": true,
+          "description": "v_voucher"
+        }
+      ]
+    },
+    {
+      "name": "从验证结果获取 grisk_id",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/gaia-vgate/v1/validate",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/misc/sign_v_voucher.md#从验证结果获取 grisk_id",
+      "params": [
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": false,
+          "description": "CSRF Token (位于 Cookie 的 bili_jct)",
+          "note": "若登陆则必要"
+        },
+        {
+          "name": "challenge",
+          "type": "str",
+          "required": true,
+          "description": "验证码 challenge"
+        },
+        {
+          "name": "token",
+          "type": "str",
+          "required": true,
+          "description": "验证码 token"
+        },
+        {
+          "name": "validate",
+          "type": "str",
+          "required": true,
+          "description": "验证结果 validate"
+        },
+        {
+          "name": "seccode",
+          "type": "str",
+          "required": true,
+          "description": "验证结果 seccode"
+        }
+      ]
+    }
+  ]
+}

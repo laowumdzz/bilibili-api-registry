@@ -1,0 +1,180 @@
+{
+  "category": "dynamic",
+  "subtopic": "action",
+  "source": [
+    "docs/dynamic/action.md"
+  ],
+  "generated_at": "2026-08-22T14:03:08+08:00",
+  "endpoints": [
+    {
+      "name": "点赞动态",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/dynamic/feed/dyn/thumb",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/dynamic/action.md#点赞动态",
+      "notes": "认证方式: Cookie (SESSDATA)",
+      "params": [
+        {
+          "name": "csrf",
+          "type": "unknown",
+          "required": true,
+          "description": "CSRF Token (即 Cookie 中 bili_jct)"
+        },
+        {
+          "name": "dyn_id_str",
+          "type": "unknown",
+          "required": true,
+          "description": "动态 id"
+        },
+        {
+          "name": "up",
+          "type": "unknown",
+          "required": true,
+          "description": "点赞状态",
+          "note": "0: 切换<br />1: 点赞<br />2: 取消点赞"
+        },
+        {
+          "name": "spmid",
+          "type": "unknown",
+          "required": false,
+          "description": "`333.1369.0.0`"
+        },
+        {
+          "name": "from_spmid",
+          "type": "unknown",
+          "required": false,
+          "description": "`333.999.0.0`"
+        }
+      ]
+    },
+    {
+      "name": "点赞动态 (旧版)",
+      "method": "POST",
+      "url": "https://api.vc.bilibili.com/dynamic_like/v1/dynamic_like/thumb",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/dynamic/action.md#点赞动态 (旧版)",
+      "notes": "认证方式: Cookie (SESSDATA)",
+      "params": [
+        {
+          "name": "dynamic_id",
+          "type": "unknown",
+          "required": true,
+          "description": "动态 id"
+        },
+        {
+          "name": "up",
+          "type": "unknown",
+          "required": true,
+          "description": "点赞状态",
+          "note": "0: 切换<br />1: 点赞<br />2: 取消点赞"
+        },
+        {
+          "name": "csrf",
+          "type": "unknown",
+          "required": true,
+          "description": "CSRF Token (即 Cookie 中 bili_jct)"
+        }
+      ]
+    },
+    {
+      "name": "删除动态 (旧版)",
+      "method": "POST",
+      "url": "https://api.vc.bilibili.com/dynamic_svr/v1/dynamic_svr/rm_dynamic",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/dynamic/action.md#删除动态 (旧版)",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "dynamic_id",
+          "type": "num",
+          "required": true,
+          "description": "动态id"
+        },
+        {
+          "name": "csrf_token",
+          "type": "str",
+          "required": true,
+          "description": "csrf"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "csrf"
+        }
+      ]
+    },
+    {
+      "name": "删除定时发布动态",
+      "method": "POST",
+      "url": "https://api.vc.bilibili.com/dynamic_draft/v1/dynamic_draft/rm_draft",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/dynamic/action.md#删除定时发布动态",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "draft_id",
+          "type": "num",
+          "required": true,
+          "description": "定时发布动态id"
+        },
+        {
+          "name": "csrf_token",
+          "type": "str",
+          "required": true,
+          "description": "csrf"
+        }
+      ]
+    },
+    {
+      "name": "设置置顶动态",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/dynamic/feed/space/set_top",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/dynamic/action.md#设置置顶动态",
+      "notes": "认证方式: Cookie (SESSDATA); 鉴权方式: Cookie 中 `buvid3` 不为空",
+      "params": [
+        {
+          "name": "csrf",
+          "type": "unknown",
+          "required": true,
+          "description": "CSRF Token (即 Cookie 中 bili_jct)"
+        },
+        {
+          "name": "dyn_str",
+          "type": "unknown",
+          "required": true,
+          "description": "动态 id"
+        }
+      ]
+    },
+    {
+      "name": "取消置顶动态",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/dynamic/feed/space/rm_top",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/dynamic/action.md#取消置顶动态",
+      "notes": "认证方式: Cookie (SESSDATA)",
+      "params": [
+        {
+          "name": "csrf",
+          "type": "unknown",
+          "required": true,
+          "description": "CSRF Token (即 Cookie 中 bili_jct)"
+        },
+        {
+          "name": "dyn_str",
+          "type": "unknown",
+          "required": true,
+          "description": "动态 id"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,795 @@
+{
+  "category": "user",
+  "subtopic": "space",
+  "source": [
+    "docs/user/space.md"
+  ],
+  "generated_at": "2026-08-22T14:03:15+08:00",
+  "endpoints": [
+    {
+      "name": "置顶视频",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/space/top/arc",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/space.md#置顶视频",
+      "params": [
+        {
+          "name": "vmid",
+          "type": "num",
+          "required": true,
+          "description": "目标用户mid"
+        }
+      ]
+    },
+    {
+      "name": "置顶视频",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/space/top/arc/set",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/space.md#置顶视频",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": []
+    },
+    {
+      "name": "置顶视频",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/space/top/arc/cancel",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/space.md#置顶视频",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": []
+    },
+    {
+      "name": "代表作视频",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/space/masterpiece",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/space.md#代表作视频",
+      "params": [
+        {
+          "name": "vmid",
+          "type": "num",
+          "required": true,
+          "description": "目标用户mid"
+        }
+      ]
+    },
+    {
+      "name": "代表作视频",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/space/masterpiece/add",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/space.md#代表作视频",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": []
+    },
+    {
+      "name": "代表作视频",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/space/masterpiece/cancel",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/space.md#代表作视频",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": []
+    },
+    {
+      "name": "个人TAG",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/space/acc/tags",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/space.md#个人TAG",
+      "params": [
+        {
+          "name": "mid",
+          "type": "num",
+          "required": true,
+          "description": "目标用户mid"
+        }
+      ]
+    },
+    {
+      "name": "个人TAG",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/space/acc/tags/set",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/space.md#个人TAG",
+      "notes": "认证方式：Cookie（SESSDATA）; 鉴权方式：Cookie中`DedeUserID`存在且不为0",
+      "params": []
+    },
+    {
+      "name": "空间公告",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/space/notice",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/space.md#空间公告",
+      "params": [
+        {
+          "name": "mid",
+          "type": "num",
+          "required": true,
+          "description": "目标用户mid"
+        }
+      ]
+    },
+    {
+      "name": "空间公告",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/space/notice/set",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/space.md#空间公告",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": []
+    },
+    {
+      "name": "主页板块布局与权限",
+      "method": "GET",
+      "url": "http://space.bilibili.com/ajax/settings/getSettings",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/space.md#主页板块布局与权限",
+      "params": [
+        {
+          "name": "mid",
+          "type": "num",
+          "required": true,
+          "description": "目标用户mid"
+        }
+      ]
+    },
+    {
+      "name": "主页板块布局与权限",
+      "method": "GET",
+      "url": "https://space.bilibili.com/ajax/topphoto/getlist",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/space.md#主页板块布局与权限",
+      "params": []
+    },
+    {
+      "name": "设置空间头图 (Web端)",
+      "method": "POST",
+      "url": "https://space.bilibili.com/ajax/settings/setToutu",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/space.md#设置空间头图 (Web端)",
+      "notes": "认证方式: Cookie (SESSDATA); 鉴权方式: referer为 `.bilibili.com` 域名下",
+      "params": [
+        {
+          "name": "id",
+          "type": "num",
+          "required": true,
+          "description": "头图 ID"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": false,
+          "description": "CSRF Token (即 Cookie bili_jct 值)"
+        }
+      ]
+    },
+    {
+      "name": "设置空间头图 (Web端)",
+      "method": "POST",
+      "url": "http://space.bilibili.com/ajax/settings/setIndexOrder",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/space.md#设置空间头图 (Web端)",
+      "notes": "认证方式：Cookie（SESSDATA）; 鉴权方式：Cookie中`DedeUserID`及`DedeUserID__ckMd5`存在且不为0，referer为 `.bilibili.com`域名下",
+      "params": [
+        {
+          "name": "index_order",
+          "type": "array",
+          "required": true,
+          "description": "布局列表",
+          "note": "每个值之间用\",\"（%2C）分隔<br />先左侧布局再右侧布局<br />值的意义见下表"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    },
+    {
+      "name": "设置空间头图 (Web端)",
+      "method": "POST",
+      "url": "http://space.bilibili.com/ajax/settings/setPrivacy",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/space.md#设置空间头图 (Web端)",
+      "notes": "认证方式：Cookie（SESSDATA）; 鉴权方式：Cookie中`DedeUserID`及`DedeUserID__ckMd5`存在且不为0，referer为 `.bilibili.com`域名下",
+      "params": []
+    },
+    {
+      "name": "查询用户最近访问内容",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/space/lastplaygame",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/space.md#查询用户最近访问内容",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "mid",
+          "type": "num",
+          "required": true,
+          "description": "目标用户mid"
+        }
+      ]
+    },
+    {
+      "name": "查询用户最近访问内容",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/space/lastplaygame/v2",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/space.md#查询用户最近访问内容",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": []
+    },
+    {
+      "name": "查询用户最近访问内容",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/space/coin/video",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/space.md#查询用户最近访问内容",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": []
+    },
+    {
+      "name": "查询用户最近访问内容",
+      "method": "GET",
+      "url": "https://app.bilibili.com/x/v2/space/coinarc",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/space.md#查询用户最近访问内容",
+      "notes": "认证方式：APP",
+      "params": []
+    },
+    {
+      "name": "查询用户最近访问内容",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/space/like/video",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/space.md#查询用户最近访问内容",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": []
+    },
+    {
+      "name": "查询用户最近访问内容",
+      "method": "GET",
+      "url": "https://app.bilibili.com/x/v2/space/likearc",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/space.md#查询用户最近访问内容",
+      "notes": "认证方式：APP",
+      "params": []
+    },
+    {
+      "name": "查询用户投稿视频明细",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/space/wbi/arc/search",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/space.md#查询用户投稿视频明细",
+      "notes": "鉴权方式：[Wbi 签名](../misc/sign/wbi.md)",
+      "params": [
+        {
+          "name": "mid",
+          "type": "num",
+          "required": true,
+          "description": "目标用户mid"
+        },
+        {
+          "name": "order",
+          "type": "str",
+          "required": false,
+          "description": "排序方式",
+          "note": "默认为pubdate<br />最新发布：pubdate<br />最多播放：click<br />最多收藏：stow"
+        },
+        {
+          "name": "tid",
+          "type": "num",
+          "required": false,
+          "description": "筛选目标分区",
+          "note": "默认为0<br />0：不进行分区筛选<br />分区tid为所筛选的分区"
+        },
+        {
+          "name": "keyword",
+          "type": "str",
+          "required": false,
+          "description": "关键词筛选",
+          "note": "用于使用关键词搜索该UP主视频稿件"
+        },
+        {
+          "name": "pn",
+          "type": "num",
+          "required": false,
+          "description": "页码",
+          "note": "默认为 `1`"
+        },
+        {
+          "name": "ps",
+          "type": "num",
+          "required": false,
+          "description": "每页项数",
+          "note": "默认为 `30`"
+        }
+      ]
+    },
+    {
+      "name": "查询用户投稿明细（APP、无需wbi鉴权）",
+      "method": "GET",
+      "url": "https://app.biliapi.com/x/v2/space/archive/cursor",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/space.md#查询用户投稿明细（APP、无需wbi鉴权）",
+      "params": [
+        {
+          "name": "vmid",
+          "type": "num",
+          "required": true,
+          "description": "目标用户mid"
+        },
+        {
+          "name": "aid",
+          "type": "num",
+          "required": false,
+          "description": "请求返回起始视频",
+          "note": "填写上次请求返回最后视频的aid"
+        },
+        {
+          "name": "order",
+          "type": "str",
+          "required": false,
+          "description": "排序方式",
+          "note": "`click`代表最多播放，`pubdate`代表最新发布"
+        },
+        {
+          "name": "sort",
+          "type": "str",
+          "required": false,
+          "description": "确有影响，但这是什么呢？",
+          "note": "创建时间: asc<br />修改时间: desc"
+        },
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP登录Token"
+        },
+        {
+          "name": "appkey",
+          "type": "str",
+          "required": true,
+          "description": "APP密钥"
+        },
+        {
+          "name": "build",
+          "type": "num",
+          "required": true,
+          "description": "版本",
+          "note": "可为`8130300`"
+        },
+        {
+          "name": "c_locale",
+          "type": "str",
+          "required": false,
+          "description": "语言",
+          "note": "zh_CN"
+        },
+        {
+          "name": "channel",
+          "type": "num",
+          "required": false,
+          "description": "频道"
+        },
+        {
+          "name": "fnval",
+          "type": "num",
+          "required": false,
+          "description": "视频流类型"
+        },
+        {
+          "name": "fnver",
+          "type": "num",
+          "required": false,
+          "description": "请求时提供的fnver",
+          "note": "可为 0"
+        },
+        {
+          "name": "force_host",
+          "type": "num",
+          "required": false,
+          "description": "源url类型",
+          "note": "0:无限制 1:使用http 2:使用https"
+        },
+        {
+          "name": "fourk",
+          "type": "num",
+          "required": false,
+          "description": "是否允许 4K 视频",
+          "note": "画质最高 1080P：0（默认）<br />画质最高 4K：1"
+        },
+        {
+          "name": "include_cursor",
+          "type": "bool",
+          "required": false,
+          "description": "未知",
+          "note": "可为false"
+        },
+        {
+          "name": "mobi_app",
+          "type": "str",
+          "required": false,
+          "description": "平台标识",
+          "note": "可为 `web`、`android` 等"
+        },
+        {
+          "name": "platform",
+          "type": "str",
+          "required": false,
+          "description": "平台",
+          "note": "可为`web`"
+        },
+        {
+          "name": "ps",
+          "type": "num",
+          "required": false,
+          "description": "每页条数",
+          "note": "默认为 `20`"
+        },
+        {
+          "name": "pn",
+          "type": "num",
+          "required": false,
+          "description": "似乎不是页码",
+          "note": "默认为 `32`"
+        },
+        {
+          "name": "pn_policy",
+          "type": "num",
+          "required": false,
+          "description": "未知",
+          "note": "可为 `1`"
+        },
+        {
+          "name": "s_locale",
+          "type": "str",
+          "required": false,
+          "description": "语言",
+          "note": "zh_CN"
+        },
+        {
+          "name": "statistics",
+          "type": "str",
+          "required": false,
+          "description": "位置",
+          "note": "可为{\"appId\":1,\"platform\":3,\"version\":\"8.13.0\",\"abtest\":\"\"}"
+        },
+        {
+          "name": "ts",
+          "type": "num",
+          "required": false,
+          "description": "秒级时间戳"
+        },
+        {
+          "name": "voice_balance",
+          "type": "num",
+          "required": false,
+          "description": "未知",
+          "note": "默认为 `1`"
+        },
+        {
+          "name": "sign",
+          "type": "str",
+          "required": true,
+          "description": "APP签名"
+        }
+      ]
+    },
+    {
+      "name": "查询用户投稿明细（APP、无需wbi鉴权）",
+      "method": "GET",
+      "url": "https://app.biliapi.com/x/v2/space/archive/cursor?vmid=1240283469&order=click&ps=3&aid=1301087872",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/space.md#查询用户投稿明细（APP、无需wbi鉴权）",
+      "params": []
+    },
+    {
+      "name": "查询用户投稿相簿预览",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/space/album/index",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/space.md#查询用户投稿相簿预览",
+      "params": [
+        {
+          "name": "mid",
+          "type": "num",
+          "required": true,
+          "description": "目标用户mid"
+        },
+        {
+          "name": "ps",
+          "type": "num",
+          "required": false,
+          "description": "获取的相簿量",
+          "note": "默认为8 定义域 1-大于1700 (注意滥用风险)"
+        }
+      ]
+    },
+    {
+      "name": "查询用户投稿相簿明细",
+      "method": "GET",
+      "url": "https://api.vc.bilibili.com/link_draw/v1/doc/doc_list",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/space.md#查询用户投稿相簿明细",
+      "params": []
+    },
+    {
+      "name": "查询用户投稿相簿明细",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/dynamic/feed/draw/doc_list",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/space.md#查询用户投稿相簿明细",
+      "params": [
+        {
+          "name": "uid",
+          "type": "num",
+          "required": true,
+          "description": "目标用户mid"
+        },
+        {
+          "name": "page_num",
+          "type": "num",
+          "required": true,
+          "description": "页码",
+          "note": "默认为0"
+        },
+        {
+          "name": "page_size",
+          "type": "num",
+          "required": true,
+          "description": "每页项数",
+          "note": "默认为30"
+        },
+        {
+          "name": "biz",
+          "type": "str",
+          "required": false,
+          "description": "查询类型",
+          "note": "全部：all<br />绘画：draw<br />摄影：photo<br />日常：daily<br />默认为all"
+        }
+      ]
+    },
+    {
+      "name": "查询用户投稿专栏明细",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/space/wbi/article",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/space.md#查询用户投稿专栏明细",
+      "notes": "认证方式：Cookie（SESSDATA）; 鉴权方式：[Wbi 签名](../misc/sign/wbi.md)",
+      "params": [
+        {
+          "name": "mid",
+          "type": "num",
+          "required": false,
+          "description": "用户uid",
+          "note": "√"
+        },
+        {
+          "name": "pn",
+          "type": "num",
+          "required": false,
+          "description": ""
+        },
+        {
+          "name": "ps",
+          "type": "num",
+          "required": false,
+          "description": ""
+        },
+        {
+          "name": "sort",
+          "type": "str",
+          "required": false,
+          "description": ""
+        }
+      ]
+    },
+    {
+      "name": "查询用户专栏文集明细",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/article/up/lists",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/space.md#查询用户专栏文集明细",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "mid",
+          "type": "num",
+          "required": false,
+          "description": "用户uid"
+        },
+        {
+          "name": "sort",
+          "type": "num",
+          "required": false,
+          "description": "排序方式",
+          "note": "0：最近更新<br/>1：最多阅读"
+        },
+        {
+          "name": "jsonp",
+          "type": "str",
+          "required": false,
+          "description": ""
+        },
+        {
+          "name": "callback",
+          "type": "str",
+          "required": false,
+          "description": ""
+        }
+      ]
+    },
+    {
+      "name": "查询用户投稿音频明细",
+      "method": "GET",
+      "url": "https://api.bilibili.com/audio/music-service/web/song/upper",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/space.md#查询用户投稿音频明细",
+      "params": [
+        {
+          "name": "mid",
+          "type": "num",
+          "required": true,
+          "description": "用户 mid"
+        },
+        {
+          "name": "pn",
+          "type": "num",
+          "required": true,
+          "description": "页码",
+          "note": "默认为 1"
+        },
+        {
+          "name": "ps",
+          "type": "num",
+          "required": true,
+          "description": "每页项数",
+          "note": "默认为 30"
+        },
+        {
+          "name": "order",
+          "type": "str",
+          "required": true,
+          "description": "排序方式",
+          "note": "1: 最新发布<br />2: 最多播放<br />3: 最多收藏"
+        }
+      ]
+    },
+    {
+      "name": "查询用户发布的课程列表",
+      "method": "GET",
+      "url": "https://api.bilibili.com/pugv/app/web/season/page",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/space.md#查询用户发布的课程列表",
+      "params": [
+        {
+          "name": "mid",
+          "type": "num",
+          "required": true,
+          "description": "目标用户mid"
+        },
+        {
+          "name": "pn",
+          "type": "num",
+          "required": false,
+          "description": "页码",
+          "note": "默认为1"
+        },
+        {
+          "name": "ps",
+          "type": "num",
+          "required": false,
+          "description": "每页项数",
+          "note": "默认为20"
+        }
+      ]
+    },
+    {
+      "name": "查询用户追番预览列表",
+      "method": "GET",
+      "url": "http://space.bilibili.com/ajax/Bangumi/getList",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/space.md#查询用户追番预览列表",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "mid",
+          "type": "num",
+          "required": true,
+          "description": "目标用户mid"
+        }
+      ]
+    },
+    {
+      "name": "查询用户追番（追剧）明细",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/space/bangumi/follow/list",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/space.md#查询用户追番（追剧）明细",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "vmid",
+          "type": "num",
+          "required": true,
+          "description": "目标用户mid"
+        },
+        {
+          "name": "pn",
+          "type": "num",
+          "required": false,
+          "description": "页码",
+          "note": "默认为1"
+        },
+        {
+          "name": "ps",
+          "type": "num",
+          "required": false,
+          "description": "每页项数",
+          "note": "默认为15 定义域1-30"
+        },
+        {
+          "name": "type",
+          "type": "num",
+          "required": true,
+          "description": "查询类型",
+          "note": "1：追番<br />2：追剧"
+        }
+      ]
+    },
+    {
+      "name": "查询用户关注的TAG（话题）",
+      "method": "GET",
+      "url": "http://space.bilibili.com/ajax/tags/getSubList",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/space.md#查询用户关注的TAG（话题）",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "mid",
+          "type": "num",
+          "required": true,
+          "description": "目标用户mid"
+        }
+      ]
+    }
+  ]
+}

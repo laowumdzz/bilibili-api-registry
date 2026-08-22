@@ -1,0 +1,38 @@
+{
+  "category": "live",
+  "subtopic": "live_data",
+  "source": [
+    "docs/live/live_data.md"
+  ],
+  "generated_at": "2026-08-22T14:03:11+08:00",
+  "endpoints": [
+    {
+      "name": "获取直播场次的直播数据",
+      "method": "GET",
+      "url": "https://api.live.bilibili.com/xlive/app-blink/v1/live/StopLiveData",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/live_data.md#获取直播场次的直播数据",
+      "notes": "认证方式: Cookie (SESSDATA)",
+      "params": [
+        {
+          "name": "live_key",
+          "type": "str",
+          "required": true,
+          "description": "标记直播场次的key",
+          "note": "若不提供将会获得无效数据"
+        }
+      ]
+    },
+    {
+      "name": "获取直播表现",
+      "method": "GET",
+      "url": "https://api.live.bilibili.com/xlive/app-blink/v1/date/Overview",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/live_data.md#获取直播表现",
+      "notes": "认证方式: Cookie (SESSDATA)",
+      "params": []
+    }
+  ]
+}

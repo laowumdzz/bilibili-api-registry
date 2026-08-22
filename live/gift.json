@@ -1,0 +1,64 @@
+{
+  "category": "live",
+  "subtopic": "gift",
+  "source": [
+    "docs/live/gift.md"
+  ],
+  "generated_at": "2026-08-22T14:03:11+08:00",
+  "endpoints": [
+    {
+      "name": "获取直播间内礼物",
+      "method": "GET",
+      "url": "https://api.live.bilibili.com/xlive/web-room/v1/giftPanel/roomGiftList",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/gift.md#获取直播间内礼物",
+      "notes": "认证方式：无 (无需添加Cookie)",
+      "params": [
+        {
+          "name": "platform",
+          "type": "str",
+          "required": true,
+          "description": "web"
+        },
+        {
+          "name": "room_id",
+          "type": "num",
+          "required": true,
+          "description": "主播房间号"
+        },
+        {
+          "name": "area_parent_id",
+          "type": "num",
+          "required": false,
+          "description": "直播分区",
+          "note": "不填写可能会获取不到部分活动礼物"
+        },
+        {
+          "name": "area_id",
+          "type": "num",
+          "required": false,
+          "description": "直播子分区",
+          "note": "不填写可能会获取不到部分活动礼物"
+        }
+      ]
+    },
+    {
+      "name": "获取盲盒概率",
+      "method": "GET",
+      "url": "https://api.live.bilibili.com/xlive/general-interface/v1/blindFirstWin/getInfo",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/gift.md#获取盲盒概率",
+      "notes": "认证方式：无 (无需添加Cookie)",
+      "params": [
+        {
+          "name": "gift_id",
+          "type": "num",
+          "required": false,
+          "description": ""
+        }
+      ]
+    }
+  ]
+}

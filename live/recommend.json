@@ -1,0 +1,33 @@
+{
+  "category": "live",
+  "subtopic": "recommend",
+  "source": [
+    "docs/live/recommend.md"
+  ],
+  "generated_at": "2026-08-22T14:03:12+08:00",
+  "endpoints": [
+    {
+      "name": "主页获取直播推荐",
+      "method": "GET",
+      "url": "https://api.live.bilibili.com/xlive/web-interface/v1/webMain/getMoreRecList",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/recommend.md#主页获取直播推荐",
+      "params": [
+        {
+          "name": "platform",
+          "type": "unknown",
+          "required": true,
+          "description": "平台类型",
+          "note": "默认为 `web`, 实测可为任意非空串"
+        },
+        {
+          "name": "web_location",
+          "type": "unknown",
+          "required": false,
+          "description": "`333.1007`"
+        }
+      ]
+    }
+  ]
+}

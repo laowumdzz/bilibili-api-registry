@@ -1,0 +1,191 @@
+{
+  "category": "album",
+  "subtopic": "list",
+  "source": [
+    "docs/album/list.md"
+  ],
+  "generated_at": "2026-08-22T14:03:04+08:00",
+  "endpoints": [
+    {
+      "name": "获取画友首页列表",
+      "method": "GET",
+      "url": "https://api.vc.bilibili.com/link_draw/v2/Doc/index",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/album/list.md#获取画友首页列表",
+      "notes": "认证方式：Cookie（SESSDSTA）",
+      "params": [
+        {
+          "name": "type",
+          "type": "str",
+          "required": true,
+          "description": "排序方式",
+          "note": "recommend：推荐<br/>hot：最热<br/>new：最新"
+        },
+        {
+          "name": "page_num",
+          "type": "num",
+          "required": false,
+          "description": "页码",
+          "note": "默认为1"
+        },
+        {
+          "name": "page_size",
+          "type": "num",
+          "required": false,
+          "description": "每页项数",
+          "note": "默认为45"
+        }
+      ]
+    },
+    {
+      "name": "获取摄影首页列表",
+      "method": "GET",
+      "url": "https://api.vc.bilibili.com/link_draw/v2/Photo/index",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/album/list.md#获取摄影首页列表",
+      "notes": "认证方式：Cookie（SESSDSTA）",
+      "params": [
+        {
+          "name": "type",
+          "type": "str",
+          "required": true,
+          "description": "排序方式",
+          "note": "recommend：推荐"
+        },
+        {
+          "name": "page_num",
+          "type": "num",
+          "required": false,
+          "description": "页码",
+          "note": "默认为1"
+        },
+        {
+          "name": "page_size",
+          "type": "num",
+          "required": false,
+          "description": "每页项数",
+          "note": "默认为45"
+        }
+      ]
+    },
+    {
+      "name": "获取画友列表",
+      "method": "GET",
+      "url": "https://api.vc.bilibili.com/link_draw/v2/Doc/list",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/album/list.md#获取画友列表",
+      "notes": "认证方式：Cookie（SESSDSTA）",
+      "params": [
+        {
+          "name": "category",
+          "type": "str",
+          "required": true,
+          "description": "类型",
+          "note": "all：全部<br/>illustration：插画<br/>comic：漫画<br/>draw：其他"
+        },
+        {
+          "name": "type",
+          "type": "str",
+          "required": true,
+          "description": "排序方式",
+          "note": "hot：最热<br/>new：最新"
+        },
+        {
+          "name": "page_num",
+          "type": "num",
+          "required": false,
+          "description": "页码",
+          "note": "默认为1"
+        },
+        {
+          "name": "page_size",
+          "type": "num",
+          "required": false,
+          "description": "每页项数",
+          "note": "默认为45"
+        }
+      ]
+    },
+    {
+      "name": "获取摄影列表",
+      "method": "GET",
+      "url": "https://api.vc.bilibili.com/link_draw/v2/Photo/list",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/album/list.md#获取摄影列表",
+      "notes": "认证方式：Cookie（SESSDSTA）",
+      "params": [
+        {
+          "name": "category",
+          "type": "str",
+          "required": true,
+          "description": "类型",
+          "note": "cos：Cosplay<br/>sifu：私服"
+        },
+        {
+          "name": "type",
+          "type": "str",
+          "required": true,
+          "description": "排序方式",
+          "note": "hot：最热<br/>new：最新"
+        },
+        {
+          "name": "page_num",
+          "type": "num",
+          "required": false,
+          "description": "页码",
+          "note": "默认为1"
+        },
+        {
+          "name": "page_size",
+          "type": "num",
+          "required": false,
+          "description": "每页项数",
+          "note": "默认为45"
+        }
+      ]
+    },
+    {
+      "name": "获取指定用户的相簿列表",
+      "method": "GET",
+      "url": "https://api.vc.bilibili.com/link_draw/v1/doc/others",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/album/list.md#获取指定用户的相簿列表",
+      "notes": "认证方式：Cookie（SESSDSTA）",
+      "params": [
+        {
+          "name": "biz",
+          "type": "num",
+          "required": false,
+          "description": "分区",
+          "note": "0：全部<br />1：画友<br/>2：摄影<br />默认为0"
+        },
+        {
+          "name": "poster_uid",
+          "type": "num",
+          "required": true,
+          "description": "作者mid",
+          "note": "默认为20"
+        },
+        {
+          "name": "page_num",
+          "type": "num",
+          "required": false,
+          "description": "页码",
+          "note": "默认为1"
+        },
+        {
+          "name": "page_size",
+          "type": "num",
+          "required": false,
+          "description": "每页项数",
+          "note": "默认为45"
+        }
+      ]
+    }
+  ]
+}

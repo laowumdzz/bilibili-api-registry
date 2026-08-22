@@ -1,0 +1,36 @@
+{
+  "category": "login",
+  "subtopic": "readme",
+  "source": [
+    "docs/login/readme.md"
+  ],
+  "generated_at": "2026-08-22T14:03:18+08:00",
+  "endpoints": [
+    {
+      "name": "申请captcha验证码",
+      "method": "GET",
+      "url": "https://passport.bilibili.com/x/passport-login/captcha?source=main_web",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/login/readme.md#申请captcha验证码",
+      "params": []
+    },
+    {
+      "name": "申请captcha验证码 (旧版)",
+      "method": "GET",
+      "url": "http://passport.bilibili.com/web/captcha/combine",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/login/readme.md#申请captcha验证码 (旧版)",
+      "params": [
+        {
+          "name": "plat",
+          "type": "num",
+          "required": true,
+          "description": "平台类型",
+          "note": "默认为 6"
+        }
+      ]
+    }
+  ]
+}

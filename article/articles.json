@@ -1,0 +1,27 @@
+{
+  "category": "article",
+  "subtopic": "articles",
+  "source": [
+    "docs/article/articles.md"
+  ],
+  "generated_at": "2026-08-22T14:03:05+08:00",
+  "endpoints": [
+    {
+      "name": "获取文集基本信息",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/article/list/web/articles",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/article/articles.md#获取文集基本信息",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "id",
+          "type": "num",
+          "required": true,
+          "description": "文集rlid"
+        }
+      ]
+    }
+  ]
+}

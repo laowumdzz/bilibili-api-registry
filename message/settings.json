@@ -1,0 +1,518 @@
+{
+  "category": "message",
+  "subtopic": "settings",
+  "source": [
+    "docs/message/settings.md"
+  ],
+  "generated_at": "2026-08-22T14:03:13+08:00",
+  "endpoints": [
+    {
+      "name": "获取用户偏好设置",
+      "method": "GET",
+      "url": "https://api.vc.bilibili.com/link_setting/v1/link_setting/get",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/message/settings.md#获取用户偏好设置",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "msg_notify",
+          "type": "num",
+          "required": false,
+          "description": "是否显示 “消息提醒” 设置",
+          "note": "若此项为任意整数，则返回数据中有 `msg_notify` 项"
+        },
+        {
+          "name": "show_unfollowed_msg",
+          "type": "num",
+          "required": false,
+          "description": "是否显示 “收起未关注人消息” 设置",
+          "note": "若此项为任意整数，则返回数据中有 `show_unfollowed_msg` 项"
+        },
+        {
+          "name": "build",
+          "type": "num",
+          "required": false,
+          "description": "客户端内部版本号",
+          "note": "默认为 `0`"
+        },
+        {
+          "name": "mobi_app",
+          "type": "str",
+          "required": false,
+          "description": "平台标识",
+          "note": "可为 `web` 等"
+        },
+        {
+          "name": "csrf_token",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    },
+    {
+      "name": "修改用户偏好设置",
+      "method": "POST",
+      "url": "https://api.vc.bilibili.com/link_setting/v1/link_setting/set",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/message/settings.md#修改用户偏好设置",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "show_unfollowed_msg",
+          "type": "num",
+          "required": false,
+          "description": "收起未关注人消息",
+          "note": "0：不收起<br />1：收起"
+        },
+        {
+          "name": "msg_notify",
+          "type": "num",
+          "required": false,
+          "description": "消息提醒",
+          "note": "1：接收<br />3：不接收"
+        },
+        {
+          "name": "set_like",
+          "type": "num",
+          "required": false,
+          "description": "收到的赞提醒",
+          "note": "0：接收<br />5：不接收"
+        },
+        {
+          "name": "set_comment",
+          "type": "num",
+          "required": false,
+          "description": "回复我的提醒",
+          "note": "0：所有人<br />1：关注的人<br />2：不接受任何消息提醒"
+        },
+        {
+          "name": "set_at",
+          "type": "num",
+          "required": false,
+          "description": "@ 我的提醒",
+          "note": "0：所有人<br />1：关注的人<br />2：不接受任何消息提醒"
+        },
+        {
+          "name": "is_group_fold",
+          "type": "num",
+          "required": false,
+          "description": "收起应援团消息",
+          "note": "0：不收起<br />1：收起"
+        },
+        {
+          "name": "should_receive_group",
+          "type": "num",
+          "required": false,
+          "description": "接收应援团消息",
+          "note": "0：不接收<br />1：接收"
+        },
+        {
+          "name": "receive_unfollow_msg",
+          "type": "num",
+          "required": false,
+          "description": "接收未关注人消息",
+          "note": "0：不接收<br />1：接收"
+        },
+        {
+          "name": "followed_reply",
+          "type": "num",
+          "required": false,
+          "description": "被关注回复",
+          "note": "需要有自动回复权限<br />0：关闭<br />1：开启"
+        },
+        {
+          "name": "keys_reply",
+          "type": "num",
+          "required": false,
+          "description": "关键词回复",
+          "note": "需要有自动回复权限<br />0：关闭<br />1：开启"
+        },
+        {
+          "name": "recv_reply",
+          "type": "num",
+          "required": false,
+          "description": "收到消息回复",
+          "note": "需要有自动回复权限<br />0：关闭<br />1：开启"
+        },
+        {
+          "name": "voyage_reply",
+          "type": "num",
+          "required": false,
+          "description": "大航海上船回复",
+          "note": "需要有自动回复权限<br />0：关闭<br />1：开启"
+        },
+        {
+          "name": "recommend_followed_reply",
+          "type": "num",
+          "required": false,
+          "description": "被关注时自动推送作品",
+          "note": "需要有自动回复权限<br />0：关闭<br />1：开启"
+        },
+        {
+          "name": "ai_intercept",
+          "type": "num",
+          "required": false,
+          "description": "私信智能拦截",
+          "note": "0：关闭<br />1：开启"
+        },
+        {
+          "name": "build",
+          "type": "num",
+          "required": false,
+          "description": "客户端内部版本号",
+          "note": "默认为 `0`"
+        },
+        {
+          "name": "mobi_app",
+          "type": "str",
+          "required": false,
+          "description": "平台标识",
+          "note": "可为 `web` 等"
+        },
+        {
+          "name": "csrf_token",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    },
+    {
+      "name": "获取消息屏蔽词",
+      "method": "GET",
+      "url": "https://api.vc.bilibili.com/x/im/link_setting/get_block_words",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/message/settings.md#获取消息屏蔽词",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "build",
+          "type": "num",
+          "required": false,
+          "description": "客户端内部版本号",
+          "note": "默认为 `0`"
+        },
+        {
+          "name": "mobi_app",
+          "type": "str",
+          "required": false,
+          "description": "平台标识",
+          "note": "可为 `web` 等"
+        }
+      ]
+    },
+    {
+      "name": "添加消息屏蔽词",
+      "method": "POST",
+      "url": "https://api.vc.bilibili.com/x/im/link_setting/add_block_word",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/message/settings.md#添加消息屏蔽词",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "content",
+          "type": "str",
+          "required": true,
+          "description": "屏蔽词内容",
+          "note": "最多 20 个字符"
+        },
+        {
+          "name": "build",
+          "type": "num",
+          "required": false,
+          "description": "客户端内部版本号",
+          "note": "默认为 `0`"
+        },
+        {
+          "name": "mobi_app",
+          "type": "str",
+          "required": false,
+          "description": "平台标识",
+          "note": "可为 `web` 等"
+        },
+        {
+          "name": "csrf_token",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    },
+    {
+      "name": "删除消息屏蔽词",
+      "method": "POST",
+      "url": "https://api.vc.bilibili.com/x/im/link_setting/del_block_word",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/message/settings.md#删除消息屏蔽词",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "content",
+          "type": "str",
+          "required": true,
+          "description": "屏蔽词内容"
+        },
+        {
+          "name": "build",
+          "type": "num",
+          "required": false,
+          "description": "客户端内部版本号",
+          "note": "默认为 `0`"
+        },
+        {
+          "name": "mobi_app",
+          "type": "str",
+          "required": false,
+          "description": "平台标识",
+          "note": "可为 `web` 等"
+        },
+        {
+          "name": "csrf_token",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    },
+    {
+      "name": "获取自动回复文本/关键词回复规则",
+      "method": "GET",
+      "url": "https://api.vc.bilibili.com/x/im/auto_reply/get_reply_text",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/message/settings.md#获取自动回复文本/关键词回复规则",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "type\\[\\]",
+          "type": "num",
+          "required": true,
+          "description": "自动回复类型",
+          "note": "1：被关注回复<br />2：关键词回复<br />3：收到消息回复<br />5：大航海上船回复"
+        },
+        {
+          "name": "uid",
+          "type": "num",
+          "required": false,
+          "description": "自己的mid"
+        },
+        {
+          "name": "build",
+          "type": "num",
+          "required": false,
+          "description": "客户端内部版本号",
+          "note": "默认为 `0`"
+        },
+        {
+          "name": "mobi_app",
+          "type": "str",
+          "required": false,
+          "description": "平台标识",
+          "note": "可为 `web` 等"
+        }
+      ]
+    },
+    {
+      "name": "修改自动回复文本/关键词回复规则",
+      "method": "POST",
+      "url": "https://api.vc.bilibili.com/x/im/auto_reply/set_reply_text",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/message/settings.md#修改自动回复文本/关键词回复规则",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "type",
+          "type": "num",
+          "required": true,
+          "description": "自动回复类型",
+          "note": "1：被关注回复<br />2：关键词回复<br />3：收到消息回复<br />5：大航海上船回复"
+        },
+        {
+          "name": "reply",
+          "type": "str",
+          "required": true,
+          "description": "回复内容",
+          "note": "最多 500 个字符"
+        },
+        {
+          "name": "id",
+          "type": "str",
+          "required": false,
+          "description": "规则id",
+          "note": "当类型为 “关键词回复” 时有效<br />为 `0` 或为空时新增回复规则，否则修改 id 对应的回复规则"
+        },
+        {
+          "name": "title",
+          "type": "str",
+          "required": true,
+          "description": "规则名称",
+          "note": "当类型为 “关键词回复” 时有效，最多 30 个字符"
+        },
+        {
+          "name": "key1",
+          "type": "str",
+          "required": true,
+          "description": "精确匹配关键词",
+          "note": "当类型为 “关键词回复” 时有效，`key1` 与 `key2` 须至少填一个参数<br />以中文逗号分隔每一个关键词，最多 20 项"
+        },
+        {
+          "name": "key2",
+          "type": "str",
+          "required": true,
+          "description": "模糊匹配关键词",
+          "note": "当类型为 “关键词回复” 时有效，`key1` 与 `key2` 须至少填一个参数<br />以中文逗号分隔每一个关键词，最多 20 项"
+        },
+        {
+          "name": "build",
+          "type": "num",
+          "required": false,
+          "description": "客户端内部版本号",
+          "note": "默认为 `0`"
+        },
+        {
+          "name": "mobi_app",
+          "type": "str",
+          "required": false,
+          "description": "平台标识",
+          "note": "可为 `web` 等"
+        },
+        {
+          "name": "csrf_token",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    },
+    {
+      "name": "删除关键词回复规则",
+      "method": "POST",
+      "url": "https://api.vc.bilibili.com/x/im/auto_reply/del_reply_text",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/message/settings.md#删除关键词回复规则",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "id",
+          "type": "str",
+          "required": true,
+          "description": "规则id"
+        },
+        {
+          "name": "build",
+          "type": "num",
+          "required": false,
+          "description": "客户端内部版本号",
+          "note": "默认为 `0`"
+        },
+        {
+          "name": "mobi_app",
+          "type": "str",
+          "required": false,
+          "description": "平台标识",
+          "note": "可为 `web` 等"
+        },
+        {
+          "name": "csrf_token",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    },
+    {
+      "name": "获取系统设置",
+      "method": "GET",
+      "url": "https://api.vc.bilibili.com/link_setting/v1/link_setting/get_sys_setting",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/message/settings.md#获取系统设置",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "build",
+          "type": "num",
+          "required": false,
+          "description": "客户端内部版本号",
+          "note": "默认为 `0`"
+        },
+        {
+          "name": "mobi_app",
+          "type": "str",
+          "required": false,
+          "description": "平台标识",
+          "note": "可为 `web` 等"
+        }
+      ]
+    },
+    {
+      "name": "获取创建粉丝团按钮可见性",
+      "method": "GET",
+      "url": "https://api.vc.bilibili.com/link_group/v1/member/show_create_group_icon",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/message/settings.md#获取创建粉丝团按钮可见性",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "build",
+          "type": "num",
+          "required": false,
+          "description": "客户端内部版本号",
+          "note": "默认为 `0`"
+        },
+        {
+          "name": "mobi_app",
+          "type": "str",
+          "required": false,
+          "description": "平台标识",
+          "note": "可为 `web` 等"
+        }
+      ]
+    }
+  ]
+}

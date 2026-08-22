@@ -1,0 +1,265 @@
+{
+  "category": "login",
+  "subtopic": "SMS",
+  "source": [
+    "docs/login/SMS.md"
+  ],
+  "generated_at": "2026-08-22T14:03:18+08:00",
+  "endpoints": [
+    {
+      "name": "获取国际冠字码_web端",
+      "method": "GET",
+      "url": "https://passport.bilibili.com/web/generic/country/list",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/login/SMS.md#获取国际冠字码_web端",
+      "params": []
+    },
+    {
+      "name": "发送短信验证码_app端",
+      "method": "POST",
+      "url": "https://passport.bilibili.com/x/passport-login/sms/send",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/login/SMS.md#发送短信验证码_app端",
+      "params": [
+        {
+          "name": "cid",
+          "type": "num",
+          "required": true,
+          "description": "国际冠字码",
+          "note": "可以从[获取国际冠字码](#获取国际冠字码-web端)获取"
+        },
+        {
+          "name": "tel",
+          "type": "num",
+          "required": true,
+          "description": "手机号码"
+        },
+        {
+          "name": "login_session_id",
+          "type": "str",
+          "required": true,
+          "description": "登录标识",
+          "note": "uuid去掉'-'后得到"
+        },
+        {
+          "name": "recaptcha_token",
+          "type": "str",
+          "required": true,
+          "description": "登录 API token",
+          "note": "在[申请 captcha 验证码](readme.md#申请captcha验证码)接口处获取"
+        },
+        {
+          "name": "gee_challenge",
+          "type": "str",
+          "required": true,
+          "description": "极验 challenge",
+          "note": "在[申请 captcha 验证码](readme.md#申请captcha验证码)接口处获取"
+        },
+        {
+          "name": "gee_validate",
+          "type": "str",
+          "required": true,
+          "description": "极验 result",
+          "note": "极验验证后得到"
+        },
+        {
+          "name": "gee_seccode",
+          "type": "str",
+          "required": false,
+          "description": "极验 result +`\\",
+          "note": "必要"
+        },
+        {
+          "name": "channel",
+          "type": "str",
+          "required": true,
+          "description": "通道?",
+          "note": "一般固定值为\"bili\""
+        },
+        {
+          "name": "buvid",
+          "type": "str",
+          "required": true,
+          "description": "buvid",
+          "note": "参考如下方法生成"
+        },
+        {
+          "name": "local_id",
+          "type": "str",
+          "required": true,
+          "description": "同上",
+          "note": "同上"
+        },
+        {
+          "name": "statistics",
+          "type": "str",
+          "required": true,
+          "description": "?",
+          "note": "一般固定为{\"appId\":1,\"platform\":3,\"version\":\"7.27.0\",\"abtest\":\"\"},非key-value入参需要转URL编码"
+        }
+      ]
+    },
+    {
+      "name": "发送短信验证码_web端",
+      "method": "POST",
+      "url": "https://passport.bilibili.com/x/passport-login/web/sms/send",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/login/SMS.md#发送短信验证码_web端",
+      "params": [
+        {
+          "name": "cid",
+          "type": "num",
+          "required": true,
+          "description": "国际冠字码",
+          "note": "可以从[获取国际冠字码](#获取国际冠字码-web端)获取"
+        },
+        {
+          "name": "tel",
+          "type": "num",
+          "required": true,
+          "description": "手机号码"
+        },
+        {
+          "name": "source",
+          "type": "str",
+          "required": true,
+          "description": "登录来源",
+          "note": "`main_web`：独立登录页<br />`main_mini`：小窗登录"
+        },
+        {
+          "name": "token",
+          "type": "str",
+          "required": true,
+          "description": "登录 API token",
+          "note": "在[申请 captcha 验证码](readme.md#申请captcha验证码)接口处获取"
+        },
+        {
+          "name": "challenge",
+          "type": "str",
+          "required": true,
+          "description": "极验 challenge",
+          "note": "在[申请 captcha 验证码](readme.md#申请captcha验证码)接口处获取"
+        },
+        {
+          "name": "validate",
+          "type": "str",
+          "required": true,
+          "description": "极验 result",
+          "note": "极验验证后得到"
+        },
+        {
+          "name": "seccode",
+          "type": "str",
+          "required": false,
+          "description": "极验 result +`\\",
+          "note": "必要"
+        }
+      ]
+    },
+    {
+      "name": "使用短信验证码登录_app端",
+      "method": "POST",
+      "url": "https://passport.bilibili.com/x/passport-login/login/sms",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/login/SMS.md#使用短信验证码登录_app端",
+      "params": [
+        {
+          "name": "cid",
+          "type": "num",
+          "required": true,
+          "description": "国际冠字码",
+          "note": "可以从[获取国际冠字码](#获取国际冠字码-web端)获取"
+        },
+        {
+          "name": "tel",
+          "type": "num",
+          "required": true,
+          "description": "手机号码"
+        },
+        {
+          "name": "login_session_id",
+          "type": "str",
+          "required": true,
+          "description": "登录标识",
+          "note": "必须与上述login_session_id保持一致"
+        },
+        {
+          "name": "code",
+          "type": "num",
+          "required": true,
+          "description": "短信验证码",
+          "note": "timeout 为 5min"
+        },
+        {
+          "name": "captcha_key",
+          "type": "str",
+          "required": true,
+          "description": "短信登录 token",
+          "note": "从[上述API](#发送短信验证码-web端)请求成功后返回"
+        }
+      ]
+    },
+    {
+      "name": "使用短信验证码登录_web端",
+      "method": "POST",
+      "url": "https://passport.bilibili.com/x/passport-login/web/login/sms",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/login/SMS.md#使用短信验证码登录_web端",
+      "params": [
+        {
+          "name": "cid",
+          "type": "num",
+          "required": true,
+          "description": "国际冠字码",
+          "note": "可以从[获取国际冠字码](#获取国际冠字码-web端)获取"
+        },
+        {
+          "name": "tel",
+          "type": "num",
+          "required": true,
+          "description": "手机号码"
+        },
+        {
+          "name": "code",
+          "type": "num",
+          "required": true,
+          "description": "短信验证码",
+          "note": "timeout 为 5min"
+        },
+        {
+          "name": "source",
+          "type": "str",
+          "required": true,
+          "description": "登录来源",
+          "note": "`main_web`：独立登录页<br />`main_mini`：小窗登录"
+        },
+        {
+          "name": "captcha_key",
+          "type": "str",
+          "required": true,
+          "description": "短信登录 token",
+          "note": "从[上述API](#发送短信验证码-web端)请求成功后返回"
+        },
+        {
+          "name": "go_url",
+          "type": "str",
+          "required": false,
+          "description": "跳转url",
+          "note": "默认为 https://www.bilibili.com"
+        },
+        {
+          "name": "keep",
+          "type": "bool",
+          "required": false,
+          "description": "是否记住登录",
+          "note": "`true`：记住登录<br />`false`：不记住登录"
+        }
+      ]
+    }
+  ]
+}

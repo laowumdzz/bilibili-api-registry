@@ -1,0 +1,123 @@
+{
+  "category": "electric",
+  "subtopic": "charge_msg",
+  "source": [
+    "docs/electric/charge_msg.md"
+  ],
+  "generated_at": "2026-08-22T14:03:09+08:00",
+  "endpoints": [
+    {
+      "name": "发送充电留言",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/ugcpay/trade/elec/message",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/electric/charge_msg.md#发送充电留言",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "order_id",
+          "type": "str",
+          "required": true,
+          "description": "留言token"
+        },
+        {
+          "name": "message",
+          "type": "str",
+          "required": true,
+          "description": "留言内容"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    },
+    {
+      "name": "查询我收到的充电留言",
+      "method": "GET",
+      "url": "https://member.bilibili.com/x/web/elec/remark/list",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/electric/charge_msg.md#查询我收到的充电留言",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "begin",
+          "type": "str",
+          "required": false,
+          "description": "起始日期",
+          "note": "默认2016-01-01"
+        },
+        {
+          "name": "end",
+          "type": "str",
+          "required": false,
+          "description": "结束日期",
+          "note": "默认2050-01-01"
+        },
+        {
+          "name": "pn",
+          "type": "str",
+          "required": false,
+          "description": "页数"
+        },
+        {
+          "name": "ps",
+          "type": "str",
+          "required": false,
+          "description": "分页大小",
+          "note": "取值范围\\[1,12\\]"
+        }
+      ]
+    },
+    {
+      "name": "查询充电留言详情",
+      "method": "GET",
+      "url": "https://member.bilibili.com/x/web/elec/remark/detail",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/electric/charge_msg.md#查询充电留言详情",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "id",
+          "type": "num",
+          "required": true,
+          "description": "留言id"
+        }
+      ]
+    },
+    {
+      "name": "回复充电留言",
+      "method": "POST",
+      "url": "https://member.bilibili.com/x/web/elec/remark/reply",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/electric/charge_msg.md#回复充电留言",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "csrf"
+        },
+        {
+          "name": "id",
+          "type": "num",
+          "required": true,
+          "description": "留言id"
+        },
+        {
+          "name": "msg",
+          "type": "str",
+          "required": true,
+          "description": "回复信息"
+        }
+      ]
+    }
+  ]
+}

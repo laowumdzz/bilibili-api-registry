@@ -1,0 +1,85 @@
+{
+  "category": "APP_widget",
+  "subtopic": "splash",
+  "source": [
+    "docs/APP_widget/splash.md"
+  ],
+  "generated_at": "2026-08-22T14:03:05+08:00",
+  "endpoints": [
+    {
+      "name": "获取APP端开屏图片列表",
+      "method": "GET",
+      "url": "https://app.bilibili.com/x/v2/splash/brand/list",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/APP_widget/splash.md#获取APP端开屏图片列表",
+      "notes": "鉴权方式：APP",
+      "params": [
+        {
+          "name": "appkey",
+          "type": "str",
+          "required": true,
+          "description": "APP密钥"
+        },
+        {
+          "name": "ts",
+          "type": "num",
+          "required": true,
+          "description": "当前时间戳"
+        },
+        {
+          "name": "sign",
+          "type": "str",
+          "required": true,
+          "description": "APP签名"
+        }
+      ]
+    },
+    {
+      "name": "获取APP端开屏幕广告信息",
+      "method": "GET",
+      "url": "https://app.bilibili.com/x/v2/splash/list",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/APP_widget/splash.md#获取APP端开屏幕广告信息",
+      "params": [
+        {
+          "name": "build",
+          "type": "num",
+          "required": true,
+          "description": "客户端内部版本号"
+        },
+        {
+          "name": "mobi_app",
+          "type": "str",
+          "required": true,
+          "description": "android, iphone, ipad"
+        },
+        {
+          "name": "platform",
+          "type": "str",
+          "required": true,
+          "description": "android, ios"
+        },
+        {
+          "name": "height",
+          "type": "num",
+          "required": true,
+          "description": "屏幕高度"
+        },
+        {
+          "name": "width",
+          "type": "num",
+          "required": true,
+          "description": "屏幕宽度"
+        },
+        {
+          "name": "birth",
+          "type": "str",
+          "required": true,
+          "description": "生日日期(四位数，例 0101)"
+        }
+      ]
+    }
+  ]
+}

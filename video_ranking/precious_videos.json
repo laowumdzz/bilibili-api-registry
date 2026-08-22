@@ -1,0 +1,19 @@
+{
+  "category": "video_ranking",
+  "subtopic": "precious_videos",
+  "source": [
+    "docs/video_ranking/precious_videos.md"
+  ],
+  "generated_at": "2026-08-22T14:03:15+08:00",
+  "endpoints": [
+    {
+      "name": "获取入站必刷视频",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/web-interface/popular/precious",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video_ranking/precious_videos.md#获取入站必刷视频",
+      "params": []
+    }
+  ]
+}

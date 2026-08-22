@@ -1,0 +1,27 @@
+{
+  "category": "album",
+  "subtopic": "info",
+  "source": [
+    "docs/album/info.md"
+  ],
+  "generated_at": "2026-08-22T14:03:04+08:00",
+  "endpoints": [
+    {
+      "name": "获取相簿详细信息",
+      "method": "GET",
+      "url": "https://api.vc.bilibili.com/link_draw/v1/doc/detail",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/album/info.md#获取相簿详细信息",
+      "notes": "认证方式：Cookie（SESSDSTA）",
+      "params": [
+        {
+          "name": "doc_id",
+          "type": "num",
+          "required": true,
+          "description": "目标相簿id"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "category": "newbie_exam",
+  "subtopic": "action",
+  "source": [
+    "docs/newbie_exam/action.md"
+  ],
+  "generated_at": "2026-08-22T14:03:13+08:00",
+  "endpoints": [
+    {
+      "name": "提交基础题",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/answer/v4/base/check",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/newbie_exam/action.md#提交基础题",
+      "notes": "认证方式：APP或Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "question_id",
+          "type": "num",
+          "required": true,
+          "description": "题目id",
+          "note": "从[拉取基础题api](fetch.md#拉取基础题)获得"
+        },
+        {
+          "name": "ans_hash",
+          "type": "str",
+          "required": true,
+          "description": "选项hash",
+          "note": "从[拉取基础题api](fetch.md#拉取基础题)获得"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    },
+    {
+      "name": "提交附加题",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/answer/v4/base/check",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/newbie_exam/action.md#提交附加题",
+      "notes": "认证方式：APP或Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "question_id",
+          "type": "num",
+          "required": true,
+          "description": "题目id",
+          "note": "从[拉取基础题api](fetch.md#拉取基础题)获得"
+        },
+        {
+          "name": "ans_hash",
+          "type": "str",
+          "required": true,
+          "description": "选项hash",
+          "note": "从[拉取基础题api](fetch.md#拉取基础题)获得"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    },
+    {
+      "name": "提交自选题",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/answer/v4/pro/check",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/newbie_exam/action.md#提交自选题",
+      "notes": "认证方式：APP或Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "question_id",
+          "type": "num",
+          "required": true,
+          "description": "题目id",
+          "note": "从[拉取基础题api](fetch.md#拉取基础题)获得"
+        },
+        {
+          "name": "ans_hash",
+          "type": "str",
+          "required": true,
+          "description": "选项hash",
+          "note": "从[拉取基础题api](fetch.md#拉取基础题)获得"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    },
+    {
+      "name": "获取验证码",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/answer/v4/captcha",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/newbie_exam/action.md#获取验证码",
+      "notes": "认证方式：APP或Cookie（SESSDATA）",
+      "params": []
+    },
+    {
+      "name": "提交验证码",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/answer/v4/captcha/check",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/newbie_exam/action.md#提交验证码",
+      "notes": "认证方式：APP或Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "types",
+          "type": "array",
+          "required": false,
+          "description": "自选题分类(旧版)",
+          "note": "新版不需要此字段"
+        },
+        {
+          "name": "type",
+          "type": "str",
+          "required": false,
+          "description": "验证码类型"
+        },
+        {
+          "name": "bilibili_token",
+          "type": "str",
+          "required": false,
+          "description": ""
+        },
+        {
+          "name": "bilibili_code",
+          "type": "str",
+          "required": false,
+          "description": ""
+        },
+        {
+          "name": "geetest_challenge",
+          "type": "str",
+          "required": false,
+          "description": "极验key"
+        },
+        {
+          "name": "geetest_seccode",
+          "type": "str",
+          "required": false,
+          "description": "极验结果+\\",
+          "note": "非必要"
+        },
+        {
+          "name": "geetest_validate",
+          "type": "str",
+          "required": false,
+          "description": "极验结果"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token(位于cookie)"
+        }
+      ]
+    },
+    {
+      "name": "提交自选题分类",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/answer/v4/pro/type/check",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/newbie_exam/action.md#提交自选题分类",
+      "notes": "认证方式：APP或Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "types",
+          "type": "array",
+          "required": true,
+          "description": "自选题分类(新版)"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token(位于cookie)"
+        }
+      ]
+    },
+    {
+      "name": "提前交卷",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/answer/v4/submit",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/newbie_exam/action.md#提前交卷",
+      "notes": "认证方式：APP或Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token(位于cookie)"
+        }
+      ]
+    }
+  ]
+}

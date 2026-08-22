@@ -1,0 +1,161 @@
+{
+  "category": "live",
+  "subtopic": "silent_user_manage",
+  "source": [
+    "docs/live/silent_user_manage.md"
+  ],
+  "generated_at": "2026-08-22T14:03:12+08:00",
+  "endpoints": [
+    {
+      "name": "禁言观众",
+      "method": "POST",
+      "url": "https://api.live.bilibili.com/xlive/web-ucenter/v1/banned/AddSilentUser",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/silent_user_manage.md#禁言观众",
+      "notes": "认证方式：Cookie（SESSDATA）; 鉴权方式：Cookie中`bili_jct`的值正确并与`csrf`相同",
+      "params": [
+        {
+          "name": "room_id",
+          "type": "str",
+          "required": true,
+          "description": "直播间Id"
+        },
+        {
+          "name": "tuid",
+          "type": "str",
+          "required": true,
+          "description": "要禁言的uid"
+        },
+        {
+          "name": "msg",
+          "type": "str",
+          "required": false,
+          "description": "要禁言的弹幕内容"
+        },
+        {
+          "name": "mobile_app",
+          "type": "str",
+          "required": true,
+          "description": "web",
+          "note": "定值\"web\"即可"
+        },
+        {
+          "name": "hour",
+          "type": "num",
+          "required": true,
+          "description": "禁言时长",
+          "note": "-1为永久，0为本场直播"
+        },
+        {
+          "name": "csrf_token",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token",
+          "note": "cookie中的bili_jct字段"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token",
+          "note": "cookie中的bili_jct字段"
+        },
+        {
+          "name": "visit_id",
+          "type": "str",
+          "required": false,
+          "description": "不明"
+        }
+      ]
+    },
+    {
+      "name": "查询直播间禁言列表",
+      "method": "POST",
+      "url": "https://api.live.bilibili.com/xlive/web-ucenter/v1/banned/GetSilentUserList",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/silent_user_manage.md#查询直播间禁言列表",
+      "notes": "认证方式：Cookie（SESSDATA）; 鉴权方式：Cookie中`bili_jct`的值正确并与`csrf`相同",
+      "params": [
+        {
+          "name": "room_id",
+          "type": "str",
+          "required": true,
+          "description": "直播间Id"
+        },
+        {
+          "name": "ps",
+          "type": "str",
+          "required": true,
+          "description": "列表页码"
+        },
+        {
+          "name": "csrf_token",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token",
+          "note": "cookie中的bili_jct字段"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token",
+          "note": "cookie中的bili_jct字段"
+        },
+        {
+          "name": "visit_id",
+          "type": "str",
+          "required": false,
+          "description": "不明"
+        }
+      ]
+    },
+    {
+      "name": "解除禁言",
+      "method": "POST",
+      "url": "https://api.live.bilibili.com/banned_service/v1/Silent/del_room_block_user",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/silent_user_manage.md#解除禁言",
+      "notes": "认证方式：Cookie（SESSDATA）; 鉴权方式：Cookie中`bili_jct`的值正确并与`csrf`相同",
+      "params": [
+        {
+          "name": "roomid",
+          "type": "str",
+          "required": true,
+          "description": "直播间Id",
+          "note": "注意该接口名称没有“_”"
+        },
+        {
+          "name": "id",
+          "type": "str",
+          "required": true,
+          "description": "禁言记录Id",
+          "note": "GetSilentUserList 接口获取"
+        },
+        {
+          "name": "csrf_token",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token",
+          "note": "cookie中的bili_jct字段"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token",
+          "note": "cookie中的bili_jct字段"
+        },
+        {
+          "name": "visit_id",
+          "type": "str",
+          "required": false,
+          "description": "不明"
+        }
+      ]
+    }
+  ]
+}

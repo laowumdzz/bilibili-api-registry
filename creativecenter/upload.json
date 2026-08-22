@@ -1,0 +1,1083 @@
+{
+  "category": "creativecenter",
+  "subtopic": "upload",
+  "source": [
+    "docs/creativecenter/upload.md"
+  ],
+  "generated_at": "2026-08-22T14:03:07+08:00",
+  "endpoints": [
+    {
+      "name": "上传封面",
+      "method": "POST",
+      "url": "https://member.bilibili.com/x/vu/web/cover/up",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/creativecenter/upload.md#上传封面",
+      "notes": "认证方式：Cookie(SESSDATA)",
+      "params": [
+        {
+          "name": "ts",
+          "type": "num",
+          "required": false,
+          "description": "当前时间",
+          "note": "UNIX 毫秒时间戳"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token (位于 Cookie 中 bili_jct)"
+        },
+        {
+          "name": "cover",
+          "type": "unknown",
+          "required": true,
+          "description": "视频封面",
+          "note": "经过 base64 编码的图片数据"
+        }
+      ]
+    },
+    {
+      "name": "获取上传模板列表",
+      "method": "GET",
+      "url": "https://member.bilibili.com/x/vupre/web/tpls",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/creativecenter/upload.md#获取上传模板列表",
+      "notes": "认证方式：Cookie(SESSDATA)",
+      "params": [
+        {
+          "name": "t",
+          "type": "num",
+          "required": false,
+          "description": "当前时间",
+          "note": "UNIX 毫秒时间戳"
+        }
+      ]
+    },
+    {
+      "name": "编辑上传模板",
+      "method": "POST",
+      "url": "https://member.bilibili.com/x/vupre/web/tpl/update",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/creativecenter/upload.md#编辑上传模板",
+      "notes": "认证方式：Cookie(SESSDATA)",
+      "params": [
+        {
+          "name": "t",
+          "type": "num",
+          "required": false,
+          "description": "当前时间",
+          "note": "UNIX 毫秒时间戳"
+        },
+        {
+          "name": "tid",
+          "type": "num",
+          "required": true,
+          "description": "模板 ID"
+        },
+        {
+          "name": "name",
+          "type": "str",
+          "required": false,
+          "description": "模板名称"
+        },
+        {
+          "name": "title",
+          "type": "str",
+          "required": false,
+          "description": "标题"
+        },
+        {
+          "name": "keywords",
+          "type": "str",
+          "required": false,
+          "description": "标签",
+          "note": "多个标签用 `,` 分隔"
+        },
+        {
+          "name": "description",
+          "type": "str",
+          "required": false,
+          "description": "描述"
+        },
+        {
+          "name": "typeid",
+          "type": "num",
+          "required": false,
+          "description": "分区 ID"
+        },
+        {
+          "name": "arctype",
+          "type": "str",
+          "required": false,
+          "description": "版权类型",
+          "note": "\"Original\": 自制<br />\"Copy\": 转载"
+        },
+        {
+          "name": "is_default",
+          "type": "num",
+          "required": false,
+          "description": "是否默认",
+          "note": "0: 否<br />1: 是"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token (位于 Cookie 中 bili_jct)"
+        }
+      ]
+    },
+    {
+      "name": "查询话题",
+      "method": "GET",
+      "url": "https://member.bilibili.com/x/vupre/web/topic/type",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/creativecenter/upload.md#查询话题",
+      "notes": "认证方式：Cookie(SESSDATA)",
+      "params": [
+        {
+          "name": "type_id",
+          "type": "num",
+          "required": false,
+          "description": "分区 ID"
+        },
+        {
+          "name": "pn",
+          "type": "num",
+          "required": true,
+          "description": "页码",
+          "note": "从 0 开始"
+        },
+        {
+          "name": "ps",
+          "type": "num",
+          "required": true,
+          "description": "每页个数"
+        },
+        {
+          "name": "title",
+          "type": "str",
+          "required": false,
+          "description": "视频标题"
+        },
+        {
+          "name": "t",
+          "type": "num",
+          "required": false,
+          "description": "当前时间",
+          "note": "UNIX 毫秒时间戳"
+        }
+      ]
+    },
+    {
+      "name": "话题搜索",
+      "method": "GET",
+      "url": "https://member.bilibili.com/x/vupre/web/topic/search",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/creativecenter/upload.md#话题搜索",
+      "notes": "认证方式：Cookie(SESSDATA)",
+      "params": [
+        {
+          "name": "page_size",
+          "type": "num",
+          "required": false,
+          "description": "每页个数"
+        },
+        {
+          "name": "offset",
+          "type": "num",
+          "required": false,
+          "description": "个数偏移",
+          "note": "并非页数"
+        },
+        {
+          "name": "keywords",
+          "type": "str",
+          "required": false,
+          "description": "关键字"
+        },
+        {
+          "name": "t",
+          "type": "num",
+          "required": false,
+          "description": "当前时间",
+          "note": "UNIX 毫秒时间戳"
+        }
+      ]
+    },
+    {
+      "name": "标签可用性检查",
+      "method": "GET",
+      "url": "https://member.bilibili.com/x/vupre/web/topic/tag/check",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/creativecenter/upload.md#标签可用性检查",
+      "notes": "认证方式：Cookie(SESSDATA)",
+      "params": [
+        {
+          "name": "tag",
+          "type": "str",
+          "required": true,
+          "description": "需要检查的标签"
+        }
+      ]
+    },
+    {
+      "name": "获取简介相关信息",
+      "method": "GET",
+      "url": "https://member.bilibili.com/x/vupre/web/archive/desc/format",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/creativecenter/upload.md#获取简介相关信息",
+      "notes": "认证方式：Cookie(SESSDATA)",
+      "params": [
+        {
+          "name": "typeid",
+          "type": "num",
+          "required": true,
+          "description": "分区 ID"
+        },
+        {
+          "name": "copyright",
+          "type": "num",
+          "required": true,
+          "description": "版权类型",
+          "note": "1：自制<br/>2：转载"
+        },
+        {
+          "name": "t",
+          "type": "num",
+          "required": false,
+          "description": "当前时间",
+          "note": "UNIX 毫秒时间戳"
+        }
+      ]
+    },
+    {
+      "name": "获取上传线路",
+      "method": "GET",
+      "url": "https://member.bilibili.com/preupload?r=probe",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/creativecenter/upload.md#获取上传线路",
+      "notes": "认证方式：无",
+      "params": []
+    },
+    {
+      "name": "预测稿件类型",
+      "method": "POST",
+      "url": "https://member.bilibili.com/x/vupre/web/archive/types/predict",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/creativecenter/upload.md#预测稿件类型",
+      "notes": "认证方式: Cookie(SESSDATA)",
+      "params": [
+        {
+          "name": "ts",
+          "type": "num",
+          "required": false,
+          "description": "当前时间",
+          "note": "UNIX 毫秒时间戳"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token (位于 Cookie 中 bili_jct)"
+        },
+        {
+          "name": "filename",
+          "type": "str",
+          "required": true,
+          "description": "视频文件名",
+          "note": "从视频上传接口获取, 无后缀名, 可为空"
+        },
+        {
+          "name": "title",
+          "type": "str",
+          "required": false,
+          "description": "视频标题"
+        },
+        {
+          "name": "upload_id",
+          "type": "str",
+          "required": false,
+          "description": "上传 ID",
+          "note": "如 `616368979_1723455540876_8794`"
+        }
+      ]
+    },
+    {
+      "name": "预测稿件标签",
+      "method": "GET",
+      "url": "https://member.bilibili.com/x/vupre/web/tag/recommend",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/creativecenter/upload.md#预测稿件标签",
+      "notes": "认证方式: Cookie(SESSDATA)",
+      "params": [
+        {
+          "name": "upload_id",
+          "type": "str",
+          "required": false,
+          "description": "同 [预测稿件类型](#预测稿件类型) 的 `upload_id`"
+        },
+        {
+          "name": "subtype_id",
+          "type": "num",
+          "required": false,
+          "description": "子分区 ID"
+        },
+        {
+          "name": "title",
+          "type": "str",
+          "required": false,
+          "description": "视频标题"
+        },
+        {
+          "name": "filename",
+          "type": "str",
+          "required": false,
+          "description": "同 [预测稿件类型](#预测稿件类型) 的 `filename`"
+        },
+        {
+          "name": "description",
+          "type": "str",
+          "required": false,
+          "description": "视频简介"
+        },
+        {
+          "name": "cover_url",
+          "type": "str",
+          "required": false,
+          "description": "视频封面 URL",
+          "note": "不含 `https:` 或 `http:` 字串"
+        },
+        {
+          "name": "t",
+          "type": "num",
+          "required": false,
+          "description": "当前 UNIX 毫秒时间戳"
+        }
+      ]
+    },
+    {
+      "name": "投递视频稿件（Web）",
+      "method": "POST",
+      "url": "https://member.bilibili.com/x/vu/web/add/v3",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/creativecenter/upload.md#投递视频稿件（Web）",
+      "notes": "认证方式：Cookie(SESSDATA)",
+      "params": [
+        {
+          "name": "ts",
+          "type": "num",
+          "required": false,
+          "description": "当前时间",
+          "note": "UNIX 毫秒时间戳"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token (位于 Cookie 中 bili_jct)"
+        },
+        {
+          "name": "videos",
+          "type": "array",
+          "required": true,
+          "description": "视频信息",
+          "note": "若为分 P 视频, 请注意数组元素顺序"
+        },
+        {
+          "name": "cover",
+          "type": "str",
+          "required": false,
+          "description": "视频封面 URL",
+          "note": "如果不传会自动取封面，参见[上传视频封面](#上传视频封面)"
+        },
+        {
+          "name": "cover43",
+          "type": "str",
+          "required": false,
+          "description": "视频封面 URL (比例为 4:3)",
+          "note": "可为空"
+        },
+        {
+          "name": "title",
+          "type": "str",
+          "required": true,
+          "description": "视频标题",
+          "note": "最多 80 字"
+        },
+        {
+          "name": "copyright",
+          "type": "num",
+          "required": true,
+          "description": "1: 自制<br />2: 转载"
+        },
+        {
+          "name": "tid",
+          "type": "num",
+          "required": true,
+          "description": "分区 ID",
+          "note": "Web端此参数已无法手动设置，参数值为从[预测稿件类型](#预测稿件类型)中获取第一个固定id"
+        },
+        {
+          "name": "human_type2",
+          "type": "num",
+          "required": false,
+          "description": "新分区ID",
+          "note": "从 [新分区ID](#获取新分区ID) 获取"
+        },
+        {
+          "name": "tag",
+          "type": "str",
+          "required": true,
+          "description": "视频标签",
+          "note": "多个标签用 `,` 分隔, 最多 10 个"
+        },
+        {
+          "name": "desc_format_id",
+          "type": "num",
+          "required": true,
+          "description": "简介格式 ID?",
+          "note": "9999: 纯文本"
+        },
+        {
+          "name": "desc",
+          "type": "str",
+          "required": false,
+          "description": "视频简介",
+          "note": "最多 2000 字"
+        },
+        {
+          "name": "desc_v2",
+          "type": "str",
+          "required": false,
+          "description": "视频简介额外信息",
+          "note": "比如有艾特操作时传递，见备注"
+        },
+        {
+          "name": "recreate",
+          "type": "num",
+          "required": true,
+          "description": "是否允许二创",
+          "note": "-1: 允许(默认)<br />1: 不允许"
+        },
+        {
+          "name": "dynamic",
+          "type": "str",
+          "required": true,
+          "description": "粉丝动态"
+        },
+        {
+          "name": "interactive",
+          "type": "num",
+          "required": true,
+          "description": "互动视频?",
+          "note": "0: 否"
+        },
+        {
+          "name": "act_reserve_create",
+          "type": "num",
+          "required": true,
+          "description": "活动预约?",
+          "note": "0: 否"
+        },
+        {
+          "name": "no_disturbance",
+          "type": "num",
+          "required": true,
+          "description": "是否推送到动态",
+          "note": "0：不推送，1：推送"
+        },
+        {
+          "name": "no_reprint",
+          "type": "num",
+          "required": true,
+          "description": "是否允许转载",
+          "note": "1: 允许<br />0: 不允许"
+        },
+        {
+          "name": "subtitle",
+          "type": "object",
+          "required": true,
+          "description": "字幕信息"
+        },
+        {
+          "name": "dolby",
+          "type": "num",
+          "required": true,
+          "description": "杜比音效",
+          "note": "0: 否(默认)<br />1: 是"
+        },
+        {
+          "name": "lossless_music",
+          "type": "num",
+          "required": true,
+          "description": "无损音乐",
+          "note": "0: 否(默认)<br />1: 是"
+        },
+        {
+          "name": "up_selection_reply",
+          "type": "bool",
+          "required": true,
+          "description": "精选评论"
+        },
+        {
+          "name": "up_close_reply",
+          "type": "bool",
+          "required": true,
+          "description": "关闭评论"
+        },
+        {
+          "name": "up_close_danmu",
+          "type": "bool",
+          "required": true,
+          "description": "关闭弹幕"
+        },
+        {
+          "name": "web_os",
+          "type": "num",
+          "required": true,
+          "description": "平台类型?",
+          "note": "3"
+        },
+        {
+          "name": "is_only_self",
+          "type": "unknown",
+          "required": false,
+          "description": "非必要"
+        },
+        {
+          "name": "topic_id",
+          "type": "unknown",
+          "required": false,
+          "description": "非必要"
+        },
+        {
+          "name": "mission_id",
+          "type": "unknown",
+          "required": false,
+          "description": "非必要"
+        },
+        {
+          "name": "is_360",
+          "type": "num",
+          "required": false,
+          "description": "是否全景",
+          "note": "-1：非全景<br/>1：全景"
+        },
+        {
+          "name": "neutral_mark",
+          "type": "str",
+          "required": false,
+          "description": "创作者声明"
+        },
+        {
+          "name": "filename",
+          "type": "str",
+          "required": true,
+          "description": "视频文件名",
+          "note": "从视频上传接口获取, 无后缀名"
+        },
+        {
+          "name": "title",
+          "type": "str",
+          "required": true,
+          "description": "分 P 标题"
+        },
+        {
+          "name": "desc",
+          "type": "str",
+          "required": true,
+          "description": "分 P 简介"
+        },
+        {
+          "name": "cid",
+          "type": "num",
+          "required": true,
+          "description": "分 P cid",
+          "note": "从视频上传接口获取, 即 `biz_id`"
+        },
+        {
+          "name": "open",
+          "type": "num",
+          "required": true,
+          "description": "是否启用字幕投稿",
+          "note": "0: 启用(默认)<br />1: 不启用"
+        },
+        {
+          "name": "lan",
+          "type": "str",
+          "required": true,
+          "description": "字幕投稿语言",
+          "note": "可为空"
+        }
+      ]
+    },
+    {
+      "name": "编辑视频稿件（Web）",
+      "method": "POST",
+      "url": "https://member.bilibili.com/x/vu/web/edit",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/creativecenter/upload.md#编辑视频稿件（Web）",
+      "notes": "认证方式：Cookie(SESSDATA)",
+      "params": [
+        {
+          "name": "t",
+          "type": "num",
+          "required": false,
+          "description": "当前时间",
+          "note": "UNIX 毫秒时间戳"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token (位于 Cookie 中 bili_jct)"
+        },
+        {
+          "name": "aid",
+          "type": "num",
+          "required": true,
+          "description": "视频 ID"
+        },
+        {
+          "name": "videos",
+          "type": "array",
+          "required": true,
+          "description": "视频信息",
+          "note": "若为分 P 视频, 请注意数组元素顺序"
+        },
+        {
+          "name": "title",
+          "type": "str",
+          "required": true,
+          "description": "视频标题",
+          "note": "最多 80 字"
+        },
+        {
+          "name": "cover",
+          "type": "str",
+          "required": false,
+          "description": "视频封面 URL",
+          "note": "如果不传会自动取封面，参见[上传视频封面](#上传视频封面)"
+        },
+        {
+          "name": "cover43",
+          "type": "str",
+          "required": false,
+          "description": "视频封面 URL (比例为 4:3)",
+          "note": "可为空"
+        },
+        {
+          "name": "copyright",
+          "type": "num",
+          "required": true,
+          "description": "1: 自制<br />2: 转载"
+        },
+        {
+          "name": "tid",
+          "type": "num",
+          "required": true,
+          "description": "分区 ID"
+        },
+        {
+          "name": "tag",
+          "type": "str",
+          "required": true,
+          "description": "视频标签",
+          "note": "多个标签用 `,` 分隔, 最多 10 个"
+        },
+        {
+          "name": "desc_format_id",
+          "type": "num",
+          "required": true,
+          "description": "简介格式 ID?",
+          "note": "9999: 纯文本"
+        },
+        {
+          "name": "desc",
+          "type": "str",
+          "required": false,
+          "description": "视频简介",
+          "note": "最多 2000 字"
+        },
+        {
+          "name": "desc_v2",
+          "type": "str",
+          "required": false,
+          "description": "视频简介额外信息",
+          "note": "比如有艾特操作时传递，见上传视频"
+        },
+        {
+          "name": "recreate",
+          "type": "num",
+          "required": true,
+          "description": "是否允许二创",
+          "note": "-1: 允许(默认)<br />1: 不允许"
+        },
+        {
+          "name": "dynamic",
+          "type": "str",
+          "required": true,
+          "description": "粉丝动态"
+        },
+        {
+          "name": "interactive",
+          "type": "num",
+          "required": true,
+          "description": "互动视频?",
+          "note": "0: 否"
+        },
+        {
+          "name": "act_reserve_create",
+          "type": "num",
+          "required": true,
+          "description": "活动预约?",
+          "note": "0: 否"
+        },
+        {
+          "name": "no_disturbance",
+          "type": "num",
+          "required": true,
+          "description": "是否推送到动态",
+          "note": "0：不推送<br />1：推送"
+        },
+        {
+          "name": "no_reprint",
+          "type": "num",
+          "required": true,
+          "description": "是否允许转载",
+          "note": "1: 允许<br />0: 不允许"
+        },
+        {
+          "name": "subtitle",
+          "type": "object",
+          "required": true,
+          "description": "字幕信息"
+        },
+        {
+          "name": "web_os",
+          "type": "num",
+          "required": true,
+          "description": "操作系统",
+          "note": "1: Web"
+        },
+        {
+          "name": "mission_id",
+          "type": "num",
+          "required": false,
+          "description": "任务 ID",
+          "note": "0: 无"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token (位于 Cookie 中 bili_jct)"
+        },
+        {
+          "name": "new_web_edit",
+          "type": "num",
+          "required": false,
+          "description": "未知",
+          "note": "未知"
+        },
+        {
+          "name": "is_360",
+          "type": "num",
+          "required": false,
+          "description": "是否全景",
+          "note": "-1：非全景<br/>1：全景"
+        },
+        {
+          "name": "is_only_self",
+          "type": "unknown",
+          "required": false,
+          "description": "非必要"
+        }
+      ]
+    },
+    {
+      "name": "获取新分区ID",
+      "method": "GET",
+      "url": "https://member.bilibili.com/x/vupre/web/archive/human/type2/list",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/creativecenter/upload.md#获取新分区ID",
+      "notes": "认证方式：Cookie(SESSDATA)",
+      "params": [
+        {
+          "name": "t",
+          "type": "num",
+          "required": false,
+          "description": "当前时间",
+          "note": "UNIX 毫秒时间戳"
+        },
+        {
+          "name": "id",
+          "type": "num",
+          "required": false,
+          "description": "分区ID"
+        },
+        {
+          "name": "name",
+          "type": "str",
+          "required": false,
+          "description": "分区名"
+        }
+      ]
+    },
+    {
+      "name": "上传接口",
+      "method": "GET",
+      "url": "https://member.bilibili.com/preupload",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/creativecenter/upload.md#上传接口",
+      "notes": "认证方式：Cookie(SESSDATA); 认证方式：请求头 `X-Upos-Auth` 为上一接口得到的 `auth`; 认证方式：请求头 `X-Upos-Auth` 为上上一接口得到的 `auth`; 认证方式：请求头 `X-Upos-Auth` 为上上上一接口得到的 `auth`; 认证方式：请求头 `X-Upos-Auth` 为上上上上一接口得到的 `auth`",
+      "params": [
+        {
+          "name": "name",
+          "type": "str",
+          "required": true,
+          "description": "文件名",
+          "note": "会影响返回的上传地址"
+        },
+        {
+          "name": "r",
+          "type": "str",
+          "required": true,
+          "description": "上传区域?",
+          "note": "upos"
+        },
+        {
+          "name": "profile",
+          "type": "str",
+          "required": true,
+          "description": "上传配置?",
+          "note": "普通视频: ugcfx/bup<br />提交反馈: feedback/bup"
+        },
+        {
+          "name": "probe_version",
+          "type": "num",
+          "required": false,
+          "description": "上传版本?",
+          "note": "20221109"
+        },
+        {
+          "name": "upcdn",
+          "type": "str",
+          "required": false,
+          "description": "上传 CDN?",
+          "note": "txa"
+        },
+        {
+          "name": "zone",
+          "type": "str",
+          "required": false,
+          "description": "上传区域?",
+          "note": "cs"
+        },
+        {
+          "name": "ssl",
+          "type": "num",
+          "required": false,
+          "description": "是否使用 SSL?",
+          "note": "0"
+        },
+        {
+          "name": "version",
+          "type": "str",
+          "required": false,
+          "description": "上传版本?",
+          "note": "2.14.0.0"
+        },
+        {
+          "name": "build",
+          "type": "str",
+          "required": false,
+          "description": "上传版本?",
+          "note": "2140000"
+        },
+        {
+          "name": "size",
+          "type": "num",
+          "required": false,
+          "description": "文件大小",
+          "note": "视频文件大小, 单位 字节"
+        },
+        {
+          "name": "webVersion",
+          "type": "str",
+          "required": false,
+          "description": "上传版本?",
+          "note": "2.13.0"
+        },
+        {
+          "name": "uploads",
+          "type": "str",
+          "required": true,
+          "description": "留空",
+          "note": "留空"
+        },
+        {
+          "name": "output",
+          "type": "str",
+          "required": false,
+          "description": "输出格式",
+          "note": "默认为 json(推荐), 留空为 xml"
+        },
+        {
+          "name": "profile",
+          "type": "str",
+          "required": true,
+          "description": "上传配置?",
+          "note": "与上一个接口保持相同"
+        },
+        {
+          "name": "filesize",
+          "type": "num",
+          "required": true,
+          "description": "文件大小",
+          "note": "视频文件大小, 单位 字节<br />feedback/bup 不必要"
+        },
+        {
+          "name": "partsize",
+          "type": "num",
+          "required": true,
+          "description": "分块大小",
+          "note": "上一个接口返回, 且后面要用<br />feedback/bup 不必要"
+        },
+        {
+          "name": "biz_id",
+          "type": "num",
+          "required": true,
+          "description": "业务 ID?",
+          "note": "上一个接口返回, 且后面要用<br />feedback/bup 不必要"
+        },
+        {
+          "name": "partNumber",
+          "type": "num",
+          "required": true,
+          "description": "分块序号",
+          "note": "从 1 开始"
+        },
+        {
+          "name": "uploadId",
+          "type": "str",
+          "required": true,
+          "description": "上传 ID",
+          "note": "上一个接口返回"
+        },
+        {
+          "name": "chunk",
+          "type": "num",
+          "required": true,
+          "description": "分块序号",
+          "note": "从 0 开始"
+        },
+        {
+          "name": "chunks",
+          "type": "num",
+          "required": true,
+          "description": "分块总数",
+          "note": "自行计算: 文件大小除以分块大小并向上取整"
+        },
+        {
+          "name": "size",
+          "type": "num",
+          "required": true,
+          "description": "该分块大小",
+          "note": "该实际上传字节数"
+        },
+        {
+          "name": "start",
+          "type": "num",
+          "required": true,
+          "description": "该分块开始位置",
+          "note": "已实际上传字节数"
+        },
+        {
+          "name": "end",
+          "type": "num",
+          "required": true,
+          "description": "该分块结束位置",
+          "note": "该分块上传结束后实际上传总字节数"
+        },
+        {
+          "name": "total",
+          "type": "num",
+          "required": true,
+          "description": "总大小",
+          "note": "视频文件大小, 单位 字节"
+        },
+        {
+          "name": "output",
+          "type": "str",
+          "required": false,
+          "description": "输出格式",
+          "note": "默认为 json(推荐), 留空为 xml"
+        },
+        {
+          "name": "name",
+          "type": "str",
+          "required": true,
+          "description": "文件名",
+          "note": "视频文件名"
+        },
+        {
+          "name": "profile",
+          "type": "str",
+          "required": true,
+          "description": "上传配置?",
+          "note": "与上一个接口相同, 普通视频: ugcfx/bup"
+        },
+        {
+          "name": "uploadId",
+          "type": "str",
+          "required": true,
+          "description": "上传 ID",
+          "note": "与上一个接口相同"
+        },
+        {
+          "name": "biz_id",
+          "type": "num",
+          "required": true,
+          "description": "业务 ID?",
+          "note": "与上上一个接口相同"
+        },
+        {
+          "name": "parts",
+          "type": "array",
+          "required": true,
+          "description": "各分块信息",
+          "note": "按实际上传顺序而不是分块序号顺序"
+        },
+        {
+          "name": "partNumber",
+          "type": "num",
+          "required": true,
+          "description": "分块序号",
+          "note": "从 1 开始"
+        },
+        {
+          "name": "eTag",
+          "type": "str",
+          "required": true,
+          "description": "`etag`"
+        }
+      ]
+    }
+  ]
+}

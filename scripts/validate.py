@@ -15,7 +15,11 @@ for f in sorted(glob.glob(sys.argv[1] if len(sys.argv) > 1 else '*/*.json')):
             if not ep.get(k):
                 issues.append(f"{f}: {ep.get('name','?')} missing/empty {k}")
                 continue
-        if not ep['url'].startswith(('http', 'ws')):
+        if ep['endpoint_type'] == 'grpc':
+            import re as _re
+            if not _re.match(r'^[A-Za-z0-9_.]+/[A-Za-z0-9_]+$', ep['url']):
+                issues.append('%s: %s bad grpc url %s' % (f, ep['name'], ep['url'][:50]))
+        elif not ep['url'].startswith(('http', 'ws')):
             issues.append(f"{f}: {ep['name']} bad url {ep['url'][:50]}")
         for p in ep.get('params', []):
             if p['type'] == 'unknown':

@@ -1,0 +1,33 @@
+{
+  "category": "danmaku",
+  "subtopic": "thumbup",
+  "source": [
+    "docs/danmaku/thumbup.md"
+  ],
+  "generated_at": "2026-08-22T14:03:08+08:00",
+  "endpoints": [
+    {
+      "name": "查询指定dmid的点赞数",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/v2/dm/thumbup/stats",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/danmaku/thumbup.md#查询指定dmid的点赞数",
+      "params": [
+        {
+          "name": "oid",
+          "type": "num",
+          "required": true,
+          "description": "视频 cid"
+        },
+        {
+          "name": "ids",
+          "type": "array",
+          "required": true,
+          "description": "欲查询的弹幕 dmid",
+          "note": "多个 id 之间用`,`分隔"
+        }
+      ]
+    }
+  ]
+}

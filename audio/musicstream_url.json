@@ -1,0 +1,88 @@
+{
+  "category": "audio",
+  "subtopic": "musicstream_url",
+  "source": [
+    "docs/audio/musicstream_url.md"
+  ],
+  "generated_at": "2026-08-22T14:03:05+08:00",
+  "endpoints": [
+    {
+      "name": "获取音频流URL(web端)",
+      "method": "GET",
+      "url": "https://www.bilibili.com/audio/music-service-c/web/url",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/audio/musicstream_url.md#获取音频流URL(web端)",
+      "params": [
+        {
+          "name": "sid",
+          "type": "num",
+          "required": true,
+          "description": "音频auid"
+        },
+        {
+          "name": "quality",
+          "type": "num",
+          "required": false,
+          "description": "2"
+        },
+        {
+          "name": "privilege",
+          "type": "num",
+          "required": false,
+          "description": "2"
+        }
+      ]
+    },
+    {
+      "name": "获取音频流URL（可获取付费音频）",
+      "method": "GET",
+      "url": "https://api.bilibili.com/audio/music-service-c/url",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/audio/musicstream_url.md#获取音频流URL（可获取付费音频）",
+      "notes": "认证方式：APP或Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP登录Token"
+        },
+        {
+          "name": "songid",
+          "type": "num",
+          "required": true,
+          "description": "音频auid"
+        },
+        {
+          "name": "quality",
+          "type": "num",
+          "required": true,
+          "description": "音质代码",
+          "note": "**详情见上表**"
+        },
+        {
+          "name": "privilege",
+          "type": "num",
+          "required": true,
+          "description": "必须为`2`"
+        },
+        {
+          "name": "mid",
+          "type": "num",
+          "required": true,
+          "description": "当前用户mid",
+          "note": "可为任意值"
+        },
+        {
+          "name": "platform",
+          "type": "str",
+          "required": true,
+          "description": "平台标识",
+          "note": "可为任意值"
+        }
+      ]
+    }
+  ]
+}

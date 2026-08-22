@@ -1,0 +1,95 @@
+{
+  "category": "audio",
+  "subtopic": "music_list",
+  "source": [
+    "docs/audio/music_list.md"
+  ],
+  "generated_at": "2026-08-22T14:03:05+08:00",
+  "endpoints": [
+    {
+      "name": "查询自己创建的歌单",
+      "method": "GET",
+      "url": "https://www.bilibili.com/audio/music-service-c/web/collections/list",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/audio/music_list.md#查询自己创建的歌单",
+      "notes": "认证方式：Cookie（SESSDATA）; 鉴权方式：Cookie中`DedeUserID`存在且不为0",
+      "params": [
+        {
+          "name": "pn",
+          "type": "num",
+          "required": true,
+          "description": "页码"
+        },
+        {
+          "name": "ps",
+          "type": "num",
+          "required": true,
+          "description": "每页项数"
+        }
+      ]
+    },
+    {
+      "name": "查询音频收藏夹（默认歌单）信息",
+      "method": "GET",
+      "url": "https://www.bilibili.com/audio/music-service-c/web/collections/info",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/audio/music_list.md#查询音频收藏夹（默认歌单）信息",
+      "notes": "认证方式：Cookie（SESSDATA）; 鉴权方式：Cookie中`DedeUserID`存在且不为0",
+      "params": [
+        {
+          "name": "sid",
+          "type": "num",
+          "required": true,
+          "description": "音频收藏夹mlid",
+          "note": "必须为默认收藏夹mlid"
+        }
+      ]
+    },
+    {
+      "name": "查询热门歌单",
+      "method": "GET",
+      "url": "https://www.bilibili.com/audio/music-service-c/web/menu/hit",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/audio/music_list.md#查询热门歌单",
+      "params": [
+        {
+          "name": "pn",
+          "type": "num",
+          "required": true,
+          "description": "页码"
+        },
+        {
+          "name": "ps",
+          "type": "num",
+          "required": true,
+          "description": "每页项数"
+        }
+      ]
+    },
+    {
+      "name": "查询热门榜单",
+      "method": "GET",
+      "url": "https://www.bilibili.com/audio/music-service-c/web/menu/rank",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/audio/music_list.md#查询热门榜单",
+      "params": [
+        {
+          "name": "pn",
+          "type": "num",
+          "required": true,
+          "description": "页码"
+        },
+        {
+          "name": "ps",
+          "type": "num",
+          "required": true,
+          "description": "每页项数"
+        }
+      ]
+    }
+  ]
+}

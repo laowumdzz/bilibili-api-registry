@@ -1,0 +1,97 @@
+{
+  "category": "live",
+  "subtopic": "guard",
+  "source": [
+    "docs/live/guard.md"
+  ],
+  "generated_at": "2026-08-22T14:03:11+08:00",
+  "endpoints": [
+    {
+      "name": "查询大航海成员",
+      "method": "GET",
+      "url": "https://api.live.bilibili.com/xlive/app-room/v2/guardTab/topListNew",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/guard.md#查询大航海成员",
+      "notes": "认证方式：无（无需Cookie）",
+      "params": [
+        {
+          "name": "roomid",
+          "type": "num",
+          "required": true,
+          "description": "直播间号"
+        },
+        {
+          "name": "page",
+          "type": "num",
+          "required": true,
+          "description": "页数"
+        },
+        {
+          "name": "ruid",
+          "type": "num",
+          "required": true,
+          "description": "主播id"
+        },
+        {
+          "name": "page_size",
+          "type": "num",
+          "required": false,
+          "description": "页大小",
+          "note": "默认20，最大30，若超过则作为10处理"
+        },
+        {
+          "name": "typ",
+          "type": "num",
+          "required": false,
+          "description": "排序方式",
+          "note": "typ=3,4,5分别为按周/月/总航海亲密度排序"
+        }
+      ]
+    },
+    {
+      "name": "查询粉丝团成员",
+      "method": "GET",
+      "url": "https://api.live.bilibili.com/xlive/general-interface/v1/rank/getFansMembersRank",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/guard.md#查询粉丝团成员",
+      "notes": "认证方式：无（无需Cookie）",
+      "params": [
+        {
+          "name": "page",
+          "type": "num",
+          "required": true,
+          "description": "页数"
+        },
+        {
+          "name": "ruid",
+          "type": "num",
+          "required": true,
+          "description": "主播id"
+        },
+        {
+          "name": "page_size",
+          "type": "num",
+          "required": true,
+          "description": "每页返回的数量",
+          "note": "最大30，若超过则作为10处理"
+        },
+        {
+          "name": "rank_type",
+          "type": "num",
+          "required": false,
+          "description": "排序方式",
+          "note": "1：按照粉丝牌还亮着的粉丝团成员的亲密度排序<br> 2：按照**所有**没上过舰的粉丝团成员的亲密度排序"
+        },
+        {
+          "name": "ts",
+          "type": "num",
+          "required": true,
+          "description": "13位时间戳",
+          "note": "该值>=1000即可"
+        }
+      ]
+    }
+  ]
+}

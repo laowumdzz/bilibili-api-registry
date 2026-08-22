@@ -31,3 +31,20 @@
 
 - `video/attribute_data.md` — attribute 位标志枚举
 - `video/video_zone.md` / `video_zone_v2.md` — 分区枚举
+
+## gRPC
+
+`grpc/` 目录由 `scripts/extract_grpc.py` 生成，按 grpc package 分文件（48 包 320 rpc）。
+条目字段差异：`url` 为 `Service/Method`，附 `grpc_package`/`request_type`/`response_type`。
+gRPC 主机：`grpc.biliapi.net`（原生）/ `app.bilibili.com`（failover），鉴权 `authorization: identify_v1 {access_key}`。
+
+## 跳过的纯说明文档
+
+- `misc/sign/APPKey.md`、`APP.md`、`wbi.md` — 签名算法说明，非接口
+- `video/attribute_data.md`、`video_zone*.md` — 枚举表
+
+## 统计
+
+- REST/WS: ~594 endpoints（36 类别目录）
+- gRPC: 320 rpc（48 packages）
+- method=OTHER 的条目均为网页地址（直播剪辑页等）或未标注方式的旧接口，属源文档语义

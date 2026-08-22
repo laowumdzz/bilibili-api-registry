@@ -1,0 +1,71 @@
+{
+  "category": "dynamic",
+  "subtopic": "basicInfo",
+  "source": [
+    "docs/dynamic/basicInfo.md"
+  ],
+  "generated_at": "2026-08-22T14:03:08+08:00",
+  "endpoints": [
+    {
+      "name": "动态转发列表",
+      "method": "GET",
+      "url": "https://api.vc.bilibili.com/dynamic_repost/v1/dynamic_repost/repost_detail",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/dynamic/basicInfo.md#动态转发列表",
+      "params": [
+        {
+          "name": "dynamic_id",
+          "type": "unknown",
+          "required": true,
+          "description": "动态id"
+        },
+        {
+          "name": "offset",
+          "type": "unknown",
+          "required": false,
+          "description": "-"
+        }
+      ]
+    },
+    {
+      "name": "动态点赞列表",
+      "method": "GET",
+      "url": "https://api.vc.bilibili.com/dynamic_like/v1/dynamic_like/spec_item_likes",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/dynamic/basicInfo.md#动态点赞列表",
+      "params": [
+        {
+          "name": "dynamic_id",
+          "type": "unknown",
+          "required": false,
+          "description": "动态id"
+        },
+        {
+          "name": "pn",
+          "type": "unknown",
+          "required": false,
+          "description": "页码"
+        },
+        {
+          "name": "ps",
+          "type": "unknown",
+          "required": false,
+          "description": "每页数量",
+          "note": "该值不得大于20"
+        }
+      ]
+    },
+    {
+      "name": "获取草稿列表",
+      "method": "GET",
+      "url": "https://api.vc.bilibili.com/dynamic_draft/v1/dynamic_draft/get_drafts",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/dynamic/basicInfo.md#获取草稿列表",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": []
+    }
+  ]
+}

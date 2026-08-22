@@ -1,0 +1,48 @@
+{
+  "category": "album",
+  "subtopic": "activity_list",
+  "source": [
+    "docs/album/activity_list.md"
+  ],
+  "generated_at": "2026-08-22T14:03:04+08:00",
+  "endpoints": [
+    {
+      "name": "获取相簿热门活动列表",
+      "method": "GET",
+      "url": "https://api.vc.bilibili.com/photo_activity/v2/Activity/list",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/album/activity_list.md#获取相簿热门活动列表",
+      "params": [
+        {
+          "name": "type",
+          "type": "num",
+          "required": false,
+          "description": "活动类型",
+          "note": "0：全部<br/>1：展示类<br/>2：比赛类"
+        },
+        {
+          "name": "biz",
+          "type": "num",
+          "required": false,
+          "description": "分区",
+          "note": "0：全部<br />1：画友<br/>2：摄影<br />默认为0"
+        },
+        {
+          "name": "page_num",
+          "type": "num",
+          "required": false,
+          "description": "页码",
+          "note": "默认为4"
+        },
+        {
+          "name": "page_size",
+          "type": "num",
+          "required": false,
+          "description": "每页项数",
+          "note": "默认为0"
+        }
+      ]
+    }
+  ]
+}

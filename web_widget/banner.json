@@ -1,0 +1,20 @@
+{
+  "category": "web_widget",
+  "subtopic": "banner",
+  "source": [
+    "docs/web_widget/banner.md"
+  ],
+  "generated_at": "2026-08-22T14:03:16+08:00",
+  "endpoints": [
+    {
+      "name": "获取各分区的轮播图_web端",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/web-show/region/banner",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/web_widget/banner.md#获取各分区的轮播图_web端",
+      "notes": "鉴权方式：Wbi 签名 (可选)",
+      "params": []
+    }
+  ]
+}

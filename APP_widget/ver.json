@@ -1,0 +1,186 @@
+{
+  "category": "APP_widget",
+  "subtopic": "ver",
+  "source": [
+    "docs/APP_widget/ver.md"
+  ],
+  "generated_at": "2026-08-22T14:03:05+08:00",
+  "endpoints": [
+    {
+      "name": "获取版本信息",
+      "method": "GET",
+      "url": "https://app.bilibili.com/x/v2/version",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/APP_widget/ver.md#获取版本信息",
+      "params": [
+        {
+          "name": "mobi_app",
+          "type": "str",
+          "required": false,
+          "description": "目标客户端类型",
+          "note": "留空为最新有更新的平台<br />android: Android 版<br />iphone: iPhone 版<br />ipad: iPad HD 版<br />win: UWP 版<br />android_tv_yst: TV 版<br />android_car: 车机版<br />pc_client: PC 客户端"
+        }
+      ]
+    },
+    {
+      "name": "版本升级",
+      "method": "GET",
+      "url": "https://app.bilibili.com/x/v2/version/fawkes/upgrade",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/APP_widget/ver.md#版本升级",
+      "notes": "鉴权方式（非必须）：[APP API 签名与鉴权](../misc/sign/APP.md)",
+      "params": [
+        {
+          "name": "abi",
+          "type": "str",
+          "required": false,
+          "description": "设备 CPU ABI",
+          "note": "如 `arm64-v8a`"
+        },
+        {
+          "name": "appid",
+          "type": "str",
+          "required": false,
+          "description": "客户端类型",
+          "note": "如 `tv.danmaku.bili`"
+        },
+        {
+          "name": "brand",
+          "type": "str",
+          "required": false,
+          "description": "设备品牌",
+          "note": "如 `google`"
+        },
+        {
+          "name": "build",
+          "type": "num",
+          "required": true,
+          "description": "当前 APP 版本号",
+          "note": "如 `8000200`"
+        },
+        {
+          "name": "channel",
+          "type": "str",
+          "required": true,
+          "description": "APP 分发渠道",
+          "note": "如 `master`"
+        },
+        {
+          "name": "deviceid",
+          "type": "str",
+          "required": false,
+          "description": "设备唯一 ID",
+          "note": "即 XU-Prefixed BUVID，见 [device_identity](../misc/device_identity.md)"
+        },
+        {
+          "name": "env",
+          "type": "str",
+          "required": false,
+          "description": "APP 分发环境",
+          "note": "默认 `prod`"
+        },
+        {
+          "name": "iv",
+          "type": "num",
+          "required": false,
+          "description": "当前 APP innerVer",
+          "note": "如 `8000210`"
+        },
+        {
+          "name": "mobi_app",
+          "type": "str",
+          "required": true,
+          "description": "APP mobi_app",
+          "note": "如 `android`"
+        },
+        {
+          "name": "model",
+          "type": "str",
+          "required": false,
+          "description": "设备型号",
+          "note": "如 `Pixel 2 XL`"
+        },
+        {
+          "name": "nt",
+          "type": "str",
+          "required": true,
+          "description": "-",
+          "note": "默认 `1`"
+        },
+        {
+          "name": "ov",
+          "type": "str",
+          "required": true,
+          "description": "设备 OS 版本",
+          "note": "安卓即 API Level，如 Android 11 为 `30`"
+        },
+        {
+          "name": "platform",
+          "type": "str",
+          "required": false,
+          "description": "设备平台",
+          "note": "如 `android`"
+        },
+        {
+          "name": "screen",
+          "type": "str",
+          "required": false,
+          "description": "设备屏幕参数",
+          "note": "如 `2712_1440@537.882_537.882`"
+        },
+        {
+          "name": "sn",
+          "type": "num",
+          "required": true,
+          "description": "当前 APP SN",
+          "note": "如 `15088473`"
+        },
+        {
+          "name": "vn",
+          "type": "str",
+          "required": true,
+          "description": "当前 APP 版本名称",
+          "note": "如 `8.0.0`"
+        },
+        {
+          "name": "app-key",
+          "type": "str",
+          "required": true,
+          "description": "APPKey 名称",
+          "note": "大体等同于 [`mobi_app`](../misc/sign/APPKey.md)。特别地：64 位版本粉版客户端应为 `android64`"
+        },
+        {
+          "name": "buvid",
+          "type": "str",
+          "required": true,
+          "description": "BUVID",
+          "note": "XU-Prefixed BUVID，见 [device_identity](../misc/device_identity.md)"
+        }
+      ]
+    },
+    {
+      "name": "拼接最新版本下载地址",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/web-frontend/getappversion",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/APP_widget/ver.md#拼接最新版本下载地址",
+      "params": [
+        {
+          "name": "target",
+          "type": "unknown",
+          "required": false,
+          "description": "目标平台"
+        },
+        {
+          "name": "cdn_url",
+          "type": "unknown",
+          "required": false,
+          "description": "CDN URL"
+        }
+      ]
+    }
+  ]
+}

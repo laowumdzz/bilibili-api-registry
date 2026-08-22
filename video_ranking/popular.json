@@ -1,0 +1,60 @@
+{
+  "category": "video_ranking",
+  "subtopic": "popular",
+  "source": [
+    "docs/video_ranking/popular.md"
+  ],
+  "generated_at": "2026-08-22T14:03:15+08:00",
+  "endpoints": [
+    {
+      "name": "获取当前热门视频列表",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/web-interface/popular",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video_ranking/popular.md#获取当前热门视频列表",
+      "params": [
+        {
+          "name": "pn",
+          "type": "num",
+          "required": false,
+          "description": "页码",
+          "note": "默认为 1"
+        },
+        {
+          "name": "ps",
+          "type": "num",
+          "required": false,
+          "description": "每页项数",
+          "note": "默认为 20"
+        }
+      ]
+    },
+    {
+      "name": "每周必看全部列表",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/web-interface/popular/series/list",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video_ranking/popular.md#每周必看全部列表",
+      "params": []
+    },
+    {
+      "name": "每周必看选期详细信息",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/web-interface/popular/series/one",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video_ranking/popular.md#每周必看选期详细信息",
+      "params": [
+        {
+          "name": "number",
+          "type": "num",
+          "required": true,
+          "description": "期数",
+          "note": "默认为 1"
+        }
+      ]
+    }
+  ]
+}

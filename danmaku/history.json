@@ -1,0 +1,101 @@
+{
+  "category": "danmaku",
+  "subtopic": "history",
+  "source": [
+    "docs/danmaku/history.md"
+  ],
+  "generated_at": "2026-08-22T14:03:08+08:00",
+  "endpoints": [
+    {
+      "name": "查询历史弹幕日期",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/v2/dm/history/index",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/danmaku/history.md#查询历史弹幕日期",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "type",
+          "type": "num",
+          "required": true,
+          "description": "1"
+        },
+        {
+          "name": "oid",
+          "type": "num",
+          "required": true,
+          "description": "视频cid"
+        },
+        {
+          "name": "month",
+          "type": "str",
+          "required": true,
+          "description": "查询目标年月",
+          "note": "YYYY-MM"
+        }
+      ]
+    },
+    {
+      "name": "获取历史弹幕protobuf接口",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/v2/dm/web/history/seg.so",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/danmaku/history.md#获取历史弹幕protobuf接口",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "type",
+          "type": "num",
+          "required": true,
+          "description": "弹幕类",
+          "note": "1：视频弹幕"
+        },
+        {
+          "name": "oid",
+          "type": "num",
+          "required": true,
+          "description": "视频cid"
+        },
+        {
+          "name": "date",
+          "type": "str",
+          "required": true,
+          "description": "弹幕日期",
+          "note": "YYYY-MM-DD"
+        }
+      ]
+    },
+    {
+      "name": "获取历史弹幕xml接口",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/v2/dm/history",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/danmaku/history.md#获取历史弹幕xml接口",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "type",
+          "type": "num",
+          "required": true,
+          "description": "1"
+        },
+        {
+          "name": "oid",
+          "type": "num",
+          "required": true,
+          "description": "视频cid"
+        },
+        {
+          "name": "date",
+          "type": "str",
+          "required": true,
+          "description": "弹幕日期",
+          "note": "YYYY-MM-DD"
+        }
+      ]
+    }
+  ]
+}

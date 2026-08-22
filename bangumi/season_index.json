@@ -1,0 +1,147 @@
+{
+  "category": "bangumi",
+  "subtopic": "season_index",
+  "source": [
+    "docs/bangumi/season_index.md"
+  ],
+  "generated_at": "2026-08-22T14:03:06+08:00",
+  "endpoints": [
+    {
+      "name": "获取剧集索引",
+      "method": "GET",
+      "url": "https://api.bilibili.com/pgc/season/index/result",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/bangumi/season_index.md#获取剧集索引",
+      "notes": "鉴权方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "season_type",
+          "type": "num",
+          "required": true,
+          "description": "类别",
+          "note": "番剧：`1` &nbsp; 电影：`2` &nbsp; 纪录片：`3`<br>国创：`4` &nbsp; 电视剧：`5` &nbsp; 综艺：`7`"
+        },
+        {
+          "name": "type",
+          "type": "num",
+          "required": true,
+          "description": "未知作用",
+          "note": "固定为 `1`"
+        },
+        {
+          "name": "page",
+          "type": "num",
+          "required": false,
+          "description": "页码",
+          "note": "默认为 `1`"
+        },
+        {
+          "name": "pagesize",
+          "type": "num",
+          "required": false,
+          "description": "每页项数",
+          "note": "定义域：[1,∞)，<br>超出最大项数则返回最大项数"
+        },
+        {
+          "name": "season_version",
+          "type": "num",
+          "required": false,
+          "description": "类型",
+          "note": "全部：`-1` &nbsp; 正片：`1` &nbsp; 电影：`2` &nbsp; 其他：`3`"
+        },
+        {
+          "name": "spoken_language_type",
+          "type": "num",
+          "required": false,
+          "description": "配音",
+          "note": "全部：`-1` &nbsp; 原声：`1` &nbsp; 中文配音：`2`"
+        },
+        {
+          "name": "area",
+          "type": "str",
+          "required": false,
+          "description": "地区",
+          "note": "地区代码列表 ∈N∩[1,70] 例如日本：`2` 中国：`1,6,7` [完整地区代码见表](info.md#剧集地区一览)<br>`-1`代表全部，前端页面有具体国家则可以单独请求具体国家如日本`2`，<br>将[1,70]中前端页面有的国家排除后一一列出则代表其他如`1,4,5,6,7,8...69,70`"
+        },
+        {
+          "name": "is_finish",
+          "type": "num",
+          "required": false,
+          "description": "状态",
+          "note": "全部：`-1` &nbsp; 完结：`1` &nbsp; 连载：`0`"
+        },
+        {
+          "name": "copyright",
+          "type": "str",
+          "required": false,
+          "description": "版权",
+          "note": "全部：`-1` &nbsp; 独家：`3` &nbsp; 其他：`1,2,4`"
+        },
+        {
+          "name": "season_status",
+          "type": "str",
+          "required": false,
+          "description": "付费类型",
+          "note": "全部：`-1` &nbsp; 免费：`1` &nbsp; 付费：`2,6` &nbsp; 大会员：`4,6`"
+        },
+        {
+          "name": "season_month",
+          "type": "num",
+          "required": false,
+          "description": "季度",
+          "note": "全部：`-1` &nbsp; 一月：`1` &nbsp; 四月：`4` &nbsp; 七月：`7` &nbsp; 十月：`10`"
+        },
+        {
+          "name": "year",
+          "type": "str",
+          "required": false,
+          "description": "年份",
+          "note": "适用于`国创`和`番剧`类别<br>除了`-1`代表全部外，其他情况以左闭右开区间形式表示，<br>如`[2025,2026)`代表2025年，`[2010,2015)`代表2010-2014年，`[1990,2000)`代表90年代，`[,1980)`代表更早"
+        },
+        {
+          "name": "release_date",
+          "type": "str",
+          "required": false,
+          "description": "年份",
+          "note": "适用于`电影`，`电视剧`和`纪录片`类别<br>和year参数类似只是精确到秒级，<br>如`[2025-01-01 00:00:00,2026-01-01 00:00:00)`代表2025年，<br>`[1990-01-01 00:00:00,2000-01-01 00:00:00)`代表90年代"
+        },
+        {
+          "name": "style_id",
+          "type": "num",
+          "required": false,
+          "description": "风格",
+          "note": "全部：`-1` &nbsp; 特定风格则值为该风格id，如原创：`10010`"
+        },
+        {
+          "name": "producer_id",
+          "type": "num",
+          "required": false,
+          "description": "出品方",
+          "note": "全部：`-1` &nbsp; 特定出品方则值为该出品方id，如央视：`4`"
+        },
+        {
+          "name": "order",
+          "type": "num",
+          "required": false,
+          "description": "排序指标",
+          "note": "更新时间：`0` &nbsp; 弹幕数量：`1` &nbsp; 播放数量：`2` &nbsp;<br>追剧人数：`3` &nbsp; 最高评分：`4` &nbsp; 开播时间：`5` &nbsp; 上映时间：`6`"
+        },
+        {
+          "name": "sort",
+          "type": "num",
+          "required": false,
+          "description": "排序方向",
+          "note": "增序：`1` &nbsp; 降序：`0` 默认为降序"
+        },
+        {
+          "name": "st",
+          "type": "num",
+          "required": false,
+          "description": "未知作用",
+          "note": "值与 `season_type` 相同，合理怀疑是其缩写"
+        }
+      ]
+    }
+  ]
+}

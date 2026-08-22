@@ -5,7 +5,7 @@ import sys
 from datetime import datetime, timezone, timedelta
 
 TZ = timezone(timedelta(hours=8))
-METHOD_RE = re.compile(r'请求(?:方式|类型)[:：]?\s*(GET|POST|PUT|DELETE|PATCH)', re.I)
+METHOD_RE = re.compile(r'(?:请求)?(?:方式|类型|方法)[:：]?\s*(GET|POST|PUT|DELETE|PATCH)', re.I)
 TYPE_MAP = {'字符串': 'str', '数字': 'num', '数字型': 'num', '布尔': 'bool',
             '数组': 'array', '对象': 'object', '整数': 'num',
             'int': 'num', 'float': 'num', 'str': 'str', 'num': 'num',
@@ -99,7 +99,10 @@ def extract(md_path, category, subtopic):
             section = line[3:].strip()
             in_response = False
         elif cur is not None:
-            m = re.match(r'^>?\s*<?(https?://[^\s<>]+|wss?://[^\s<>]+?)(\s*\(.*?\))?>?\s*$', s)
+            m = re.match(r'^~{0,2}>?\s*<?(https?://[^\s<>]+|wss?://[^\s<>]+?)(\s*\(.*?\))?>?\s*~{0,2}$', s)
+            if m and s.startswith('~~'):
+                i += 1
+                continue
             if m:
                 url = m.group(1).rstrip('.,;:')
                 if url != cur['url']:

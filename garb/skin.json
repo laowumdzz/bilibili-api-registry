@@ -1,0 +1,53 @@
+{
+  "category": "garb",
+  "subtopic": "skin",
+  "source": [
+    "docs/garb/skin.md"
+  ],
+  "generated_at": "2026-08-22T14:03:10+08:00",
+  "endpoints": [
+    {
+      "name": "获取主题及加载动画",
+      "method": "GET",
+      "url": "https://app.bilibili.com/x/resource/show/skin",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/garb/skin.md#获取主题及加载动画",
+      "notes": "鉴权方式：appkey; 认证方式：仅可APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP登录Token"
+        },
+        {
+          "name": "appkey",
+          "type": "str",
+          "required": true,
+          "description": "APP密钥"
+        },
+        {
+          "name": "build",
+          "type": "num",
+          "required": true,
+          "description": "版本",
+          "note": "可为`6082000`"
+        },
+        {
+          "name": "ts",
+          "type": "num",
+          "required": true,
+          "description": "当前时间戳",
+          "note": "可为`0`"
+        },
+        {
+          "name": "sign",
+          "type": "str",
+          "required": true,
+          "description": "APP签名"
+        }
+      ]
+    }
+  ]
+}

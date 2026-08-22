@@ -1,0 +1,898 @@
+{
+  "category": "live",
+  "subtopic": "live_replay",
+  "source": [
+    "docs/live/live_replay.md"
+  ],
+  "generated_at": "2026-08-22T14:03:11+08:00",
+  "endpoints": [
+    {
+      "name": "获取直播回放列表",
+      "method": "GET",
+      "url": "https://api.live.bilibili.com/xlive/app-blink/v1/anchorVideo/AnchorGetReplayList",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/live_replay.md#获取直播回放列表",
+      "notes": "认证方式: Cookie (SESSDATA)",
+      "params": [
+        {
+          "name": "page",
+          "type": "num",
+          "required": false,
+          "description": "页码",
+          "note": "默认第1页"
+        },
+        {
+          "name": "page_size",
+          "type": "num",
+          "required": false,
+          "description": "每页内容数量",
+          "note": "默认30项，最大30项"
+        }
+      ]
+    },
+    {
+      "name": "获取某位主播的回放列表",
+      "method": "GET",
+      "url": "https://api.live.bilibili.com/xlive/web-room/v1/videoService/GetOtherSliceList",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/live_replay.md#获取某位主播的回放列表",
+      "notes": "认证方式: Cookie (SESSDATA)",
+      "params": [
+        {
+          "name": "live_uid",
+          "type": "num",
+          "required": true,
+          "description": "目标主播的uid"
+        },
+        {
+          "name": "time_range",
+          "type": "num",
+          "required": false,
+          "description": "回放列表的时间范围",
+          "note": "默认获取近14天<br />1：近3天<br />2：近7天<br />3：近14天"
+        },
+        {
+          "name": "page",
+          "type": "num",
+          "required": false,
+          "description": "页码",
+          "note": "默认第1页"
+        },
+        {
+          "name": "page_size",
+          "type": "num",
+          "required": false,
+          "description": "每页内容数量",
+          "note": "默认30项，最大30项"
+        },
+        {
+          "name": "web_location",
+          "type": "str",
+          "required": false,
+          "description": "(?)"
+        }
+      ]
+    },
+    {
+      "name": "获取已发布片段的信息",
+      "method": "GET",
+      "url": "https://api.live.bilibili.com/xlive/app-blink/v1/anchorVideo/AnchorGetVideoSliceList",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/live_replay.md#获取已发布片段的信息",
+      "notes": "认证方式: Cookie (SESSDATA)",
+      "params": [
+        {
+          "name": "page",
+          "type": "num",
+          "required": false,
+          "description": "页码",
+          "note": "默认第1页"
+        },
+        {
+          "name": "page_size",
+          "type": "num",
+          "required": false,
+          "description": "每页内容数量",
+          "note": "默认20项，最大20项"
+        }
+      ]
+    },
+    {
+      "name": "获取你为某位主播剪辑的已发布片段",
+      "method": "GET",
+      "url": "https://api.live.bilibili.com/xlive/web-room/v1/videoService/GetPublishedList",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/live_replay.md#获取你为某位主播剪辑的已发布片段",
+      "notes": "认证方式: Cookie (SESSDATA)",
+      "params": [
+        {
+          "name": "live_uid",
+          "type": "num",
+          "required": true,
+          "description": "目标主播的uid"
+        },
+        {
+          "name": "page",
+          "type": "num",
+          "required": false,
+          "description": "页码",
+          "note": "默认第1页"
+        },
+        {
+          "name": "page_size",
+          "type": "num",
+          "required": false,
+          "description": "每页内容数量",
+          "note": "默认20项，最大20项"
+        },
+        {
+          "name": "web_location",
+          "type": "str",
+          "required": false,
+          "description": "(?)"
+        }
+      ]
+    },
+    {
+      "name": "获取回放剪辑草稿列表",
+      "method": "GET",
+      "url": "https://api.live.bilibili.com/xlive/app-blink/v1/anchorVideo/GetDraftList",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/live_replay.md#获取回放剪辑草稿列表",
+      "notes": "认证方式: Cookie (SESSDATA)",
+      "params": [
+        {
+          "name": "page",
+          "type": "num",
+          "required": false,
+          "description": "页码",
+          "note": "默认第1页"
+        },
+        {
+          "name": "page_size",
+          "type": "num",
+          "required": false,
+          "description": "每页内容数量",
+          "note": "默认30项，最大30项"
+        }
+      ]
+    },
+    {
+      "name": "获取你为某位主播剪辑的草稿",
+      "method": "GET",
+      "url": "https://api.live.bilibili.com/xlive/web-room/v1/videoService/GetDraftList",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/live_replay.md#获取你为某位主播剪辑的草稿",
+      "notes": "认证方式: Cookie (SESSDATA)",
+      "params": [
+        {
+          "name": "live_uid",
+          "type": "num",
+          "required": true,
+          "description": "目标主播的uid"
+        },
+        {
+          "name": "page",
+          "type": "num",
+          "required": false,
+          "description": "页码",
+          "note": "默认第1页"
+        },
+        {
+          "name": "page_size",
+          "type": "num",
+          "required": false,
+          "description": "每页内容数量",
+          "note": "默认30项，最大30项"
+        },
+        {
+          "name": "web_location",
+          "type": "str",
+          "required": false,
+          "description": "(?)"
+        }
+      ]
+    },
+    {
+      "name": "删除某个回放剪辑草稿",
+      "method": "POST",
+      "url": "https://api.live.bilibili.com/xlive/app-blink/v1/anchorVideo/DeleteSliceDraft",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/live_replay.md#删除某个回放剪辑草稿",
+      "notes": "认证方式: Cookie (SESSDATA); 鉴权方式: Cookie中`bili_jct`的值正确并与`csrf`相同",
+      "params": [
+        {
+          "name": "draft_id",
+          "type": "num",
+          "required": true,
+          "description": "回放剪辑id"
+        },
+        {
+          "name": "csrf_token",
+          "type": "str",
+          "required": false,
+          "description": "CSRF Token（位于cookie）"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    },
+    {
+      "name": "删除为某个主播剪辑的草稿",
+      "method": "POST",
+      "url": "https://api.live.bilibili.com/xlive/web-room/v1/videoService/DeleteSliceDraft",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/live_replay.md#删除为某个主播剪辑的草稿",
+      "notes": "认证方式: Cookie (SESSDATA); 鉴权方式: Cookie中`bili_jct`的值正确并与`csrf`相同",
+      "params": [
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        },
+        {
+          "name": "draft_id",
+          "type": "num",
+          "required": true,
+          "description": "回放剪辑id"
+        }
+      ]
+    },
+    {
+      "name": "请求整场直播回放下载链接",
+      "method": "POST",
+      "url": "https://api.live.bilibili.com/xlive/app-blink/v1/anchorVideo/AnchorVideoDownload",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/live_replay.md#请求整场直播回放下载链接",
+      "notes": "认证方式: Cookie (SESSDATA); 鉴权方式: Cookie中`bili_jct`的值正确并与`csrf`相同",
+      "params": [
+        {
+          "name": "record_id",
+          "type": "num",
+          "required": true,
+          "description": "直播回放id",
+          "note": "`record_id`和`live_key`必选其一"
+        },
+        {
+          "name": "live_key",
+          "type": "str",
+          "required": true,
+          "description": "标记直播场次的key",
+          "note": "`record_id`和`live_key`必选其一"
+        },
+        {
+          "name": "csrf_token",
+          "type": "str",
+          "required": false,
+          "description": "CSRF Token（位于cookie）"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    },
+    {
+      "name": "获取回放的信息",
+      "method": "GET",
+      "url": "https://api.live.bilibili.com/xlive/app-blink/v1/anchorVideo/GetAnchorVideoUidRecordsSubsect",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/live_replay.md#获取回放的信息",
+      "notes": "认证方式: Cookie (SESSDATA)",
+      "params": [
+        {
+          "name": "record_id",
+          "type": "num",
+          "required": true,
+          "description": "直播回放id"
+        }
+      ]
+    },
+    {
+      "name": "轮询回放状态",
+      "method": "POST",
+      "url": "https://api.live.bilibili.com/xlive/app-blink/v1/anchorVideo/GetAnchorVideoUidRecord",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/live_replay.md#轮询回放状态",
+      "notes": "认证方式: Cookie (SESSDATA); 鉴权方式: Cookie中`bili_jct`的值正确并与`csrf`相同",
+      "params": [
+        {
+          "name": "records",
+          "type": "str",
+          "required": true,
+          "description": "直播回放id列表",
+          "note": "用`,`分隔"
+        },
+        {
+          "name": "csrf_token",
+          "type": "str",
+          "required": false,
+          "description": "CSRF Token（位于cookie）"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    },
+    {
+      "name": "获取切片视频流",
+      "method": "GET",
+      "url": "https://api.live.bilibili.com/xlive/app-blink/v1/anchorVideo/GetSliceStream",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/live_replay.md#获取切片视频流",
+      "notes": "认证方式: Cookie (SESSDATA)",
+      "params": [
+        {
+          "name": "live_key",
+          "type": "str",
+          "required": true,
+          "description": "标记直播场次的key",
+          "note": "对应[获取直播回放列表](#获取直播回放列表)的`data.replay_info[i].live_key`"
+        },
+        {
+          "name": "start_time",
+          "type": "num",
+          "required": true,
+          "description": "直播开始时间戳",
+          "note": "对应[获取直播回放列表](#获取直播回放列表)的`data.replay_info[i].start_time`"
+        },
+        {
+          "name": "end_time",
+          "type": "num",
+          "required": true,
+          "description": "直播结束时间戳",
+          "note": "对应[获取直播回放列表](#获取直播回放列表)的`data.replay_info[i].end_time`"
+        },
+        {
+          "name": "web_location",
+          "type": "str",
+          "required": false,
+          "description": "(?)"
+        }
+      ]
+    },
+    {
+      "name": "获取某位主播的切片视频流",
+      "method": "GET",
+      "url": "https://api.live.bilibili.com/xlive/web-room/v1/videoService/GetUserSliceStream",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/live_replay.md#获取某位主播的切片视频流",
+      "notes": "认证方式: Cookie (SESSDATA)",
+      "params": [
+        {
+          "name": "live_key",
+          "type": "str",
+          "required": true,
+          "description": "标记直播场次的key",
+          "note": "对应[获取直播回放列表](#获取直播回放列表)的`data.replay_info[i].live_key`"
+        },
+        {
+          "name": "start_time",
+          "type": "num",
+          "required": true,
+          "description": "直播开始时间戳",
+          "note": "对应[获取直播回放列表](#获取直播回放列表)的`data.replay_info[i].start_time`"
+        },
+        {
+          "name": "end_time",
+          "type": "num",
+          "required": true,
+          "description": "直播结束时间戳",
+          "note": "对应[获取直播回放列表](#获取直播回放列表)的`data.replay_info[i].end_time`"
+        },
+        {
+          "name": "live_uid",
+          "type": "num",
+          "required": true,
+          "description": "目标主播的uid"
+        },
+        {
+          "name": "web_location",
+          "type": "str",
+          "required": false,
+          "description": "(?)"
+        }
+      ]
+    },
+    {
+      "name": "获取直播会话数据",
+      "method": "GET",
+      "url": "https://api.live.bilibili.com/xlive/app-blink/v1/anchorVideo/GetLiveSessionData",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/live_replay.md#获取直播会话数据",
+      "notes": "认证方式: Cookie (SESSDATA)",
+      "params": [
+        {
+          "name": "live_key",
+          "type": "str",
+          "required": true,
+          "description": "标记直播场次的key"
+        },
+        {
+          "name": "start_tm",
+          "type": "str",
+          "required": true,
+          "description": "开始时间",
+          "note": "格式为`yyyy-mm-dd HH:MM:SS`，时区为`UTC+08:00`（中国标准时间）；取值对实际无影响"
+        },
+        {
+          "name": "end_tm",
+          "type": "str",
+          "required": true,
+          "description": "开始时间",
+          "note": "格式为`yyyy-mm-dd HH:MM:SS`，时区为`UTC+08:00`（中国标准时间）；取值对实际无影响"
+        },
+        {
+          "name": "web_location",
+          "type": "str",
+          "required": false,
+          "description": "(?)"
+        }
+      ]
+    },
+    {
+      "name": "获取某位主播的直播会话数据",
+      "method": "GET",
+      "url": "https://api.live.bilibili.com/xlive/web-room/v1/videoService/GetUserLiveSessionData",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/live_replay.md#获取某位主播的直播会话数据",
+      "notes": "认证方式: Cookie (SESSDATA)",
+      "params": [
+        {
+          "name": "live_key",
+          "type": "str",
+          "required": true,
+          "description": "标记直播场次的key",
+          "note": "需要提供目标主播的live_key"
+        },
+        {
+          "name": "start_tm",
+          "type": "str",
+          "required": true,
+          "description": "开始时间",
+          "note": "格式为`yyyy-mm-dd HH:MM:SS`，时区为`UTC+08:00`（中国标准时间）；取值对实际无影响"
+        },
+        {
+          "name": "end_tm",
+          "type": "str",
+          "required": true,
+          "description": "开始时间",
+          "note": "格式为`yyyy-mm-dd HH:MM:SS`，时区为`UTC+08:00`（中国标准时间）；取值对实际无影响"
+        },
+        {
+          "name": "live_uid",
+          "type": "num",
+          "required": true,
+          "description": "目标主播的uid"
+        },
+        {
+          "name": "web_location",
+          "type": "str",
+          "required": false,
+          "description": "(?)"
+        }
+      ]
+    },
+    {
+      "name": "获取用户高光列表",
+      "method": "GET",
+      "url": "https://api.live.bilibili.com/xlive/app-blink/v1/anchorVideo/UserGetManualHighlightList",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/live_replay.md#获取用户高光列表",
+      "notes": "主播使用",
+      "params": []
+    },
+    {
+      "name": "获取用户高光列表",
+      "method": "GET",
+      "url": "https://api.live.bilibili.com/xlive/web-room/v1/videoService/UserGetManualHighlightList",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/live_replay.md#获取用户高光列表",
+      "notes": "粉丝使用; 认证方式: Cookie (SESSDATA)",
+      "params": [
+        {
+          "name": "live_key",
+          "type": "str",
+          "required": true,
+          "description": "标记直播场次的key"
+        },
+        {
+          "name": "manual_type",
+          "type": "num",
+          "required": true,
+          "description": "查询类型",
+          "note": "1：回溯录制<br />2：已保存片段"
+        },
+        {
+          "name": "live_uid",
+          "type": "num",
+          "required": true,
+          "description": "目标主播的uid",
+          "note": "通过粉丝使用接口时必要"
+        },
+        {
+          "name": "web_location",
+          "type": "str",
+          "required": false,
+          "description": "(?)",
+          "note": "作用尚不明确"
+        }
+      ]
+    },
+    {
+      "name": "获取某个时间的视频帧",
+      "method": "POST",
+      "url": "https://api.live.bilibili.com/xlive/app-blink/v1/anchorVideo/GetAnchorVideoKeyFrame",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/live_replay.md#获取某个时间的视频帧",
+      "notes": "主播使用",
+      "params": []
+    },
+    {
+      "name": "获取某个时间的视频帧",
+      "method": "POST",
+      "url": "https://api.live.bilibili.com/xlive/web-room/v1/videoService/GetAnchorVideoKeyFrame",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/live_replay.md#获取某个时间的视频帧",
+      "notes": "粉丝使用; 认证方式: Cookie (SESSDATA); 鉴权方式: Cookie中`bili_jct`的值正确并与`csrf`相同",
+      "params": [
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        },
+        {
+          "name": "live_key",
+          "type": "str",
+          "required": true,
+          "description": "标记直播场次的key"
+        },
+        {
+          "name": "live_uid",
+          "type": "num",
+          "required": true,
+          "description": "目标主播的uid",
+          "note": "通过粉丝使用接口时必要"
+        },
+        {
+          "name": "time_list",
+          "type": "str",
+          "required": true,
+          "description": "秒时间戳列表，用`,`分隔",
+          "note": "时间间隔低于30秒将会导致只提供部分内容"
+        }
+      ]
+    },
+    {
+      "name": "手动保存高亮片段",
+      "method": "POST",
+      "url": "https://api.live.bilibili.com/xlive/app-blink/v1/anchorVideo/UserManualSaveHighlight",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/live_replay.md#手动保存高亮片段",
+      "notes": "主播使用",
+      "params": []
+    },
+    {
+      "name": "手动保存高亮片段",
+      "method": "POST",
+      "url": "https://api.live.bilibili.com/xlive/web-room/v1/videoService/UserManualSaveHighlight",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/live_replay.md#手动保存高亮片段",
+      "notes": "粉丝使用; 认证方式: Cookie (SESSDATA); 鉴权方式: Cookie中`bili_jct`的值正确并与`csrf`相同",
+      "params": [
+        {
+          "name": "live_key",
+          "type": "str",
+          "required": true,
+          "description": "标记直播场次的key"
+        },
+        {
+          "name": "start_ts",
+          "type": "num",
+          "required": true,
+          "description": "开始时间戳",
+          "note": "Unix 秒时间戳"
+        },
+        {
+          "name": "end_ts",
+          "type": "num",
+          "required": true,
+          "description": "结束时间戳",
+          "note": "Unix 秒时间戳"
+        },
+        {
+          "name": "live_uid",
+          "type": "num",
+          "required": true,
+          "description": "目标主播的uid",
+          "note": "通过粉丝使用接口时必要"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    },
+    {
+      "name": "投稿直播回放片段",
+      "method": "POST",
+      "url": "https://api.live.bilibili.com/xlive/app-blink/v1/anchorVideo/AnchorPublishVideoSlice",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/live_replay.md#投稿直播回放片段",
+      "notes": "认证方式: Cookie (SESSDATA); 鉴权方式: Cookie中`bili_jct`的值正确并与`csrf`相同",
+      "params": [
+        {
+          "name": "live_key",
+          "type": "str",
+          "required": true,
+          "description": "标记直播场次的key",
+          "note": "必须为自己的live_key"
+        },
+        {
+          "name": "start_ts",
+          "type": "num",
+          "required": true,
+          "description": "开始时间戳",
+          "note": "开始和结束时间目前相差不能大于2小时"
+        },
+        {
+          "name": "end_ts",
+          "type": "num",
+          "required": true,
+          "description": "结束时间戳",
+          "note": "开始和结束时间目前相差不能大于2小时"
+        },
+        {
+          "name": "av_title",
+          "type": "str",
+          "required": true,
+          "description": "切片标题",
+          "note": "不能与现有标题重复"
+        },
+        {
+          "name": "av_cover",
+          "type": "str",
+          "required": true,
+          "description": "切片封面URL",
+          "note": "必须为`.hdslb.com`域名下的图片，否则合成结束时会出错"
+        },
+        {
+          "name": "av_highlight",
+          "type": "num",
+          "required": false,
+          "description": "高光绑定"
+        },
+        {
+          "name": "with_subtitle",
+          "type": "num",
+          "required": false,
+          "description": "是否携带字幕",
+          "note": "效果不明确"
+        },
+        {
+          "name": "with_danmaku",
+          "type": "num",
+          "required": false,
+          "description": "是否带弹幕?",
+          "note": "传递`1`时可能导致处于“发布中”状态时不在[获取已发布片段的信息](#获取已发布片段的信息)中显示"
+        },
+        {
+          "name": "with_reserve",
+          "type": "num",
+          "required": false,
+          "description": "投稿携带下场直播提醒",
+          "note": "0：不携带，1：携带"
+        },
+        {
+          "name": "av_speed",
+          "type": "str",
+          "required": false,
+          "description": "倍速投稿",
+          "note": "格式为 `倍速值 + \"x\"` ，使用非1x倍速时可能导致处于“发布中”状态时不在[获取已发布片段的信息](#获取已发布片段的信息)中显示<br />允许值: `0.5x` , `0.75x` , `1.0x` , `1.25x` , `1.5x` , `2.0x`"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    },
+    {
+      "name": "给某位主播投稿直播回放片段",
+      "method": "POST",
+      "url": "https://api.live.bilibili.com/xlive/web-room/v1/videoService/UserPublishOtherVideoSlice",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/live_replay.md#给某位主播投稿直播回放片段",
+      "notes": "认证方式: Cookie (SESSDATA); 鉴权方式: Cookie中`bili_jct`的值正确并与`csrf`相同",
+      "params": [
+        {
+          "name": "live_uid",
+          "type": "num",
+          "required": true,
+          "description": "目标主播的uid"
+        }
+      ]
+    },
+    {
+      "name": "直播回放片段发布页面",
+      "method": "OTHER",
+      "url": "https://live.bilibili.com/web-cut/quick-publish.html",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/live_replay.md#直播回放片段发布页面",
+      "notes": "网页端",
+      "params": []
+    },
+    {
+      "name": "直播回放片段发布页面",
+      "method": "OTHER",
+      "url": "https://live.bilibili.com/web-cut/quick-publish-mobile.html",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/live_replay.md#直播回放片段发布页面",
+      "notes": "移动端",
+      "params": [
+        {
+          "name": "start_time",
+          "type": "num",
+          "required": true,
+          "description": "直播开始时间",
+          "note": "对应[获取直播回放列表](#获取直播回放列表)的`data.replay_info[i].start_time`"
+        },
+        {
+          "name": "end_time",
+          "type": "num",
+          "required": true,
+          "description": "直播结束时间",
+          "note": "对应[获取直播回放列表](#获取直播回放列表)的`data.replay_info[i].end_time`"
+        },
+        {
+          "name": "live_key",
+          "type": "str",
+          "required": true,
+          "description": "标记直播场次的key",
+          "note": "对应[获取直播回放列表](#获取直播回放列表)的`data.replay_info[i].live_key`"
+        },
+        {
+          "name": "cover",
+          "type": "str",
+          "required": false,
+          "description": "封面URL",
+          "note": "可以自定义封面（必须为B站图床，详见[投稿接口](#投稿直播回放片段)），或者在[获取直播回放列表](#获取直播回放列表)使用直播封面"
+        },
+        {
+          "name": "anchor_id",
+          "type": "num",
+          "required": false,
+          "description": "目标主播的uid",
+          "note": "要剪辑某位主播的回放时必须提供"
+        },
+        {
+          "name": "anchor_name",
+          "type": "num",
+          "required": false,
+          "description": "目标主播的名称",
+          "note": "由[某位主播的直播回放剪辑界面](#某位主播的直播回放剪辑界面)传递"
+        }
+      ]
+    },
+    {
+      "name": "直播回放剪辑页面",
+      "method": "OTHER",
+      "url": "https://live.bilibili.com/web-cut/index.html",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/live_replay.md#直播回放剪辑页面",
+      "params": [
+        {
+          "name": "start_time",
+          "type": "num",
+          "required": true,
+          "description": "直播开始时间戳",
+          "note": "用于[获取切片视频流](#获取切片视频流)"
+        },
+        {
+          "name": "end_time",
+          "type": "num",
+          "required": true,
+          "description": "直播结束时间戳",
+          "note": "用于[获取切片视频流](#获取切片视频流)"
+        },
+        {
+          "name": "live_key",
+          "type": "str",
+          "required": true,
+          "description": "标记直播场次的key",
+          "note": "用于[获取切片视频流](#获取切片视频流)"
+        },
+        {
+          "name": "draft_id",
+          "type": "num",
+          "required": true,
+          "description": "回放剪辑id"
+        },
+        {
+          "name": "init",
+          "type": "num",
+          "required": false,
+          "description": "(?)",
+          "note": "作用尚不明确"
+        },
+        {
+          "name": "with_reserve",
+          "type": "num",
+          "required": false,
+          "description": "投稿携带下场直播提醒?",
+          "note": "0：不携带，1：携带"
+        },
+        {
+          "name": "anchor_id",
+          "type": "num",
+          "required": false,
+          "description": "目标主播的uid"
+        }
+      ]
+    },
+    {
+      "name": "某位主播的直播回放剪辑界面",
+      "method": "OTHER",
+      "url": "https://live.bilibili.com/web-cut/replay-cut.html",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/live/live_replay.md#某位主播的直播回放剪辑界面",
+      "params": [
+        {
+          "name": "anchor_Id",
+          "type": "num",
+          "required": true,
+          "description": "主播uid",
+          "note": "参数名不区分大小写"
+        },
+        {
+          "name": "anchor_name",
+          "type": "str",
+          "required": false,
+          "description": "主播名称",
+          "note": "用于在UI中显示主播名称，目前可随意传递，若不提供将使用 `未知主播` 显示"
+        }
+      ]
+    }
+  ]
+}

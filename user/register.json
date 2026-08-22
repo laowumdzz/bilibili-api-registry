@@ -1,0 +1,66 @@
+{
+  "category": "user",
+  "subtopic": "register",
+  "source": [
+    "docs/user/register.md"
+  ],
+  "generated_at": "2026-08-22T14:03:15+08:00",
+  "endpoints": [
+    {
+      "name": "提交注册请求",
+      "method": "POST",
+      "url": "https://passport.bilibili.com/web/reg/tel",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/user/register.md#提交注册请求",
+      "params": [
+        {
+          "name": "cid",
+          "type": "num",
+          "required": true,
+          "description": "国际冠字码",
+          "note": "可以从 [获取国际冠字码](../login/login_action/SMS.md#获取国际冠字码_web端) 接口中获取"
+        },
+        {
+          "name": "tel",
+          "type": "num",
+          "required": true,
+          "description": "手机号码"
+        },
+        {
+          "name": "code",
+          "type": "num",
+          "required": true,
+          "description": "短信验证码"
+        },
+        {
+          "name": "nickName",
+          "type": "str",
+          "required": true,
+          "description": "昵称"
+        },
+        {
+          "name": "pwd",
+          "type": "str",
+          "required": true,
+          "description": "密码",
+          "note": "密码为明文"
+        },
+        {
+          "name": "plat",
+          "type": "num",
+          "required": true,
+          "description": "0",
+          "note": "平台？"
+        },
+        {
+          "name": "gourl",
+          "type": "str",
+          "required": false,
+          "description": "注册成功跳转地址",
+          "note": "默认为主页`https://www.bilibili.com/`"
+        }
+      ]
+    }
+  ]
+}

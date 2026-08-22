@@ -1,0 +1,46 @@
+{
+  "category": "dynamic",
+  "subtopic": "content",
+  "source": [
+    "docs/dynamic/content.md"
+  ],
+  "generated_at": "2026-08-22T14:03:09+08:00",
+  "endpoints": [
+    {
+      "name": "获取正在直播的已关注者",
+      "method": "GET",
+      "url": "https://api.vc.bilibili.com/dynamic_svr/v1/dynamic_svr/w_live_users",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/dynamic/content.md#获取正在直播的已关注者",
+      "notes": "认证方式：Cookie（SESSDSTA）",
+      "params": [
+        {
+          "name": "size",
+          "type": "num",
+          "required": false,
+          "description": "每页显示数",
+          "note": "默认为10"
+        }
+      ]
+    },
+    {
+      "name": "获取发布新动态的已关注者",
+      "method": "GET",
+      "url": "https://api.vc.bilibili.com/dynamic_svr/v1/dynamic_svr/w_dyn_uplist",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/dynamic/content.md#获取发布新动态的已关注者",
+      "notes": "认证方式：Cookie（SESSDSTA）",
+      "params": [
+        {
+          "name": "teenagers_mode",
+          "type": "num",
+          "required": false,
+          "description": "是否开启青少年模式",
+          "note": "否：0<br />是：1"
+        }
+      ]
+    }
+  ]
+}

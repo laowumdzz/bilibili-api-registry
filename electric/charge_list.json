@@ -1,0 +1,125 @@
+{
+  "category": "electric",
+  "subtopic": "charge_list",
+  "source": [
+    "docs/electric/charge_list.md"
+  ],
+  "generated_at": "2026-08-22T14:03:09+08:00",
+  "endpoints": [
+    {
+      "name": "获取空间充电公示列表",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/ugcpay-rank/elec/month/up",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/electric/charge_list.md#获取空间充电公示列表",
+      "params": [
+        {
+          "name": "up_mid",
+          "type": "num",
+          "required": true,
+          "description": "目标用户mid"
+        }
+      ]
+    },
+    {
+      "name": "获取视频充电鸣谢名单",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/web-interface/elec/show",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/electric/charge_list.md#获取视频充电鸣谢名单",
+      "params": [
+        {
+          "name": "mid",
+          "type": "num",
+          "required": true,
+          "description": "目标用户mid"
+        },
+        {
+          "name": "aid",
+          "type": "num",
+          "required": true,
+          "description": "目标稿件avid",
+          "note": "avid与bvid任选一个"
+        },
+        {
+          "name": "bvid",
+          "type": "str",
+          "required": true,
+          "description": "目标稿件bvid",
+          "note": "avid与bvid任选一个"
+        }
+      ]
+    },
+    {
+      "name": "查询我收到的充电列表",
+      "method": "GET",
+      "url": "https://pay.bilibili.com/bk/brokerage/listForCustomerRechargeRecord",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/electric/charge_list.md#查询我收到的充电列表",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "currentPage",
+          "type": "num",
+          "required": true,
+          "description": "页数"
+        },
+        {
+          "name": "pageSize",
+          "type": "num",
+          "required": true,
+          "description": "分页大小",
+          "note": "取值范围\\[1,50\\]"
+        },
+        {
+          "name": "customerId",
+          "type": "num",
+          "required": true,
+          "description": "(?)",
+          "note": "目前为固定值：10026"
+        },
+        {
+          "name": "beginTime",
+          "type": "str",
+          "required": false,
+          "description": "开始日期",
+          "note": "yyyy-MM-dd"
+        },
+        {
+          "name": "endTime",
+          "type": "str",
+          "required": false,
+          "description": "结束日期",
+          "note": "yyyy-MM-dd"
+        }
+      ]
+    },
+    {
+      "name": "查询历史充电数据",
+      "method": "GET",
+      "url": "https://member.bilibili.com/x/h5/elec/rank/recent",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/electric/charge_list.md#查询历史充电数据",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "pn",
+          "type": "num",
+          "required": false,
+          "description": "页数"
+        },
+        {
+          "name": "ps",
+          "type": "num",
+          "required": false,
+          "description": "分页大小",
+          "note": "取值范围\\[1,20\\]"
+        }
+      ]
+    }
+  ]
+}

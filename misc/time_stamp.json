@@ -1,0 +1,46 @@
+{
+  "category": "misc",
+  "subtopic": "time_stamp",
+  "source": [
+    "docs/misc/time_stamp.md"
+  ],
+  "generated_at": "2026-08-22T14:03:13+08:00",
+  "endpoints": [
+    {
+      "name": "获取当前时间戳",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/report/click/now",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/misc/time_stamp.md#获取当前时间戳",
+      "params": []
+    },
+    {
+      "name": "获取当前时间戳",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/click-interface/click/now",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/misc/time_stamp.md#获取当前时间戳",
+      "params": []
+    },
+    {
+      "name": "获取适用于 RTC 的时间戳",
+      "method": "GET",
+      "url": "https://api.live.bilibili.com/xlive/open-interface/v1/rtc/getTimestamp",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/misc/time_stamp.md#获取适用于 RTC 的时间戳",
+      "params": []
+    },
+    {
+      "name": "获取服务器端UTC时间",
+      "method": "GET",
+      "url": "https://interface.bilibili.com/serverdate.js",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/misc/time_stamp.md#获取服务器端UTC时间",
+      "params": []
+    }
+  ]
+}

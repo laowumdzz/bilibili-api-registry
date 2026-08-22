@@ -1,0 +1,36 @@
+{
+  "category": "dynamic",
+  "subtopic": "get_dynamic_detail",
+  "source": [
+    "docs/dynamic/get_dynamic_detail.md"
+  ],
+  "generated_at": "2026-08-22T14:03:09+08:00",
+  "endpoints": [
+    {
+      "name": "获取特定动态卡片信息",
+      "method": "GET",
+      "url": "https://api.vc.bilibili.com/dynamic_svr/v1/dynamic_svr/get_dynamic_detail",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/dynamic/get_dynamic_detail.md#获取特定动态卡片信息",
+      "params": [
+        {
+          "name": "dynamic_id",
+          "type": "unknown",
+          "required": true,
+          "description": "动态id"
+        }
+      ]
+    },
+    {
+      "name": "最近更新UP主列表",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/portal",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/dynamic/get_dynamic_detail.md#最近更新UP主列表",
+      "notes": "*认证方式：Cookie(SESSDATA) 和 Access_Token*",
+      "params": []
+    }
+  ]
+}

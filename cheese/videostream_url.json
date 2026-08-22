@@ -1,0 +1,67 @@
+{
+  "category": "cheese",
+  "subtopic": "videostream_url",
+  "source": [
+    "docs/cheese/videostream_url.md"
+  ],
+  "generated_at": "2026-08-22T14:03:06+08:00",
+  "endpoints": [
+    {
+      "name": "获取课程视频流URL（web端）",
+      "method": "GET",
+      "url": "https://api.bilibili.com/pugv/player/web/playurl",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/cheese/videostream_url.md#获取课程视频流URL（web端）",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "avid",
+          "type": "num",
+          "required": true,
+          "description": "课程avid"
+        },
+        {
+          "name": "ep_id",
+          "type": "num",
+          "required": true,
+          "description": "课程epid"
+        },
+        {
+          "name": "cid",
+          "type": "num",
+          "required": true,
+          "description": "视频cid"
+        },
+        {
+          "name": "qn",
+          "type": "num",
+          "required": false,
+          "description": "视频清晰度选择",
+          "note": "参考[qn定义](../video/videostream_url.md#qn视频清晰度标识)"
+        },
+        {
+          "name": "fnver",
+          "type": "num",
+          "required": false,
+          "description": "视频流版本",
+          "note": "参考[fnver定义](../video/videostream_url.md#fnver视频流版本标识)"
+        },
+        {
+          "name": "fnval",
+          "type": "num",
+          "required": false,
+          "description": "视频流类型",
+          "note": "参考[fnval定义](../video/videostream_url.md#fnval视频流格式标识)"
+        },
+        {
+          "name": "fourk",
+          "type": "num",
+          "required": false,
+          "description": "是否允许4K视频",
+          "note": "默认为0<br />画质最高1080P：0<br />画质最高4K：1"
+        }
+      ]
+    }
+  ]
+}
