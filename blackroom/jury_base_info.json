@@ -2,7 +2,7 @@
   "category": "blackroom",
   "subtopic": "jury_base_info",
   "source": [
-    "docs/blackroom/jury_base_info.md"
+    "docs/blackroom/jury/base_info.md"
   ],
   "generated_at": "2026-08-22T14:08:26+08:00",
   "endpoints": [
@@ -12,7 +12,7 @@
       "url": "https://api.bilibili.com/x/credit/v2/jury/jury",
       "description": "",
       "endpoint_type": "rest",
-      "doc_source": "docs/blackroom/jury_base_info.md#基本数据",
+      "doc_source": "docs/blackroom/jury/base_info.md#基本数据",
       "notes": "认证方式：Cookie（SESSDATA）或 APP",
       "params": [
         {
@@ -29,7 +29,7 @@
       "url": "https://api.bilibili.com/x/credit/jury/jury",
       "description": "",
       "endpoint_type": "rest",
-      "doc_source": "docs/blackroom/jury_base_info.md#基本数据(旧API)",
+      "doc_source": "docs/blackroom/jury/base_info.md#基本数据(旧API)",
       "params": []
     },
     {
@@ -38,7 +38,7 @@
       "url": "https://api.bilibili.com/x/credit/v2/jury/kpi",
       "description": "",
       "endpoint_type": "rest",
-      "doc_source": "docs/blackroom/jury_base_info.md#统计信息",
+      "doc_source": "docs/blackroom/jury/base_info.md#统计信息",
       "notes": "认证方式：Cookie",
       "params": [
         {
@@ -56,7 +56,7 @@
       "url": "https://api.bilibili.com/x/credit/jury/kpi",
       "description": "",
       "endpoint_type": "rest",
-      "doc_source": "docs/blackroom/jury_base_info.md#统计信息(旧API)",
+      "doc_source": "docs/blackroom/jury/base_info.md#统计信息(旧API)",
       "notes": "认证方式：Cookie（SESSDATA）或APP",
       "params": [
         {
@@ -73,7 +73,7 @@
       "url": "https://api.bilibili.com/x/credit/v2/jury/requirement",
       "description": "",
       "endpoint_type": "rest",
-      "doc_source": "docs/blackroom/jury_base_info.md#检查申请风纪委员会资格",
+      "doc_source": "docs/blackroom/jury/base_info.md#检查申请风纪委员会资格",
       "notes": "新版; 认证方式：Cookie（SESSDATA）或APP",
       "params": [
         {

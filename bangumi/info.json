@@ -111,61 +111,13 @@
           "description": ""
         },
         {
-          "name": "icon",
-          "type": "str",
-          "required": false,
-          "description": ""
-        },
-        {
-          "name": "pure_text",
-          "type": "str",
-          "required": false,
-          "description": ""
-        },
-        {
-          "name": "text",
-          "type": "str",
-          "required": false,
-          "description": ""
-        },
-        {
-          "name": "value",
-          "type": "num",
-          "required": false,
-          "description": ""
-        },
-        {
-          "name": "coin",
-          "type": "num",
-          "required": false,
-          "description": ""
-        },
-        {
           "name": "danmakus",
           "type": "num",
           "required": false,
           "description": ""
         },
         {
-          "name": "likes",
-          "type": "num",
-          "required": false,
-          "description": ""
-        },
-        {
           "name": "play",
-          "type": "num",
-          "required": false,
-          "description": ""
-        },
-        {
-          "name": "reply",
-          "type": "num",
-          "required": false,
-          "description": ""
-        },
-        {
-          "name": "vt",
           "type": "num",
           "required": false,
           "description": ""
@@ -279,12 +231,6 @@
           "description": ""
         },
         {
-          "name": "text",
-          "type": "str",
-          "required": false,
-          "description": ""
-        },
-        {
           "name": "text_color",
           "type": "str",
           "required": false,
@@ -337,12 +283,6 @@
           "type": "num",
           "required": false,
           "description": ""
-        },
-        {
-          "name": "season_id",
-          "type": "str",
-          "required": true,
-          "description": "剧集ssid"
         }
       ]
     }

@@ -136,12 +136,6 @@
           "required": false,
           "description": "是否带 UP 身份标识",
           "note": "0：普通<br />4：带有标识"
-        },
-        {
-          "name": "csrf",
-          "type": "str",
-          "required": true,
-          "description": "CSRF Token（位于 Cookie）"
         }
       ]
     },

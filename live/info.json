@@ -4,7 +4,7 @@
   "source": [
     "docs/live/info.md"
   ],
-  "generated_at": "2026-08-22T14:10:00+08:00",
+  "generated_at": "2026-08-22T14:21:37+08:00",
   "endpoints": [
     {
       "name": "获取直播间信息",
@@ -129,27 +129,27 @@
         {
           "name": "room_id",
           "type": "num",
-          "required": false,
+          "required": true,
           "description": "直播间id"
         },
         {
           "name": "protocol",
           "type": "str",
-          "required": false,
+          "required": true,
           "description": "直播协议",
           "note": "0：http_stream<br/>1：http_hls<br/>可多选, 使用英文逗号分隔"
         },
         {
           "name": "format",
           "type": "str",
-          "required": false,
+          "required": true,
           "description": "格式",
           "note": "0：flv<br/>1：ts<br/>2：fmp4<br/>可多选, 使用英文逗号分隔"
         },
         {
           "name": "codec",
           "type": "str",
-          "required": false,
+          "required": true,
           "description": "编码格式",
           "note": "0：AVC<br/>1：HEVC<br/>可多选, 使用英文逗号分隔"
         },

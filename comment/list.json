@@ -132,53 +132,6 @@
           "type": "str",
           "required": false,
           "description": "1315875"
-        },
-        {
-          "name": "offset",
-          "type": "str",
-          "required": false,
-          "description": "一个套着字符串皮的 JSON Object",
-          "note": "上次响应 `data.cursor.pagination_reply.next_offset` 的值, 获取第一页时为空, 其余见下参考"
-        },
-        {
-          "name": "type",
-          "type": "num",
-          "required": false,
-          "description": "类型",
-          "note": "当 URL 参数 mode 为 2 时, 此项为 3<br />当 URL 参数 mode 为 3 时, 此项为 1"
-        },
-        {
-          "name": "direction",
-          "type": "num",
-          "required": false,
-          "description": "方向",
-          "note": "1: 正序(默认)<br />2: 倒序"
-        },
-        {
-          "name": "data",
-          "type": "object",
-          "required": false,
-          "description": "分页数据",
-          "note": "当 type 为 1 时存在"
-        },
-        {
-          "name": "Data",
-          "type": "object",
-          "required": false,
-          "description": "分页数据",
-          "note": "当 type 为 3 时存在"
-        },
-        {
-          "name": "pn",
-          "type": "num",
-          "required": false,
-          "description": "页码 (上次响应 `data.cursor.next` 的值)"
-        },
-        {
-          "name": "cursor",
-          "type": "num",
-          "required": false,
-          "description": "上次响应 `data.cursor.next` 的值"
         }
       ]
     },

@@ -158,12 +158,6 @@
           "description": "1"
         },
         {
-          "name": "id",
-          "type": "num",
-          "required": true,
-          "description": "合集内视频 ID"
-        },
-        {
           "name": "order",
           "type": "num",
           "required": true,
@@ -236,12 +230,6 @@
           "required": false,
           "description": "是否完结",
           "note": "0：未完结<br />1：完结"
-        },
-        {
-          "name": "id",
-          "type": "num",
-          "required": true,
-          "description": "小节 ID"
         },
         {
           "name": "sort",
@@ -338,12 +326,6 @@
           "type": "str",
           "required": true,
           "description": "视频标题"
-        },
-        {
-          "name": "csrf",
-          "type": "str",
-          "required": false,
-          "description": "CSRF Token (位于 Cookie 中 bili_jct)"
         }
       ]
     },

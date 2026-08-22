@@ -28,7 +28,7 @@ def parse_params(table_lines):
             idx['type'] = i
         elif ('内容' in h) and idx['desc'] is None:
             idx['desc'] = i
-        elif ('必要' in h) and idx['required'] is None:
+        elif ('必要' in h or '必填' in h) and idx['required'] is None:
             idx['required'] = i
         elif ('备注' in h) and idx['note'] is None:
             idx['note'] = i
@@ -64,7 +64,8 @@ def parse_params(table_lines):
         if ptype == 'unknown':
             ptype = 'unknown' if raw_type else 'str'
         req_raw = cells[idx['required']] if idx['required'] is not None else ''
-        required = ('必要' in req_raw or '必要' in req_raw) and ('不必要' not in req_raw) and ('非必要' not in req_raw)
+        req_txt = req_raw + '必填'
+        required = ('必要' in req_txt) and ('不必要' not in req_raw) and ('非必要' not in req_raw) and ('不必填' not in req_raw)
         p = {
             'name': name,
             'type': ptype,

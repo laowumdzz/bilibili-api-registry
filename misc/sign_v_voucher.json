@@ -2,7 +2,7 @@
   "category": "misc",
   "subtopic": "sign_v_voucher",
   "source": [
-    "docs/misc/sign_v_voucher.md"
+    "docs/misc/sign/v_voucher.md"
   ],
   "generated_at": "2026-08-22T14:03:19+08:00",
   "endpoints": [
@@ -12,7 +12,7 @@
       "url": "https://api.bilibili.com/x/gaia-vgate/v1/register",
       "description": "",
       "endpoint_type": "rest",
-      "doc_source": "docs/misc/sign_v_voucher.md#从 v_voucher 申请 captcha",
+      "doc_source": "docs/misc/sign/v_voucher.md#从 v_voucher 申请 captcha",
       "params": [
         {
           "name": "csrf",
@@ -34,7 +34,7 @@
       "url": "https://api.bilibili.com/x/gaia-vgate/v1/validate",
       "description": "",
       "endpoint_type": "rest",
-      "doc_source": "docs/misc/sign_v_voucher.md#从验证结果获取 grisk_id",
+      "doc_source": "docs/misc/sign/v_voucher.md#从验证结果获取 grisk_id",
       "params": [
         {
           "name": "csrf",

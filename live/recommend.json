@@ -4,7 +4,7 @@
   "source": [
     "docs/live/recommend.md"
   ],
-  "generated_at": "2026-08-22T14:10:00+08:00",
+  "generated_at": "2026-08-22T14:21:37+08:00",
   "endpoints": [
     {
       "name": "主页获取直播推荐",

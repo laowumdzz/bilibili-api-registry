@@ -189,13 +189,6 @@
           "description": "从全文第几个字开始变蓝"
         },
         {
-          "name": "type",
-          "type": "num",
-          "required": false,
-          "description": "1",
-          "note": "可能 1 代表链接到用户 mid"
-        },
-        {
           "name": "length",
           "type": "num",
           "required": false,
@@ -375,32 +368,6 @@
           "required": false,
           "description": "关闭评论flag",
           "note": "同上, 上二选一"
-        },
-        {
-          "name": "from_source",
-          "type": "str",
-          "required": false,
-          "description": "`dyn.web.list`",
-          "note": "作用不明"
-        },
-        {
-          "name": "from_topic_id",
-          "type": "num",
-          "required": false,
-          "description": "0",
-          "note": "作用不明"
-        },
-        {
-          "name": "id",
-          "type": "num",
-          "required": true,
-          "description": "话题id"
-        },
-        {
-          "name": "name",
-          "type": "str",
-          "required": false,
-          "description": "话题名"
         }
       ]
     },

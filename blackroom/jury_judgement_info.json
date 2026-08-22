@@ -2,7 +2,7 @@
   "category": "blackroom",
   "subtopic": "jury_judgement_info",
   "source": [
-    "docs/blackroom/jury_judgement_info.md"
+    "docs/blackroom/jury/judgement_info.md"
   ],
   "generated_at": "2026-08-22T14:08:26+08:00",
   "endpoints": [
@@ -12,7 +12,7 @@
       "url": "https://api.bilibili.com/x/credit/v2/jury/case/info",
       "description": "",
       "endpoint_type": "rest",
-      "doc_source": "docs/blackroom/jury_judgement_info.md#获取单个案件信息",
+      "doc_source": "docs/blackroom/jury/judgement_info.md#获取单个案件信息",
       "notes": "认证方式：Cookie（SESSDATA）或APP",
       "params": [
         {
@@ -35,7 +35,7 @@
       "url": "https://api.bilibili.com/x/credit/jury/juryCase",
       "description": "",
       "endpoint_type": "rest",
-      "doc_source": "docs/blackroom/jury_judgement_info.md#获取单个案件信息",
+      "doc_source": "docs/blackroom/jury/judgement_info.md#获取单个案件信息",
       "notes": "认证方式：Cookie（SESSDATA）或APP",
       "params": []
     },
@@ -45,7 +45,7 @@
       "url": "https://api.bilibili.com/x/credit/jury/caseInfo",
       "description": "",
       "endpoint_type": "rest",
-      "doc_source": "docs/blackroom/jury_judgement_info.md#查询案件众裁信息",
+      "doc_source": "docs/blackroom/jury/judgement_info.md#查询案件众裁信息",
       "params": [
         {
           "name": "cid",
@@ -61,7 +61,7 @@
       "url": "https://api.bilibili.com/x/credit/v2/jury/case/list",
       "description": "",
       "endpoint_type": "rest",
-      "doc_source": "docs/blackroom/jury_judgement_info.md#查询我的众裁记录",
+      "doc_source": "docs/blackroom/jury/judgement_info.md#查询我的众裁记录",
       "notes": "认证方式：Cookie",
       "params": [
         {
@@ -92,7 +92,7 @@
       "url": "https://api.bilibili.com/x/credit/jury/caseList",
       "description": "",
       "endpoint_type": "rest",
-      "doc_source": "docs/blackroom/jury_judgement_info.md#查询案件众裁信息(旧 api)",
+      "doc_source": "docs/blackroom/jury/judgement_info.md#查询案件众裁信息(旧 api)",
       "notes": "认证方式：Cookie（SESSDATA）或APP",
       "params": [
         {
@@ -123,7 +123,7 @@
       "url": "https://api.bilibili.com/x/credit/v2/jury/case/opinion",
       "description": "",
       "endpoint_type": "rest",
-      "doc_source": "docs/blackroom/jury_judgement_info.md#获取众议观点",
+      "doc_source": "docs/blackroom/jury/judgement_info.md#获取众议观点",
       "notes": "认证方式：Cookie",
       "params": [
         {
@@ -161,7 +161,7 @@
       "url": "https://api.bilibili.com/x/credit/jury/case/opinion",
       "description": "",
       "endpoint_type": "rest",
-      "doc_source": "docs/blackroom/jury_judgement_info.md#获取众议观点",
+      "doc_source": "docs/blackroom/jury/judgement_info.md#获取众议观点",
       "params": []
     }
   ]

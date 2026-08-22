@@ -2,7 +2,7 @@
   "category": "misc",
   "subtopic": "sign_bili_ticket",
   "source": [
-    "docs/misc/sign_bili_ticket.md"
+    "docs/misc/sign/bili_ticket.md"
   ],
   "generated_at": "2026-08-22T14:03:19+08:00",
   "endpoints": [
@@ -12,7 +12,7 @@
       "url": "https://api.bilibili.com/bapis/bilibili.api.ticket.v1.Ticket/GenWebTicket",
       "description": "",
       "endpoint_type": "rest",
-      "doc_source": "docs/misc/sign_bili_ticket.md#接口",
+      "doc_source": "docs/misc/sign/bili_ticket.md#接口",
       "notes": "鉴权方式: 请求头 `Referer` 为空或 `.bilibili.com` 子域下任意页",
       "params": [
         {

@@ -589,18 +589,6 @@
           "note": "从视频上传接口获取, 无后缀名"
         },
         {
-          "name": "title",
-          "type": "str",
-          "required": true,
-          "description": "分 P 标题"
-        },
-        {
-          "name": "desc",
-          "type": "str",
-          "required": true,
-          "description": "分 P 简介"
-        },
-        {
           "name": "cid",
           "type": "num",
           "required": true,
@@ -781,12 +769,6 @@
           "note": "0: 无"
         },
         {
-          "name": "csrf",
-          "type": "str",
-          "required": true,
-          "description": "CSRF Token (位于 Cookie 中 bili_jct)"
-        },
-        {
           "name": "new_web_edit",
           "type": "num",
           "required": false,
@@ -939,13 +921,6 @@
           "note": "默认为 json(推荐), 留空为 xml"
         },
         {
-          "name": "profile",
-          "type": "str",
-          "required": true,
-          "description": "上传配置?",
-          "note": "与上一个接口保持相同"
-        },
-        {
           "name": "filesize",
           "type": "num",
           "required": true,
@@ -962,9 +937,9 @@
         {
           "name": "biz_id",
           "type": "num",
-          "required": true,
+          "required": false,
           "description": "业务 ID?",
-          "note": "上一个接口返回, 且后面要用<br />feedback/bup 不必要"
+          "note": "必要性文档未标注(默认可选); feedback/bup 不必要"
         },
         {
           "name": "partNumber",
@@ -995,13 +970,6 @@
           "note": "自行计算: 文件大小除以分块大小并向上取整"
         },
         {
-          "name": "size",
-          "type": "num",
-          "required": true,
-          "description": "该分块大小",
-          "note": "该实际上传字节数"
-        },
-        {
           "name": "start",
           "type": "num",
           "required": true,
@@ -1023,53 +991,11 @@
           "note": "视频文件大小, 单位 字节"
         },
         {
-          "name": "output",
-          "type": "str",
-          "required": false,
-          "description": "输出格式",
-          "note": "默认为 json(推荐), 留空为 xml"
-        },
-        {
-          "name": "name",
-          "type": "str",
-          "required": true,
-          "description": "文件名",
-          "note": "视频文件名"
-        },
-        {
-          "name": "profile",
-          "type": "str",
-          "required": true,
-          "description": "上传配置?",
-          "note": "与上一个接口相同, 普通视频: ugcfx/bup"
-        },
-        {
-          "name": "uploadId",
-          "type": "str",
-          "required": true,
-          "description": "上传 ID",
-          "note": "与上一个接口相同"
-        },
-        {
-          "name": "biz_id",
-          "type": "num",
-          "required": true,
-          "description": "业务 ID?",
-          "note": "与上上一个接口相同"
-        },
-        {
           "name": "parts",
           "type": "array",
           "required": true,
           "description": "各分块信息",
           "note": "按实际上传顺序而不是分块序号顺序"
-        },
-        {
-          "name": "partNumber",
-          "type": "num",
-          "required": true,
-          "description": "分块序号",
-          "note": "从 1 开始"
         },
         {
           "name": "eTag",
