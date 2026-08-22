@@ -1,0 +1,513 @@
+{
+  "category": "video",
+  "subtopic": "collection",
+  "source": [
+    "docs/video/collection.md"
+  ],
+  "generated_at": "2026-08-22T13:48:09+08:00",
+  "endpoints": [
+    {
+      "name": "获取视频合集信息",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/polymer/web-space/seasons_archives_list",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video/collection.md#获取视频合集信息",
+      "notes": "需验证referer",
+      "params": []
+    },
+    {
+      "name": "获取视频合集信息",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/polymer/space/seasons_archives_list",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video/collection.md#获取视频合集信息",
+      "notes": "旧接口, 不推荐使用, 无鉴权验证",
+      "params": [
+        {
+          "name": "mid",
+          "type": "num",
+          "required": true,
+          "description": "用户 mid",
+          "note": "创建者的 mid，但也可以是任意的非负整数"
+        },
+        {
+          "name": "season_id",
+          "type": "num",
+          "required": true,
+          "description": "视频合集 ID"
+        },
+        {
+          "name": "sort_reverse",
+          "type": "bool",
+          "required": false,
+          "description": "排序方式",
+          "note": "true: 升序排序<br />false: 默认排序"
+        },
+        {
+          "name": "page_num",
+          "type": "num",
+          "required": false,
+          "description": "页码索引",
+          "note": "默认为 1"
+        },
+        {
+          "name": "page_size",
+          "type": "num",
+          "required": false,
+          "description": "单页内容数量",
+          "note": "默认为 30"
+        },
+        {
+          "name": "gaia_vtoken",
+          "type": "str",
+          "required": false,
+          "description": "风控验证?",
+          "note": "若被风控则必要(如User-Agent不正常)"
+        },
+        {
+          "name": "web_location",
+          "type": "str",
+          "required": false,
+          "description": "页面位置?",
+          "note": "333.999"
+        },
+        {
+          "name": "w_rid",
+          "type": "str",
+          "required": false,
+          "description": "WBI 签名",
+          "note": "参见 [WBI 签名](../misc/sign/wbi.md)"
+        },
+        {
+          "name": "wts",
+          "type": "num",
+          "required": false,
+          "description": "UNIX 秒级时间戳",
+          "note": "参见 [WBI 签名](../misc/sign/wbi.md)"
+        }
+      ]
+    },
+    {
+      "name": "只获取系列视频",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/polymer/web-space/home/seasons_series",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video/collection.md#只获取系列视频",
+      "params": [
+        {
+          "name": "mid",
+          "type": "num",
+          "required": true,
+          "description": "用户 mid"
+        },
+        {
+          "name": "page_num",
+          "type": "num",
+          "required": true,
+          "description": "页码索引"
+        },
+        {
+          "name": "page_size",
+          "type": "num",
+          "required": true,
+          "description": "单页内容数量"
+        },
+        {
+          "name": "gaia_vtoken",
+          "type": "str",
+          "required": false,
+          "description": "风控验证?",
+          "note": "若被风控则必要(如User-Agent不正常)"
+        },
+        {
+          "name": "w_rid",
+          "type": "str",
+          "required": false,
+          "description": "WBI 签名",
+          "note": "参见 [WBI 签名](../misc/sign/wbi.md)"
+        },
+        {
+          "name": "wts",
+          "type": "num",
+          "required": false,
+          "description": "UNIX 秒级时间戳",
+          "note": "参见 [WBI 签名](../misc/sign/wbi.md)"
+        }
+      ]
+    },
+    {
+      "name": "获取系列和合集视频",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/polymer/web-space/seasons_series_list",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video/collection.md#获取系列和合集视频",
+      "notes": "鉴权方式: 请求头 User-Agent 为正常浏览器, 若仍被风控则请求头再带上 Referer 为 `.bilibili.com` 下任意页",
+      "params": [
+        {
+          "name": "mid",
+          "type": "num",
+          "required": true,
+          "description": "用户 mid"
+        },
+        {
+          "name": "page_num",
+          "type": "num",
+          "required": true,
+          "description": "页码",
+          "note": "默认为 1"
+        },
+        {
+          "name": "page_size",
+          "type": "num",
+          "required": true,
+          "description": "每页数量",
+          "note": "默认为 20"
+        },
+        {
+          "name": "w_rid",
+          "type": "str",
+          "required": false,
+          "description": "WBI 签名",
+          "note": "参见 [WBI 签名](../misc/sign/wbi.md)"
+        },
+        {
+          "name": "wts",
+          "type": "num",
+          "required": false,
+          "description": "UNIX 秒级时间戳",
+          "note": "参见 [WBI 签名](../misc/sign/wbi.md)"
+        },
+        {
+          "name": "web_location",
+          "type": "str",
+          "required": false,
+          "description": "页面位置?",
+          "note": "333.999"
+        }
+      ]
+    },
+    {
+      "name": "查询指定系列",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/series/series",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video/collection.md#查询指定系列",
+      "params": [
+        {
+          "name": "series_id",
+          "type": "num",
+          "required": true,
+          "description": "系列ID"
+        }
+      ]
+    },
+    {
+      "name": "获取指定系列视频",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/series/archives",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video/collection.md#获取指定系列视频",
+      "params": [
+        {
+          "name": "mid",
+          "type": "num",
+          "required": true,
+          "description": "用户 mid"
+        },
+        {
+          "name": "series_id",
+          "type": "num",
+          "required": true,
+          "description": "系列ID"
+        },
+        {
+          "name": "only_normal",
+          "type": "bool",
+          "required": false,
+          "description": "作用尚不明确",
+          "note": "默认为 true"
+        },
+        {
+          "name": "sort",
+          "type": "str",
+          "required": false,
+          "description": "排序方式",
+          "note": "desc: 默认排序<br />asc: 升序排序"
+        },
+        {
+          "name": "pn",
+          "type": "num",
+          "required": false,
+          "description": "页码",
+          "note": "默认为 1"
+        },
+        {
+          "name": "ps",
+          "type": "num",
+          "required": false,
+          "description": "每页数量",
+          "note": "默认为 20"
+        },
+        {
+          "name": "current_mid",
+          "type": "num",
+          "required": false,
+          "description": "当前用户 mid",
+          "note": "用于 `playback_position` 播放进度"
+        }
+      ]
+    },
+    {
+      "name": "根据关键词查找视频",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/series/recArchivesByKeywords",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video/collection.md#根据关键词查找视频",
+      "params": [
+        {
+          "name": "mid",
+          "type": "num",
+          "required": true,
+          "description": "用户 mid"
+        },
+        {
+          "name": "keywords",
+          "type": "str",
+          "required": true,
+          "description": "关键词",
+          "note": "可为空, 即获取所有视频"
+        },
+        {
+          "name": "ps",
+          "type": "num",
+          "required": false,
+          "description": "每页视频数",
+          "note": "默认为 0, 留空为 20，最大值 100"
+        },
+        {
+          "name": "pn",
+          "type": "num",
+          "required": false,
+          "description": "页码",
+          "note": "留空为 1，为 0 则直接忽略 ps 参数获取所有"
+        },
+        {
+          "name": "orderby",
+          "type": "str",
+          "required": false,
+          "description": "排序方式",
+          "note": "最新发布: pubdate(默认)<br />最多播放: views<br />senddate: 最新发布"
+        },
+        {
+          "name": "series_id",
+          "type": "num",
+          "required": false,
+          "description": "系列 ID",
+          "note": "用于过滤结果, 即若某一视频包含在系列内则不返回该视频"
+        }
+      ]
+    },
+    {
+      "name": "创建视频列表",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/series/series/createAndAddArchives",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video/collection.md#创建视频列表",
+      "notes": "认证方式: Cookie (SESSDATA)",
+      "params": [
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token (即 Cookies 中 bili_jct )"
+        },
+        {
+          "name": "mid",
+          "type": "num",
+          "required": true,
+          "description": "用户 mid"
+        },
+        {
+          "name": "name",
+          "type": "str",
+          "required": true,
+          "description": "标题"
+        },
+        {
+          "name": "keywords",
+          "type": "str",
+          "required": false,
+          "description": "关键词"
+        },
+        {
+          "name": "description",
+          "type": "str",
+          "required": false,
+          "description": "简介"
+        },
+        {
+          "name": "aids",
+          "type": "str",
+          "required": false,
+          "description": "视频 aid 列表",
+          "note": "以 `,` 分隔, 如 `2,112861,112861976201494,976201494`"
+        }
+      ]
+    },
+    {
+      "name": "删除视频列表",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/series/series/delete",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video/collection.md#删除视频列表",
+      "notes": "认证方式: Cookie (SESSDATA)",
+      "params": [
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token (即 Cookies 中 bili_jct )"
+        },
+        {
+          "name": "mid",
+          "type": "num",
+          "required": true,
+          "description": "用户 mid"
+        },
+        {
+          "name": "series_id",
+          "type": "num",
+          "required": true,
+          "description": "视频列表 ID"
+        },
+        {
+          "name": "aids",
+          "type": "str",
+          "required": false,
+          "description": "空"
+        }
+      ]
+    },
+    {
+      "name": "删除视频列表中的稿件",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/series/series/delArchives",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video/collection.md#删除视频列表中的稿件",
+      "notes": "认证方式: Cookie (SESSDATA)",
+      "params": [
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token (即 Cookies 中 bili_jct )"
+        },
+        {
+          "name": "mid",
+          "type": "num",
+          "required": true,
+          "description": "用户 mid"
+        },
+        {
+          "name": "series_id",
+          "type": "num",
+          "required": true,
+          "description": "视频列表 ID"
+        },
+        {
+          "name": "aids",
+          "type": "str",
+          "required": true,
+          "description": "视频 aid 列表",
+          "note": "以 `,` 分隔, 如 `2,112861,112861976201494,976201494`"
+        }
+      ]
+    },
+    {
+      "name": "添加稿件至视频列表",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/series/series/addArchives",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video/collection.md#添加稿件至视频列表",
+      "notes": "认证方式: Cookie (SESSDATA)",
+      "params": []
+    },
+    {
+      "name": "编辑视频列表信息",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/series/series/update",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video/collection.md#编辑视频列表信息",
+      "notes": "认证方式: Cookie (SESSDATA)",
+      "params": [
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token (即 Cookies 中 bili_jct )"
+        },
+        {
+          "name": "mid",
+          "type": "num",
+          "required": true,
+          "description": "用户 mid"
+        },
+        {
+          "name": "series_id",
+          "type": "num",
+          "required": true,
+          "description": "视频列表 ID"
+        },
+        {
+          "name": "name",
+          "type": "str",
+          "required": true,
+          "description": "标题"
+        },
+        {
+          "name": "keywords",
+          "type": "str",
+          "required": false,
+          "description": "关键词"
+        },
+        {
+          "name": "description",
+          "type": "str",
+          "required": false,
+          "description": "简介"
+        },
+        {
+          "name": "add_aids",
+          "type": "str",
+          "required": false,
+          "description": "视频 aid 列表",
+          "note": "以 `,` 分隔"
+        },
+        {
+          "name": "del_aids",
+          "type": "str",
+          "required": false,
+          "description": "视频 aid 列表"
+        },
+        {
+          "name": "aids",
+          "type": "str",
+          "required": false,
+          "description": "空"
+        }
+      ]
+    }
+  ]
+}

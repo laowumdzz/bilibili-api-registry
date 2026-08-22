@@ -1,0 +1,125 @@
+{
+  "category": "video",
+  "subtopic": "tags",
+  "source": [
+    "docs/video/tags.md"
+  ],
+  "generated_at": "2026-08-22T13:48:10+08:00",
+  "endpoints": [
+    {
+      "name": "获取视频TAG信息（新）",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/web-interface/view/detail/tag",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video/tags.md#获取视频TAG信息（新）",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "aid",
+          "type": "num",
+          "required": true,
+          "description": "稿件avid",
+          "note": "avid与bvid任选一个"
+        },
+        {
+          "name": "bvid",
+          "type": "str",
+          "required": true,
+          "description": "稿件bvid",
+          "note": "avid与bvid任选一个"
+        },
+        {
+          "name": "cid",
+          "type": "num",
+          "required": false,
+          "description": "分P cid",
+          "note": "提供此参数可返回对应分P的BGM信息"
+        }
+      ]
+    },
+    {
+      "name": "获取视频TAG信息（旧）",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/tag/archive/tags",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video/tags.md#获取视频TAG信息（旧）",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "aid",
+          "type": "num",
+          "required": true,
+          "description": "稿件avid",
+          "note": "avid与bvid任选一个"
+        },
+        {
+          "name": "bvid",
+          "type": "str",
+          "required": true,
+          "description": "稿件bvid",
+          "note": "avid与bvid任选一个"
+        }
+      ]
+    },
+    {
+      "name": "点赞&取消点赞视频TAG",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/tag/archive/like2",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video/tags.md#点赞&取消点赞视频TAG",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "aid",
+          "type": "num",
+          "required": true,
+          "description": "稿件avid"
+        },
+        {
+          "name": "tag_id",
+          "type": "num",
+          "required": true,
+          "description": "tag_id"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    },
+    {
+      "name": "点踩&取消点踩视频TAG",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/tag/archive/hate2",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video/tags.md#点踩&取消点踩视频TAG",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "aid",
+          "type": "num",
+          "required": true,
+          "description": "稿件avid"
+        },
+        {
+          "name": "tag_id",
+          "type": "num",
+          "required": true,
+          "description": "tag_id"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于cookie）"
+        }
+      ]
+    }
+  ]
+}

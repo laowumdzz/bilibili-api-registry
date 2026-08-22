@@ -1,0 +1,50 @@
+{
+  "category": "video",
+  "subtopic": "status_number",
+  "source": [
+    "docs/video/status_number.md"
+  ],
+  "generated_at": "2026-08-22T13:48:10+08:00",
+  "endpoints": [
+    {
+      "name": "视频状态数（仅avid）",
+      "method": "GET",
+      "url": "https://api.bilibili.com/archive_stat/stat",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video/status_number.md#视频状态数（仅avid）",
+      "params": [
+        {
+          "name": "aid",
+          "type": "num",
+          "required": true,
+          "description": "稿件avid"
+        }
+      ]
+    },
+    {
+      "name": "视频状态数（bvid/avid）",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/web-interface/archive/stat",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video/status_number.md#视频状态数（bvid/avid）",
+      "params": [
+        {
+          "name": "aid",
+          "type": "num",
+          "required": true,
+          "description": "稿件avid",
+          "note": "avid与bvid任选一个"
+        },
+        {
+          "name": "bvid",
+          "type": "str",
+          "required": true,
+          "description": "稿件bvid",
+          "note": "avid与bvid任选一个"
+        }
+      ]
+    }
+  ]
+}

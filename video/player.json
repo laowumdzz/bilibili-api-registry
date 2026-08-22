@@ -1,0 +1,118 @@
+{
+  "category": "video",
+  "subtopic": "player",
+  "source": [
+    "docs/video/player.md"
+  ],
+  "generated_at": "2026-08-22T13:48:09+08:00",
+  "endpoints": [
+    {
+      "name": "web 播放器信息",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/player/wbi/v2",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video/player.md#web 播放器信息",
+      "params": []
+    },
+    {
+      "name": "web 播放器信息",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/player/v2",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video/player.md#web 播放器信息",
+      "params": [
+        {
+          "name": "aid",
+          "type": "num",
+          "required": true,
+          "description": "稿件 avid",
+          "note": "aid 与 bvid 任选"
+        },
+        {
+          "name": "bvid",
+          "type": "str",
+          "required": true,
+          "description": "稿件 bvid",
+          "note": "aid 与 bvid 任选"
+        },
+        {
+          "name": "cid",
+          "type": "num",
+          "required": true,
+          "description": "稿件 cid"
+        },
+        {
+          "name": "season_id",
+          "type": "num",
+          "required": false,
+          "description": "番剧 season_id"
+        },
+        {
+          "name": "ep_id",
+          "type": "num",
+          "required": false,
+          "description": "剧集 ep_id"
+        },
+        {
+          "name": "w_rid",
+          "type": "str",
+          "required": false,
+          "description": "WBI 签名"
+        },
+        {
+          "name": "wts",
+          "type": "num",
+          "required": false,
+          "description": "当前 unix 时间戳"
+        }
+      ]
+    },
+    {
+      "name": "播放反馈",
+      "method": "POST",
+      "url": "https://app.bilibili.com/x/resource/laser2",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video/player.md#播放反馈",
+      "params": [
+        {
+          "name": "mid",
+          "type": "num",
+          "required": false,
+          "description": "当前用户 mid",
+          "note": "未登录为空"
+        },
+        {
+          "name": "buvid",
+          "type": "str",
+          "required": true,
+          "description": "BUVID (APP) 或 buvid3 (Web)",
+          "note": "可为任意非空字符串"
+        },
+        {
+          "name": "app_key",
+          "type": "str",
+          "required": true,
+          "description": "APP 密钥",
+          "note": "Web: web_player<br />可为任意非空字符串"
+        },
+        {
+          "name": "url",
+          "type": "str",
+          "required": false,
+          "description": "日志 URL",
+          "note": "从 [上传接口](../creativecenter/upload.md#上传接口) 得到的 upos 协议 URL"
+        },
+        {
+          "name": "task_type",
+          "type": "num",
+          "required": false,
+          "description": "任务类型",
+          "note": "300: 播放卡顿<br />301: 进度条君无法调戏<br />354: 校园网无法访问<br />303: 弹幕无法显示<br />553: 跳过首尾时间有误<br />304: 出现浮窗广告<br />305: 无限小电视<br />302: 音画不同步<br />306: 黑屏<br />307: 其他"
+        }
+      ]
+    }
+  ]
+}

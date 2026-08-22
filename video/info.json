@@ -1,0 +1,142 @@
+{
+  "category": "video",
+  "subtopic": "info",
+  "source": [
+    "docs/video/info.md"
+  ],
+  "generated_at": "2026-08-22T13:48:09+08:00",
+  "endpoints": [
+    {
+      "name": "获取视频详细信息(web端)",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/web-interface/wbi/view",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video/info.md#获取视频详细信息(web端)",
+      "params": []
+    },
+    {
+      "name": "获取视频详细信息(web端)",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/web-interface/view",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video/info.md#获取视频详细信息(web端)",
+      "notes": "认证方式：Cookie(SESSDATA)",
+      "params": [
+        {
+          "name": "aid",
+          "type": "num",
+          "required": true,
+          "description": "稿件avid",
+          "note": "avid与bvid任选一个"
+        },
+        {
+          "name": "bvid",
+          "type": "str",
+          "required": true,
+          "description": "稿件bvid",
+          "note": "avid与bvid任选一个"
+        }
+      ]
+    },
+    {
+      "name": "获取视频详细信息(web端)",
+      "method": "GET",
+      "url": "https://i1.hdslb.com/bfs/archive/ea0dd34bf41e23a68175680a00e3358cd249105f.jpg",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video/info.md#获取视频详细信息(web端)",
+      "params": []
+    },
+    {
+      "name": "获取视频超详细信息(web端)",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/web-interface/view/detail",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video/info.md#获取视频超详细信息(web端)",
+      "params": []
+    },
+    {
+      "name": "获取视频超详细信息(web端)",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/web-interface/wbi/view/detail",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video/info.md#获取视频超详细信息(web端)",
+      "notes": "认证方式：Cookie(SESSDATA); 鉴权方式：[Wbi 签名](../misc/sign/wbi.md)",
+      "params": [
+        {
+          "name": "aid",
+          "type": "num",
+          "required": true,
+          "description": "稿件avid",
+          "note": "avid与bvid任选一个"
+        },
+        {
+          "name": "bvid",
+          "type": "str",
+          "required": true,
+          "description": "稿件bvid",
+          "note": "avid与bvid任选一个"
+        },
+        {
+          "name": "need_elec",
+          "type": "num",
+          "required": false,
+          "description": "是否获取UP主充电信息",
+          "note": "0：否<br />1：是"
+        }
+      ]
+    },
+    {
+      "name": "获取视频简介",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/web-interface/archive/desc",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video/info.md#获取视频简介",
+      "params": [
+        {
+          "name": "aid",
+          "type": "num",
+          "required": true,
+          "description": "稿件avid",
+          "note": "avid与bvid任选一个"
+        },
+        {
+          "name": "bvid",
+          "type": "str",
+          "required": true,
+          "description": "稿件bvid",
+          "note": "avid与bvid任选一个"
+        }
+      ]
+    },
+    {
+      "name": "查询视频分P列表 (avid/bvid转cid)",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/player/pagelist",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video/info.md#查询视频分P列表 (avid/bvid转cid)",
+      "params": [
+        {
+          "name": "aid",
+          "type": "num",
+          "required": true,
+          "description": "稿件avid",
+          "note": "avid与bvid任选一个"
+        },
+        {
+          "name": "bvid",
+          "type": "str",
+          "required": true,
+          "description": "稿件bvid",
+          "note": "avid与bvid任选一个"
+        }
+      ]
+    }
+  ]
+}

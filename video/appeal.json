@@ -1,0 +1,79 @@
+{
+  "category": "video",
+  "subtopic": "appeal",
+  "source": [
+    "docs/video/appeal.md"
+  ],
+  "generated_at": "2026-08-22T13:48:09+08:00",
+  "endpoints": [
+    {
+      "name": "获取投诉类型",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/web-interface/archive/appeal/tags",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video/appeal.md#获取投诉类型",
+      "params": []
+    },
+    {
+      "name": "投诉稿件",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/web-interface/appeal/v2/submit",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video/appeal.md#投诉稿件",
+      "notes": "认证方式：Cookie（SESSDATA)",
+      "params": [
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "csrf token(位于cookie bili_jct)",
+          "note": "位于request body"
+        },
+        {
+          "name": "aid",
+          "type": "num",
+          "required": true,
+          "description": "稿件aid",
+          "note": "位于request body"
+        },
+        {
+          "name": "tid",
+          "type": "num",
+          "required": true,
+          "description": "投诉理由tid",
+          "note": "位于request body"
+        },
+        {
+          "name": "desc",
+          "type": "str",
+          "required": true,
+          "description": "投诉理由详细描述",
+          "note": "位于request body"
+        },
+        {
+          "name": "attach",
+          "type": "str",
+          "required": false,
+          "description": "附件（多个附件用逗号隔开",
+          "note": "位于request body"
+        },
+        {
+          "name": "buid",
+          "type": "str",
+          "required": true,
+          "description": "风控代码",
+          "note": "位于request header"
+        },
+        {
+          "name": "Buid",
+          "type": "str",
+          "required": true,
+          "description": "风控代码",
+          "note": "位于request cookies"
+        }
+      ]
+    }
+  ]
+}

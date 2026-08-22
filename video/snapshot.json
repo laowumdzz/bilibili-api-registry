@@ -1,0 +1,105 @@
+{
+  "category": "video",
+  "subtopic": "snapshot",
+  "source": [
+    "docs/video/snapshot.md"
+  ],
+  "generated_at": "2026-08-22T13:48:10+08:00",
+  "endpoints": [
+    {
+      "name": "获取视频快照（web端）",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/player/videoshot",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video/snapshot.md#获取视频快照（web端）",
+      "params": [
+        {
+          "name": "aid",
+          "type": "num",
+          "required": true,
+          "description": "稿件avid",
+          "note": "avid与bvid任选一个"
+        },
+        {
+          "name": "bvid",
+          "type": "str",
+          "required": true,
+          "description": "稿件bvid",
+          "note": "avid与bvid任选一个"
+        },
+        {
+          "name": "cid",
+          "type": "num",
+          "required": false,
+          "description": "分P cid",
+          "note": "默认为1P"
+        },
+        {
+          "name": "index",
+          "type": "num",
+          "required": false,
+          "description": "json数组截取时间表",
+          "note": "1：需要<br />0：不需要<br />默认为0"
+        }
+      ]
+    },
+    {
+      "name": "获取视频快照（APP端）",
+      "method": "GET",
+      "url": "https://app.bilibili.com/x/v2/view/video/shot",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video/snapshot.md#获取视频快照（APP端）",
+      "notes": "鉴权方式：appkey",
+      "params": [
+        {
+          "name": "aid",
+          "type": "num",
+          "required": true,
+          "description": "稿件avid"
+        },
+        {
+          "name": "appkey",
+          "type": "str",
+          "required": true,
+          "description": "APP密钥"
+        },
+        {
+          "name": "cid",
+          "type": "num",
+          "required": true,
+          "description": "分P cid"
+        },
+        {
+          "name": "ts",
+          "type": "num",
+          "required": true,
+          "description": "当前时间戳"
+        },
+        {
+          "name": "sign",
+          "type": "str",
+          "required": true,
+          "description": "APP签名"
+        }
+      ]
+    },
+    {
+      "name": "获取视频快照（web端）（用于封面预览）",
+      "method": "GET",
+      "url": "https://api.bilibili.com/pvideo",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video/snapshot.md#获取视频快照（web端）（用于封面预览）",
+      "params": [
+        {
+          "name": "aid",
+          "type": "num",
+          "required": true,
+          "description": "稿件avid"
+        }
+      ]
+    }
+  ]
+}

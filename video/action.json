@@ -1,0 +1,514 @@
+{
+  "category": "video",
+  "subtopic": "action",
+  "source": [
+    "docs/video/action.md"
+  ],
+  "generated_at": "2026-08-22T13:48:09+08:00",
+  "endpoints": [
+    {
+      "name": "点赞视频（web端）",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/web-interface/archive/like",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video/action.md#点赞视频（web端）",
+      "notes": "认证方式：仅可Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "aid",
+          "type": "num",
+          "required": true,
+          "description": "稿件 avid",
+          "note": "avid 与 bvid 任选一个"
+        },
+        {
+          "name": "bvid",
+          "type": "str",
+          "required": true,
+          "description": "稿件 bvid",
+          "note": "avid 与 bvid 任选一个"
+        },
+        {
+          "name": "like",
+          "type": "num",
+          "required": true,
+          "description": "操作方式",
+          "note": "1：点赞<br />2：取消赞"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于 Cookie）"
+        }
+      ]
+    },
+    {
+      "name": "点赞视频（APP端）",
+      "method": "POST",
+      "url": "https://app.bilibili.com/x/v2/view/like",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video/action.md#点赞视频（APP端）",
+      "notes": "认证方式：仅可APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP 登录 Token"
+        },
+        {
+          "name": "aid",
+          "type": "num",
+          "required": true,
+          "description": "稿件 avid"
+        },
+        {
+          "name": "like",
+          "type": "num",
+          "required": true,
+          "description": "操作方式",
+          "note": "0：点赞<br />1：取消赞"
+        }
+      ]
+    },
+    {
+      "name": "判断视频近期是否被点赞（双端）",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/web-interface/archive/has/like",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video/action.md#判断视频近期是否被点赞（双端）",
+      "notes": "认证方式：APP或Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP 登录 Token"
+        },
+        {
+          "name": "aid",
+          "type": "num",
+          "required": true,
+          "description": "稿件 avid",
+          "note": "avid 与 bvid 任选一个"
+        },
+        {
+          "name": "bvid",
+          "type": "str",
+          "required": true,
+          "description": "稿件 bvid",
+          "note": "avid 与 bvid 任选一个"
+        }
+      ]
+    },
+    {
+      "name": "点踩视频（App端）",
+      "method": "POST",
+      "url": "https://app.biliapi.net/x/v2/view/dislike",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video/action.md#点踩视频（App端）",
+      "notes": "认证方式：仅可App",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP 登录 Token"
+        },
+        {
+          "name": "aid",
+          "type": "num",
+          "required": true,
+          "description": "视频 aid"
+        },
+        {
+          "name": "dislike",
+          "type": "num",
+          "required": true,
+          "description": "操作类型",
+          "note": "0：点踩<br/>1：取消点踩"
+        }
+      ]
+    },
+    {
+      "name": "投币视频（web端）",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/web-interface/coin/add",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video/action.md#投币视频（web端）",
+      "notes": "认证方式：仅可Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "aid",
+          "type": "num",
+          "required": true,
+          "description": "稿件 avid",
+          "note": "avid 与 bvid 任选一个"
+        },
+        {
+          "name": "bvid",
+          "type": "str",
+          "required": true,
+          "description": "稿件 bvid",
+          "note": "avid 与 bvid 任选一个"
+        },
+        {
+          "name": "multiply",
+          "type": "num",
+          "required": true,
+          "description": "投币数量",
+          "note": "上限为2"
+        },
+        {
+          "name": "select_like",
+          "type": "num",
+          "required": false,
+          "description": "是否附加点赞",
+          "note": "0：不点赞<br />1：同时点赞<br />默认为0"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于 Cookie）"
+        }
+      ]
+    },
+    {
+      "name": "投币视频（APP端）",
+      "method": "POST",
+      "url": "https://app.bilibili.com/x/v2/view/coin/add",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video/action.md#投币视频（APP端）",
+      "notes": "认证方式：仅可APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP 登录 Token"
+        },
+        {
+          "name": "aid",
+          "type": "num",
+          "required": true,
+          "description": "稿件 avid"
+        },
+        {
+          "name": "multiply",
+          "type": "num",
+          "required": true,
+          "description": "投币数量",
+          "note": "上限为2"
+        },
+        {
+          "name": "select_like",
+          "type": "num",
+          "required": false,
+          "description": "附加点赞",
+          "note": "0：不点赞<br />1：同时点赞<br />默认为0"
+        }
+      ]
+    },
+    {
+      "name": "判断视频是否被投币（双端）",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/web-interface/archive/coins",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video/action.md#判断视频是否被投币（双端）",
+      "notes": "认证方式：APP或Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP 登录 Token"
+        },
+        {
+          "name": "aid",
+          "type": "num",
+          "required": true,
+          "description": "稿件 avid",
+          "note": "avid 与 bvid 任选一个"
+        },
+        {
+          "name": "bvid",
+          "type": "str",
+          "required": true,
+          "description": "稿件 bvid",
+          "note": "avid 与 bvid 任选一个"
+        }
+      ]
+    },
+    {
+      "name": "收藏视频（双端）",
+      "method": "POST",
+      "url": "https://api.bilibili.com/medialist/gateway/coll/resource/deal",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video/action.md#收藏视频（双端）",
+      "notes": "认证方式：APP或Cookie（SESSDATA）; 鉴权方式：Cookie方式时需要验证referer为 `.bilibili.com`域名下",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP 登录 Token"
+        },
+        {
+          "name": "rid",
+          "type": "num",
+          "required": true,
+          "description": "稿件 avid"
+        },
+        {
+          "name": "type",
+          "type": "num",
+          "required": true,
+          "description": "必须为2"
+        },
+        {
+          "name": "add_media_ids",
+          "type": "array",
+          "required": true,
+          "description": "需要加入的收藏夹 mlid",
+          "note": "同时添加多个，用`,`（%2C）分隔"
+        },
+        {
+          "name": "del_media_ids",
+          "type": "array",
+          "required": true,
+          "description": "需要取消的收藏夹 mlid",
+          "note": "同时取消多个，用`,`（%2C）分隔"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于 Cookie）"
+        }
+      ]
+    },
+    {
+      "name": "收藏视频（Web端）",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/v3/fav/resource/deal",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video/action.md#收藏视频（Web端）",
+      "notes": "认证方式: Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "rid",
+          "type": "num",
+          "required": true,
+          "description": "稿件 avid"
+        },
+        {
+          "name": "type",
+          "type": "num",
+          "required": true,
+          "description": "必须为2"
+        },
+        {
+          "name": "add_media_ids",
+          "type": "array",
+          "required": true,
+          "description": "需要加入的收藏夹 mlid",
+          "note": "同时添加多个，用`,`（%2C）分隔"
+        },
+        {
+          "name": "del_media_ids",
+          "type": "array",
+          "required": true,
+          "description": "需要取消的收藏夹 mlid",
+          "note": "同时取消多个，用`,`（%2C）分隔"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token (即 Cookie 中 bili_jct)"
+        },
+        {
+          "name": "platform",
+          "type": "str",
+          "required": false,
+          "description": "平台标识?",
+          "note": "web端: web"
+        },
+        {
+          "name": "eab_x",
+          "type": "num",
+          "required": false,
+          "description": "1",
+          "note": "作用尚不明确"
+        },
+        {
+          "name": "ramval",
+          "type": "num",
+          "required": false,
+          "description": "正整数",
+          "note": "可能与在该页面的停留时间相关?"
+        },
+        {
+          "name": "ga",
+          "type": "num",
+          "required": false,
+          "description": "1",
+          "note": "作用尚不明确"
+        },
+        {
+          "name": "gaia_source",
+          "type": "str",
+          "required": false,
+          "description": "???",
+          "note": "web端: web_normal"
+        }
+      ]
+    },
+    {
+      "name": "判断视频是否被收藏（双端）",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/v2/fav/video/favoured",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video/action.md#判断视频是否被收藏（双端）",
+      "notes": "认证方式：APP或Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP 登录 Token"
+        },
+        {
+          "name": "aid",
+          "type": "num",
+          "required": true,
+          "description": "稿件 avid 或稿件 bvid"
+        }
+      ]
+    },
+    {
+      "name": "一键三连视频（web端）",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/web-interface/archive/like/triple",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video/action.md#一键三连视频（web端）",
+      "notes": "认证方式：仅可Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "aid",
+          "type": "num",
+          "required": true,
+          "description": "稿件 avid",
+          "note": "avid 与 bvid 任选一个"
+        },
+        {
+          "name": "bvid",
+          "type": "str",
+          "required": true,
+          "description": "稿件 bvid",
+          "note": "avid 与 bvid 任选一个"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": true,
+          "description": "CSRF Token（位于 Cookie）"
+        }
+      ]
+    },
+    {
+      "name": "一键三连视频（APP端）",
+      "method": "POST",
+      "url": "https://app.bilibili.com/x/v2/view/like/triple",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video/action.md#一键三连视频（APP端）",
+      "notes": "认证方式：仅可APP",
+      "params": [
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP 登录 Token"
+        },
+        {
+          "name": "aid",
+          "type": "num",
+          "required": true,
+          "description": "稿件 avid"
+        }
+      ]
+    },
+    {
+      "name": "分享视频 （Web端）",
+      "method": "POST",
+      "url": "https://api.bilibili.com/x/web-interface/share/add",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video/action.md#分享视频 （Web端）",
+      "notes": "鉴权方式: Cookie (buvid3)",
+      "params": [
+        {
+          "name": "aid",
+          "type": "num",
+          "required": true,
+          "description": "稿件 aid",
+          "note": "aid 与 bvid 任选一个"
+        },
+        {
+          "name": "bvid",
+          "type": "str",
+          "required": true,
+          "description": "稿件 bvid",
+          "note": "aid 与 bvid 任选一个"
+        },
+        {
+          "name": "csrf",
+          "type": "str",
+          "required": false,
+          "description": "CSRF Token (即 Cookie 中 bili_jct)"
+        },
+        {
+          "name": "eab_x",
+          "type": "num",
+          "required": false,
+          "description": "2",
+          "note": "作用尚不明确"
+        },
+        {
+          "name": "ramval",
+          "type": "num",
+          "required": false,
+          "description": "0",
+          "note": "作用尚不明确"
+        },
+        {
+          "name": "source",
+          "type": "str",
+          "required": false,
+          "description": "web_normal"
+        },
+        {
+          "name": "ga",
+          "type": "num",
+          "required": false,
+          "description": "1",
+          "note": "可能与风控有关?"
+        }
+      ]
+    }
+  ]
+}

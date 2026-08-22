@@ -1,0 +1,93 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "bilibili-api-collect JSON 注册表 schema",
+  "description": "从 bilibili-api-collect 文档抽取的 API 注册表。一个类别目录一个文件夹，复杂类别再按子主题分文件。本 registry 是独立产物，与 bili-api-workbench 无关。",
+  "type": "object",
+  "required": ["category", "source", "endpoints"],
+  "properties": {
+    "category": {
+      "type": "string",
+      "description": "类别名，与源 repo docs/ 顶层目录对应，如 video"
+    },
+    "subtopic": {
+      "type": "string",
+      "description": "子主题（细分文件才填），如 danmaku"
+    },
+    "source": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "来源文档相对路径，如 docs/video/online.md"
+    },
+    "generated_at": { "type": "string", "format": "date-time" },
+    "endpoints": {
+      "type": "array",
+      "items": { "$ref": "#/definitions/endpoint" }
+    }
+  },
+  "definitions": {
+    "endpoint": {
+      "type": "object",
+      "required": ["name", "method", "url", "endpoint_type", "doc_source"],
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "接口名，取自文档标题（## 级），如 获取视频在线人数_web端"
+        },
+        "method": {
+          "type": "string",
+          "enum": ["GET", "POST", "PUT", "DELETE", "PATCH", "OTHER", "WS", "GRPC"],
+          "description": "请求方式。文档标 GET/POST 等；WS 与 GRPC 用对应枚举"
+        },
+        "url": {
+          "type": "string",
+          "description": "接口地址。REST 为完整 URL；gRPC 为 service/method；WS 为 ws(s) 地址"
+        },
+        "description": {
+          "type": "string",
+          "description": "一句话说明，取自文档标题或正文首句；无则留空字符串"
+        },
+        "endpoint_type": {
+          "type": "string",
+          "enum": ["rest", "grpc", "websocket"]
+        },
+        "doc_source": {
+          "pattern": "^docs/",
+          "description": "来源文档相对路径 + 锚点，如 docs/video/online.md#获取视频在线人数_web端"
+        },
+        "params": {
+          "type": "array",
+          "items": { "$ref": "#/definitions/param" }
+        },
+        "notes": {
+          "type": "string",
+          "description": "备注（认证要求、鉴权、限速、特殊说明），无则省略"
+        }
+      }
+    },
+    "param": {
+      "type": "object",
+      "required": ["name", "type", "required"],
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "参数名。嵌套参数拍平为点路径，如 body.data.episode_id；最多两级，更深标 object 不展开"
+        },
+        "type": {
+          "type": "string",
+          "enum": ["str", "num", "bool", "array", "object", "unknown"],
+          "description": "文档标注优先；未标注则按示例推断；推断不出标 unknown"
+        },
+        "required": {
+          "type": "boolean",
+          "description": "必要性。文档缺失时默认 false"
+        },
+        "description": {
+          "type": "string",
+          "description": "参数说明（内容列），无则留空字符串"
+        },
+        "default": { "type": "string", "description": "默认值/固定值（来自备注列）" },
+        "note": { "type": "string", "description": "备注列内容" }
+      }
+    }
+  }
+}

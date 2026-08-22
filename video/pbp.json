@@ -1,0 +1,38 @@
+{
+  "category": "video",
+  "subtopic": "pbp",
+  "source": [
+    "docs/video/pbp.md"
+  ],
+  "generated_at": "2026-08-22T13:48:09+08:00",
+  "endpoints": [
+    {
+      "name": "获取弹幕趋势顶点列表",
+      "method": "GET",
+      "url": "https://bvc.bilivideo.com/pbp/data",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video/pbp.md#获取弹幕趋势顶点列表",
+      "params": [
+        {
+          "name": "cid",
+          "type": "num",
+          "required": true,
+          "description": "视频cid"
+        },
+        {
+          "name": "aid",
+          "type": "num",
+          "required": false,
+          "description": "稿件avid"
+        },
+        {
+          "name": "bvid",
+          "type": "num",
+          "required": false,
+          "description": "稿件bvid"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,599 @@
+{
+  "category": "video",
+  "subtopic": "recommend",
+  "source": [
+    "docs/video/recommend.md"
+  ],
+  "generated_at": "2026-08-22T13:48:09+08:00",
+  "endpoints": [
+    {
+      "name": "获取单视频推荐列表（web端）",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/web-interface/archive/related",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video/recommend.md#获取单视频推荐列表（web端）",
+      "params": [
+        {
+          "name": "aid",
+          "type": "num",
+          "required": true,
+          "description": "稿件avid",
+          "note": "avid与bvid任选一个"
+        },
+        {
+          "name": "bvid",
+          "type": "str",
+          "required": true,
+          "description": "稿件bvid",
+          "note": "avid与bvid任选一个"
+        }
+      ]
+    },
+    {
+      "name": "获取首页视频推荐列表（web端）",
+      "method": "GET",
+      "url": "https://api.bilibili.com/x/web-interface/wbi/index/top/feed/rcmd",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video/recommend.md#获取首页视频推荐列表（web端）",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "fresh_type",
+          "type": "num",
+          "required": false,
+          "description": "相关性",
+          "note": "默认为 4 <br /> 值越大推荐内容越相关"
+        },
+        {
+          "name": "ps",
+          "type": "num",
+          "required": false,
+          "description": "单页返回的记录条数",
+          "note": "默认为 12, 留空即最大值为 30"
+        },
+        {
+          "name": "fresh_idx",
+          "type": "num",
+          "required": false,
+          "description": "当前翻页号",
+          "note": "以 1 开始"
+        },
+        {
+          "name": "fresh_idx_1h",
+          "type": "num",
+          "required": false,
+          "description": "当前翻页号(一小时前?)",
+          "note": "以 1 开始, 默认与 fresh_idx 内容相同"
+        },
+        {
+          "name": "brush",
+          "type": "num",
+          "required": false,
+          "description": "刷子?",
+          "note": "以 1 开始, 默认与 fresh_idx 内容相同"
+        },
+        {
+          "name": "fetch_row",
+          "type": "num",
+          "required": false,
+          "description": "本次抓取的最后一行行号",
+          "note": "1 递归加上本次抓取总行数"
+        },
+        {
+          "name": "web_location",
+          "type": "num",
+          "required": false,
+          "description": "网页位置",
+          "note": "主页为 1430650"
+        },
+        {
+          "name": "y_num",
+          "type": "num",
+          "required": false,
+          "description": "普通列数",
+          "note": "一行中视频,直播及广告数"
+        },
+        {
+          "name": "last_y_num",
+          "type": "num",
+          "required": false,
+          "description": "总列数",
+          "note": "普通列数 + 边栏列数"
+        },
+        {
+          "name": "feed_version",
+          "type": "str",
+          "required": false,
+          "description": "V8",
+          "note": "作用尚不明确"
+        },
+        {
+          "name": "homepage_ver",
+          "type": "num",
+          "required": false,
+          "description": "1",
+          "note": "首页版本"
+        },
+        {
+          "name": "screen",
+          "type": "str",
+          "required": false,
+          "description": "浏览器视口大小",
+          "note": "水平在前垂直在后以减号分割"
+        },
+        {
+          "name": "seo_info",
+          "type": "str",
+          "required": false,
+          "description": "空",
+          "note": "作用尚不明确"
+        },
+        {
+          "name": "last_showlist",
+          "type": "str",
+          "required": false,
+          "description": "上次抓取的视频av号列表",
+          "note": "av与数字间用下划线分隔, 若视频UP主已关注则中间再插入n"
+        },
+        {
+          "name": "uniq_id",
+          "type": "str",
+          "required": false,
+          "description": "???",
+          "note": "作用尚不明确"
+        },
+        {
+          "name": "w_rid",
+          "type": "str",
+          "required": false,
+          "description": "WBI 签名",
+          "note": "见[WBI 签名](../misc/sign/wbi.md)"
+        },
+        {
+          "name": "wts",
+          "type": "num",
+          "required": false,
+          "description": "UNIX 时间戳",
+          "note": "见[WBI 签名](../misc/sign/wbi.md)"
+        }
+      ]
+    },
+    {
+      "name": "根据点击视频获取的短视频播放列表",
+      "method": "GET",
+      "url": "https://app.bilibili.com/x/v2/feed/index/story",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video/recommend.md#根据点击视频获取的短视频播放列表",
+      "params": [
+        {
+          "name": "aid",
+          "type": "num",
+          "required": false,
+          "description": "点击视频的aid",
+          "note": "所点击视频的aid，会影响到后续视频内容"
+        },
+        {
+          "name": "display_id",
+          "type": "num",
+          "required": false,
+          "description": "视频列表页数",
+          "note": "从1开始，第1页会得到比其他页多aid处所填视频"
+        },
+        {
+          "name": "access_key",
+          "type": "str",
+          "required": true,
+          "description": "APP登录Token"
+        },
+        {
+          "name": "ad_extra",
+          "type": "str",
+          "required": false,
+          "description": "额外广告？"
+        },
+        {
+          "name": "appkey",
+          "type": "str",
+          "required": true,
+          "description": "APP密钥"
+        },
+        {
+          "name": "auto_play",
+          "type": "num",
+          "required": false,
+          "description": "自动播放",
+          "note": "可为0"
+        },
+        {
+          "name": "build",
+          "type": "num",
+          "required": true,
+          "description": "版本",
+          "note": "可为`8130300`"
+        },
+        {
+          "name": "bvid",
+          "type": "str",
+          "required": false,
+          "description": "视频的bv号",
+          "note": "可为空，如果没有会导致返回不正常"
+        },
+        {
+          "name": "c_locale",
+          "type": "str",
+          "required": false,
+          "description": "语言",
+          "note": "zh_CN"
+        },
+        {
+          "name": "channel",
+          "type": "num",
+          "required": false,
+          "description": "频道"
+        },
+        {
+          "name": "cid",
+          "type": "num",
+          "required": false,
+          "description": "目标频道id"
+        },
+        {
+          "name": "contain",
+          "type": "bool",
+          "required": false,
+          "description": "未知",
+          "note": "可为false"
+        },
+        {
+          "name": "creative_id",
+          "type": "num",
+          "required": false,
+          "description": "未知",
+          "note": "默认为 `0`"
+        },
+        {
+          "name": "device_name",
+          "type": "str",
+          "required": false,
+          "description": "设备名称",
+          "note": "随意字符串都行"
+        },
+        {
+          "name": "disable_rcmd",
+          "type": "num",
+          "required": false,
+          "description": "未知",
+          "note": "默认为 `1`"
+        },
+        {
+          "name": "epid",
+          "type": "num",
+          "required": false,
+          "description": "未知",
+          "note": "默认为 `0`"
+        },
+        {
+          "name": "feed_status",
+          "type": "num",
+          "required": false,
+          "description": "未知",
+          "note": "默认为 `0`"
+        },
+        {
+          "name": "fnval",
+          "type": "num",
+          "required": false,
+          "description": "视频流类型"
+        },
+        {
+          "name": "fnver",
+          "type": "num",
+          "required": false,
+          "description": "请求时提供的fnver",
+          "note": "可为 0"
+        },
+        {
+          "name": "force_host",
+          "type": "num",
+          "required": false,
+          "description": "源url类型",
+          "note": "0:无限制 1:使用http 2:使用https"
+        },
+        {
+          "name": "fourk",
+          "type": "num",
+          "required": false,
+          "description": "是否允许 4K 视频",
+          "note": "画质最高 1080P：0（默认）<br />画质最高 4K：1"
+        },
+        {
+          "name": "from",
+          "type": "num",
+          "required": false,
+          "description": "未知",
+          "note": "可为 `7`"
+        },
+        {
+          "name": "from_spmid",
+          "type": "str",
+          "required": false,
+          "description": "未知",
+          "note": "tm.recommend.0.0"
+        },
+        {
+          "name": "goto",
+          "type": "str",
+          "required": false,
+          "description": "未知"
+        },
+        {
+          "name": "mobi_app",
+          "type": "str",
+          "required": false,
+          "description": "平台标识",
+          "note": "可为 `web`、`android` 等"
+        },
+        {
+          "name": "network",
+          "type": "str",
+          "required": false,
+          "description": "网络",
+          "note": "可为 `wifi`"
+        },
+        {
+          "name": "ogv_style",
+          "type": "num",
+          "required": false,
+          "description": "未知",
+          "note": "默认为 `0`"
+        },
+        {
+          "name": "platform",
+          "type": "str",
+          "required": false,
+          "description": "平台",
+          "note": "可为`web`或`android`"
+        },
+        {
+          "name": "player_net",
+          "type": "num",
+          "required": false,
+          "description": "未知",
+          "note": "默认为 `1`"
+        },
+        {
+          "name": "pull",
+          "type": "num",
+          "required": false,
+          "description": "未知",
+          "note": "默认为 `1`"
+        },
+        {
+          "name": "pn",
+          "type": "num",
+          "required": false,
+          "description": "似乎不是页码",
+          "note": "默认为 `32`"
+        },
+        {
+          "name": "request_from",
+          "type": "num",
+          "required": false,
+          "description": "未知",
+          "note": "默认为 `0`"
+        },
+        {
+          "name": "s_locale",
+          "type": "str",
+          "required": false,
+          "description": "语言",
+          "note": "zh_CN"
+        },
+        {
+          "name": "spmid",
+          "type": "str",
+          "required": false,
+          "description": "未知",
+          "note": "main.ugc-video-detail-vertical.0.0"
+        },
+        {
+          "name": "statistics",
+          "type": "str",
+          "required": false,
+          "description": "位置",
+          "note": "可为{\"appId\":1,\"platform\":3,\"version\":\"8.13.0\",\"abtest\":\"\"}"
+        },
+        {
+          "name": "story_param",
+          "type": "str",
+          "required": false,
+          "description": "未知"
+        },
+        {
+          "name": "trackid",
+          "type": "str",
+          "required": false,
+          "description": "路径id？未知"
+        },
+        {
+          "name": "ts",
+          "type": "num",
+          "required": false,
+          "description": "秒级时间戳"
+        },
+        {
+          "name": "video_mode",
+          "type": "num",
+          "required": false,
+          "description": "视频模式？未知",
+          "note": "可为 `2`，应该是可以逆向出来的"
+        },
+        {
+          "name": "voice_balance",
+          "type": "num",
+          "required": false,
+          "description": "未知",
+          "note": "默认为 `1`"
+        },
+        {
+          "name": "sign",
+          "type": "str",
+          "required": true,
+          "description": "APP签名"
+        }
+      ]
+    },
+    {
+      "name": "获取短视频模式视频列表",
+      "method": "GET",
+      "url": "https://app.bilibili.com/x/v2/feed/index",
+      "description": "",
+      "endpoint_type": "rest",
+      "doc_source": "docs/video/recommend.md#获取短视频模式视频列表",
+      "notes": "认证方式：Cookie（SESSDATA）",
+      "params": [
+        {
+          "name": "fnval",
+          "type": "num",
+          "required": false,
+          "description": "视频流格式标识",
+          "note": "默认为272"
+        },
+        {
+          "name": "fnver",
+          "type": "num",
+          "required": false,
+          "description": "视频流版本标识",
+          "note": "恒为1"
+        },
+        {
+          "name": "force_host",
+          "type": "num",
+          "required": false,
+          "description": "源url类型",
+          "note": "0:无限制 1:使用http 2:使用https"
+        },
+        {
+          "name": "fourk",
+          "type": "num",
+          "required": false,
+          "description": "是否允许 4K 视频",
+          "note": "画质最高 1080P：0（默认）<br />画质最高 4K：1"
+        },
+        {
+          "name": "guidance",
+          "type": "num",
+          "required": false,
+          "description": "0"
+        },
+        {
+          "name": "https_url_req",
+          "type": "num",
+          "required": false,
+          "description": "0"
+        },
+        {
+          "name": "inline_danmu",
+          "type": "num",
+          "required": false,
+          "description": "2"
+        },
+        {
+          "name": "inline_sound",
+          "type": "num",
+          "required": false,
+          "description": "1"
+        },
+        {
+          "name": "interest_id",
+          "type": "num",
+          "required": false,
+          "description": "0"
+        },
+        {
+          "name": "login_event",
+          "type": "num",
+          "required": false,
+          "description": "登录状态",
+          "note": "0为登录 1为未登录"
+        },
+        {
+          "name": "mobi_app",
+          "type": "num",
+          "required": false,
+          "description": "android",
+          "note": "设备类型"
+        },
+        {
+          "name": "network",
+          "type": "num",
+          "required": false,
+          "description": "wifi",
+          "note": "网络类型"
+        },
+        {
+          "name": "open_event",
+          "type": "num",
+          "required": false,
+          "description": ""
+        },
+        {
+          "name": "platform",
+          "type": "num",
+          "required": false,
+          "description": "android",
+          "note": "设备类型"
+        },
+        {
+          "name": "pull",
+          "type": "bool",
+          "required": false,
+          "description": "false"
+        },
+        {
+          "name": "qn",
+          "type": "num",
+          "required": false,
+          "description": "32",
+          "note": "似乎是画质"
+        },
+        {
+          "name": "recsys_mode",
+          "type": "num",
+          "required": false,
+          "description": "0"
+        },
+        {
+          "name": "s_locale",
+          "type": "str",
+          "required": false,
+          "description": "zh_CN",
+          "note": "语言"
+        },
+        {
+          "name": "video_mode",
+          "type": "num",
+          "required": false,
+          "description": "1"
+        },
+        {
+          "name": "accessKey",
+          "type": "str",
+          "required": false,
+          "description": "",
+          "note": "登录成功后返回的accessToken,添加此参数会返回个性化内容和横幅"
+        },
+        {
+          "name": "voice_balance",
+          "type": "num",
+          "required": false,
+          "description": "音量均衡？",
+          "note": "默认为1"
+        }
+      ]
+    }
+  ]
+}
