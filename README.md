@@ -1,6 +1,6 @@
 # bilibili-api-collect JSON 注册表
 
-从 [/opt/bilibili-api-collect](../bilibili-api-collect) 文档批量抽取的 API 注册表（独立产物，与 bili-api-workbench 无关）。
+从 [bilibili-api-collect](https://github.com/laowumdzz/bilibili-api-collect) 文档批量抽取的 API 注册表。
 
 ## 结构
 
